@@ -35415,16 +35415,305 @@
           "label": "P3",
           "date": "2026-11-28",
           "startTime": "2026-11-28T14:30:00Z",
-          "source": null,
-          "status": "SCHEDULED",
-          "results": []
+          "source": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3",
+          "status": "CONCLUDED",
+          "results": [
+            {
+              "driverId": "antonelli",
+              "driver": {
+                "name": "Andrea",
+                "surname": "Kimi Antonelli",
+                "number": 12
+              },
+              "teamId": "mercedes",
+              "position": "1",
+              "lapsCompleted": 14,
+              "bestLap": "1:22.400",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "russell",
+              "driver": {
+                "name": "George",
+                "surname": "Russell",
+                "number": 63
+              },
+              "teamId": "mercedes",
+              "position": "2",
+              "lapsCompleted": 16,
+              "bestLap": "1:22.649",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "max_verstappen",
+              "driver": {
+                "name": "Max",
+                "surname": "Verstappen",
+                "number": 3
+              },
+              "teamId": "red_bull",
+              "position": "3",
+              "lapsCompleted": 14,
+              "bestLap": "1:22.910",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "hadjar",
+              "driver": {
+                "name": "Isack",
+                "surname": "Hadjar",
+                "number": 6
+              },
+              "teamId": "red_bull",
+              "position": "4",
+              "lapsCompleted": 15,
+              "bestLap": "1:23.087",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "leclerc",
+              "driver": {
+                "name": "Charles",
+                "surname": "Leclerc",
+                "number": 16
+              },
+              "teamId": "ferrari",
+              "position": "5",
+              "lapsCompleted": 22,
+              "bestLap": "1:23.208",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "norris",
+              "driver": {
+                "name": "Lando",
+                "surname": "Norris",
+                "number": 1
+              },
+              "teamId": "mclaren",
+              "position": "6",
+              "lapsCompleted": 14,
+              "bestLap": "1:23.268",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "piastri",
+              "driver": {
+                "name": "Oscar",
+                "surname": "Piastri",
+                "number": 81
+              },
+              "teamId": "mclaren",
+              "position": "7",
+              "lapsCompleted": 16,
+              "bestLap": "1:23.289",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "lindblad",
+              "driver": {
+                "name": "Arvid",
+                "surname": "Lindblad",
+                "number": 41
+              },
+              "teamId": "rb",
+              "position": "8",
+              "lapsCompleted": 23,
+              "bestLap": "1:23.651",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "hamilton",
+              "driver": {
+                "name": "Lewis",
+                "surname": "Hamilton",
+                "number": 44
+              },
+              "teamId": "ferrari",
+              "position": "9",
+              "lapsCompleted": 20,
+              "bestLap": "1:23.776",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "lawson",
+              "driver": {
+                "name": "Liam",
+                "surname": "Lawson",
+                "number": 30
+              },
+              "teamId": "rb",
+              "position": "10",
+              "lapsCompleted": 22,
+              "bestLap": "1:24.059",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "hulkenberg",
+              "driver": {
+                "name": "Nico",
+                "surname": "Hulkenberg",
+                "number": 27
+              },
+              "teamId": "audi",
+              "position": "11",
+              "lapsCompleted": 14,
+              "bestLap": "1:24.197",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "bortoleto",
+              "driver": {
+                "name": "Gabriel",
+                "surname": "Bortoleto",
+                "number": 5
+              },
+              "teamId": "audi",
+              "position": "12",
+              "lapsCompleted": 14,
+              "bestLap": "1:24.231",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "bearman",
+              "driver": {
+                "name": "Oliver",
+                "surname": "Bearman",
+                "number": 87
+              },
+              "teamId": "haas",
+              "position": "13",
+              "lapsCompleted": 18,
+              "bestLap": "1:24.343",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "gasly",
+              "driver": {
+                "name": "Pierre",
+                "surname": "Gasly",
+                "number": 10
+              },
+              "teamId": "alpine",
+              "position": "14",
+              "lapsCompleted": 26,
+              "bestLap": "1:24.381",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "rafael_camara",
+              "driver": {
+                "name": "Rafael",
+                "surname": "Camara",
+                "number": 51
+              },
+              "teamId": "haas",
+              "position": "15",
+              "lapsCompleted": 17,
+              "bestLap": "1:24.630",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "colapinto",
+              "driver": {
+                "name": "Franco",
+                "surname": "Colapinto",
+                "number": 43
+              },
+              "teamId": "alpine",
+              "position": "16",
+              "lapsCompleted": 22,
+              "bestLap": "1:24.638",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "alonso",
+              "driver": {
+                "name": "Fernando",
+                "surname": "Alonso",
+                "number": 14
+              },
+              "teamId": "aston_martin",
+              "position": "17",
+              "lapsCompleted": 17,
+              "bestLap": "1:25.096",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "sainz",
+              "driver": {
+                "name": "Carlos",
+                "surname": "Sainz",
+                "number": 55
+              },
+              "teamId": "williams",
+              "position": "18",
+              "lapsCompleted": 20,
+              "bestLap": "1:25.177",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "albon",
+              "driver": {
+                "name": "Alex",
+                "surname": "Albon",
+                "number": 23
+              },
+              "teamId": "williams",
+              "position": "19",
+              "lapsCompleted": 15,
+              "bestLap": "1:25.321",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "stroll",
+              "driver": {
+                "name": "Lance",
+                "surname": "Stroll",
+                "number": 18
+              },
+              "teamId": "aston_martin",
+              "position": "20",
+              "lapsCompleted": 19,
+              "bestLap": "1:25.765",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "bottas",
+              "driver": {
+                "name": "Valtteri",
+                "surname": "Bottas",
+                "number": 77
+              },
+              "teamId": "cadillac",
+              "position": "21",
+              "lapsCompleted": 20,
+              "bestLap": "1:26.257",
+              "timingSegment": "Practice"
+            },
+            {
+              "driverId": "perez",
+              "driver": {
+                "name": "Sergio",
+                "surname": "Pérez",
+                "number": 11
+              },
+              "teamId": "cadillac",
+              "position": "22",
+              "lapsCompleted": 17,
+              "bestLap": "1:26.906",
+              "timingSegment": "Practice"
+            }
+          ],
+          "apiSource": null,
+          "checkedDate": "2026-11-28"
         },
         "qualifying": {
           "label": "Q",
           "date": "2026-11-28",
           "startTime": "2026-11-28T18:00:00Z",
           "source": "https://api.jolpi.ca/ergast/f1/2026/22/qualifying/?limit=100",
-          "status": "SCHEDULED",
+          "status": "PENDING",
           "results": []
         }
       }
