@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-11-29T10:10:01.416Z",
-  "fixturesUpdatedAt": "2026-11-29T10:10:01.416Z",
-  "standingsUpdatedAt": "2026-11-29T10:10:01.416Z",
+  "updatedAt": "2026-11-29T18:44:37.291Z",
+  "fixturesUpdatedAt": "2026-11-29T18:44:37.291Z",
+  "standingsUpdatedAt": "2026-11-29T18:44:37.291Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -5384,8 +5384,8 @@
         {
           "id": "401873087",
           "startTime": "2026-11-29T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "12:03 - 2nd",
           "venue": "Paycor Stadium",
           "home": {
             "id": "4",
@@ -5401,15 +5401,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
             "color": "#d3bc8d"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 6,
+          "awayScore": 0,
           "winner": null
         },
         {
           "id": "401873088",
           "startTime": "2026-11-29T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "14:21 - 2nd",
           "venue": "Lucas Oil Stadium",
           "home": {
             "id": "11",
@@ -5425,15 +5425,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
             "color": "#003c7f"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 7,
+          "awayScore": 12,
           "winner": null
         },
         {
           "id": "401873089",
           "startTime": "2026-11-29T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "3:43 - 1st",
           "venue": "Hard Rock Stadium",
           "home": {
             "id": "15",
@@ -5449,15 +5449,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
             "color": "#115740"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 0,
+          "awayScore": 3,
           "winner": null
         },
         {
           "id": "401873084",
           "startTime": "2026-11-29T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "12:52 - 2nd",
           "venue": "U.S. Bank Stadium",
           "home": {
             "id": "16",
@@ -5473,15 +5473,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
             "color": "#a71930"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 14,
+          "awayScore": 7,
           "winner": null
         },
         {
           "id": "401873090",
           "startTime": "2026-11-29T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "14:08 - 2nd",
           "venue": "EverBank Stadium",
           "home": {
             "id": "30",
@@ -5497,15 +5497,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
             "color": "#4495d2"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 7,
+          "awayScore": 7,
           "winner": null
         },
         {
           "id": "401873085",
           "startTime": "2026-11-29T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "End of 1st",
           "venue": "Reliant Stadium",
           "home": {
             "id": "34",
@@ -5521,8 +5521,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
             "color": "#29126f"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 3,
+          "awayScore": 7,
           "winner": null
         },
         {
