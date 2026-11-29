@@ -26,9 +26,9 @@
         "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
         "teamId": "mercedes"
       },
-      "points": 402,
+      "points": 427,
       "position": 1,
-      "wins": 9
+      "wins": 10
     },
     {
       "driverId": "max_verstappen",
@@ -51,34 +51,9 @@
         "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
         "teamId": "red_bull"
       },
-      "points": 304,
+      "points": 316,
       "position": 2,
       "wins": 4
-    },
-    {
-      "driverId": "hamilton",
-      "driver": {
-        "name": "Lewis",
-        "surname": "Hamilton",
-        "nationality": "British",
-        "birthday": "1985-01-07",
-        "number": 44,
-        "shortName": "HAM",
-        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton"
-      },
-      "teamId": "ferrari",
-      "team": {
-        "teamName": "Scuderia Ferrari",
-        "country": "Italian",
-        "firstAppareance": 1950,
-        "constructorsChampionships": 16,
-        "driversChampionships": 15,
-        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
-        "teamId": "ferrari"
-      },
-      "points": 267,
-      "position": 3,
-      "wins": 1
     },
     {
       "driverId": "russell",
@@ -101,9 +76,34 @@
         "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
         "teamId": "mercedes"
       },
-      "points": 264,
-      "position": 4,
+      "points": 282,
+      "position": 3,
       "wins": 3
+    },
+    {
+      "driverId": "hamilton",
+      "driver": {
+        "name": "Lewis",
+        "surname": "Hamilton",
+        "nationality": "British",
+        "birthday": "1985-01-07",
+        "number": 44,
+        "shortName": "HAM",
+        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton"
+      },
+      "teamId": "ferrari",
+      "team": {
+        "teamName": "Scuderia Ferrari",
+        "country": "Italian",
+        "firstAppareance": 1950,
+        "constructorsChampionships": 16,
+        "driversChampionships": 15,
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+        "teamId": "ferrari"
+      },
+      "points": 275,
+      "position": 4,
+      "wins": 1
     },
     {
       "driverId": "norris",
@@ -126,7 +126,7 @@
         "url": "https://en.wikipedia.org/wiki/McLaren",
         "teamId": "mclaren"
       },
-      "points": 264,
+      "points": 274,
       "position": 5,
       "wins": 3
     },
@@ -151,7 +151,7 @@
         "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
         "teamId": "ferrari"
       },
-      "points": 250,
+      "points": 256,
       "position": 6,
       "wins": 1
     },
@@ -176,7 +176,7 @@
         "url": "https://en.wikipedia.org/wiki/McLaren",
         "teamId": "mclaren"
       },
-      "points": 167,
+      "points": 182,
       "position": 7,
       "wins": 0
     },
@@ -201,7 +201,7 @@
         "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
         "teamId": "red_bull"
       },
-      "points": 122,
+      "points": 126,
       "position": 8,
       "wins": 0
     },
@@ -226,7 +226,7 @@
         "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
         "teamId": "red_bull"
       },
-      "points": 89,
+      "points": 91,
       "position": 9,
       "wins": 0
     },
@@ -351,7 +351,7 @@
         "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
         "teamId": "audi"
       },
-      "points": 14,
+      "points": 15,
       "position": 14,
       "wins": 0
     },
