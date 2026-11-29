@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-28T20:37:19.951Z",
+  "updatedAt": "2026-11-29T01:41:37.669Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -27965,7 +27965,7 @@
               "countryCode": "gb"
             }
           ],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         },
         {
           "id": "f2/qualifying?meeting=1301&session=0",
@@ -28412,7 +28412,7 @@
               "countryCode": "gb"
             }
           ],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         },
         {
           "id": "f2/race?meeting=1301&session=1",
@@ -28947,8 +28947,8 @@
               "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
             }
           ],
-          "updatedAt": "2026-11-28T20:37:19.951Z",
-          "pdfTimingCheckedAt": "2026-11-28T20:37:29.575Z",
+          "updatedAt": "2026-11-29T01:41:37.669Z",
+          "pdfTimingCheckedAt": "2026-11-29T01:41:50.617Z",
           "fastestLap": {
             "driverId": "UGOUGO01",
             "time": "1:37.967",
@@ -28972,7 +28972,7 @@
           "startTime": "2026-11-29T12:00:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         }
       ],
       "circuit": "Lusail International Circuit",
@@ -28996,7 +28996,7 @@
           "startTime": "2026-12-04T07:05:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         },
         {
           "id": "f2/qualifying?meeting=1302&session=0",
@@ -29005,7 +29005,7 @@
           "startTime": "2026-12-04T11:00:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         },
         {
           "id": "f2/race?meeting=1302&session=1",
@@ -29014,7 +29014,7 @@
           "startTime": "2026-12-05T12:15:59.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -29023,7 +29023,7 @@
           "startTime": "2026-12-06T09:15:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-28T20:37:19.951Z"
+          "updatedAt": "2026-11-29T01:41:37.669Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
@@ -29387,9 +29387,9 @@
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/niclar02/2026premaracingniclar02right.webp",
       "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
       "number": "11",
+      "flagUrl": "https://flagcdn.com/w160/it.png",
       "nationality": "Italy",
       "countryCode": "it",
-      "flagUrl": "https://flagcdn.com/w160/it.png",
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/nicola-lacorte"
     },
     {
@@ -29402,9 +29402,9 @@
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/ugougo01/2026vanamersfoortracingugougo01right.webp",
       "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
       "number": "22",
+      "flagUrl": "https://flagcdn.com/w160/us.png",
       "nationality": "United States of America",
       "countryCode": "us",
-      "flagUrl": "https://flagcdn.com/w160/us.png",
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/ugo-ugochukwu"
     },
     {
@@ -29417,9 +29417,9 @@
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/nicpin01/2026aixracingnicpin01right.webp",
       "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/2026aixracinglogowhite.webp",
       "number": "21",
+      "flagUrl": "https://flagcdn.com/w160/gb.png",
       "nationality": "Great Britain",
       "countryCode": "gb",
-      "flagUrl": "https://flagcdn.com/w160/gb.png",
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/nicolas-pino"
     }
   ],
@@ -29508,11 +29508,11 @@
     "totalSessions": 54,
     "requestedSessions": 5,
     "unavailable": [
-      "R10 Practice",
       "R13 Practice",
-      "R10 Qualifying",
       "R13 Qualifying",
-      "R13 Sprint Race"
+      "R10 Practice",
+      "R13 Sprint Race",
+      "R10 Qualifying"
     ]
   },
   "pdfTimingCoverage": {
