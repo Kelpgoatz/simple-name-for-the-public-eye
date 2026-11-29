@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-29T01:41:37.669Z",
+  "updatedAt": "2026-11-29T09:29:44.389Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -27965,7 +27965,7 @@
               "countryCode": "gb"
             }
           ],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         },
         {
           "id": "f2/qualifying?meeting=1301&session=0",
@@ -28412,7 +28412,7 @@
               "countryCode": "gb"
             }
           ],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         },
         {
           "id": "f2/race?meeting=1301&session=1",
@@ -28947,8 +28947,8 @@
               "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
             }
           ],
-          "updatedAt": "2026-11-29T01:41:37.669Z",
-          "pdfTimingCheckedAt": "2026-11-29T01:41:50.617Z",
+          "updatedAt": "2026-11-29T09:29:44.389Z",
+          "pdfTimingCheckedAt": "2026-11-29T09:29:48.940Z",
           "fastestLap": {
             "driverId": "UGOUGO01",
             "time": "1:37.967",
@@ -28972,7 +28972,7 @@
           "startTime": "2026-11-29T12:00:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         }
       ],
       "circuit": "Lusail International Circuit",
@@ -28996,7 +28996,7 @@
           "startTime": "2026-12-04T07:05:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         },
         {
           "id": "f2/qualifying?meeting=1302&session=0",
@@ -29005,7 +29005,7 @@
           "startTime": "2026-12-04T11:00:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         },
         {
           "id": "f2/race?meeting=1302&session=1",
@@ -29014,7 +29014,7 @@
           "startTime": "2026-12-05T12:15:59.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -29023,7 +29023,7 @@
           "startTime": "2026-12-06T09:15:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-29T01:41:37.669Z"
+          "updatedAt": "2026-11-29T09:29:44.389Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
@@ -29508,11 +29508,11 @@
     "totalSessions": 54,
     "requestedSessions": 5,
     "unavailable": [
+      "R10 Practice",
       "R13 Practice",
       "R13 Qualifying",
-      "R10 Practice",
-      "R13 Sprint Race",
-      "R10 Qualifying"
+      "R10 Qualifying",
+      "R13 Sprint Race"
     ]
   },
   "pdfTimingCoverage": {
