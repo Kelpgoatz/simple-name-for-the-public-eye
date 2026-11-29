@@ -16,9 +16,9 @@
         "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
         "teamId": "mercedes"
       },
-      "points": 666,
+      "points": 709,
       "position": 1,
-      "wins": 12
+      "wins": 13
     },
     {
       "teamId": "ferrari",
@@ -31,7 +31,7 @@
         "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
         "teamId": "ferrari"
       },
-      "points": 517,
+      "points": 531,
       "position": 2,
       "wins": 2
     },
@@ -46,7 +46,7 @@
         "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
         "teamId": "red_bull"
       },
-      "points": 440,
+      "points": 456,
       "position": 3,
       "wins": 4
     },
@@ -61,7 +61,7 @@
         "url": "https://en.wikipedia.org/wiki/McLaren",
         "teamId": "mclaren"
       },
-      "points": 431,
+      "points": 456,
       "position": 4,
       "wins": 3
     },
@@ -76,7 +76,7 @@
         "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
         "teamId": "rb"
       },
-      "points": 114,
+      "points": 116,
       "position": 5,
       "wins": 0
     },
@@ -121,7 +121,7 @@
         "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
         "teamId": "audi"
       },
-      "points": 28,
+      "points": 29,
       "position": 8,
       "wins": 0
     },
