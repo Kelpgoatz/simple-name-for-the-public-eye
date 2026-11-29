@@ -194,6 +194,7 @@
         }
       ]
     },
+    "qatar_2026": {},
     "singapore_2026": {},
     "spanish_2026": {
       "gasly": [
@@ -294,6 +295,11 @@
     "monaco_2026": {
       "status": "checked",
       "source": "https://www.formula1.com/en/results/2026/races/1286/monaco/race-result",
+      "unmatched": []
+    },
+    "qatar_2026": {
+      "status": "checked",
+      "source": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
       "unmatched": []
     },
     "singapore_2026": {
