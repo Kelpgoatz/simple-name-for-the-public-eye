@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-30T09:05:18.390Z",
+  "updatedAt": "2026-11-30T22:41:46.667Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -28956,7 +28956,7 @@
               "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
             }
           ],
-          "updatedAt": "2026-11-30T09:05:18.390Z",
+          "updatedAt": "2026-11-30T22:41:46.667Z",
           "timingRetained": 22,
           "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf",
           "pdfTimingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf",
@@ -29506,7 +29506,7 @@
               "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r2_timing_featureraceprovisionalclassification_v01.pdf"
             }
           ],
-          "updatedAt": "2026-11-30T09:05:18.390Z",
+          "updatedAt": "2026-11-30T22:41:46.667Z",
           "timingRetained": 22,
           "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r2_timing_featureraceprovisionalclassification_v01.pdf",
           "pdfTimingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r2_timing_featureraceprovisionalclassification_v01.pdf",
@@ -29542,7 +29542,7 @@
           "startTime": "2026-12-04T07:05:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-30T09:05:18.390Z"
+          "updatedAt": "2026-11-30T22:41:46.667Z"
         },
         {
           "id": "f2/qualifying?meeting=1302&session=0",
@@ -29551,7 +29551,7 @@
           "startTime": "2026-12-04T11:00:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-30T09:05:18.390Z"
+          "updatedAt": "2026-11-30T22:41:46.667Z"
         },
         {
           "id": "f2/race?meeting=1302&session=1",
@@ -29560,7 +29560,7 @@
           "startTime": "2026-12-05T12:15:59.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-30T09:05:18.390Z"
+          "updatedAt": "2026-11-30T22:41:46.667Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -29569,7 +29569,7 @@
           "startTime": "2026-12-06T09:15:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-11-30T09:05:18.390Z"
+          "updatedAt": "2026-11-30T22:41:46.667Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
