@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-11-29T18:44:37.291Z",
-  "fixturesUpdatedAt": "2026-11-29T18:44:37.291Z",
-  "standingsUpdatedAt": "2026-11-29T18:44:37.291Z",
+  "updatedAt": "2026-11-30T00:52:42.014Z",
+  "fixturesUpdatedAt": "2026-11-30T00:52:42.014Z",
+  "standingsUpdatedAt": "2026-11-30T00:52:42.014Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -2957,7 +2957,7 @@
       "matches": [
         {
           "id": "401875303",
-          "startTime": "2026-12-09T07:30:00.000Z",
+          "startTime": "2026-12-09T08:30:00.000Z",
           "status": "scheduled",
           "statusDetail": "Scheduled",
           "venue": "",
@@ -4605,7 +4605,7 @@
         },
         {
           "id": "401875370",
-          "startTime": "2027-01-27T07:30:00.000Z",
+          "startTime": "2027-01-27T08:30:00.000Z",
           "status": "scheduled",
           "statusDetail": "Scheduled",
           "venue": "",
