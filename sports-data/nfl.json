@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-01T11:41:10.082Z",
-  "fixturesUpdatedAt": "2026-12-01T11:41:10.082Z",
-  "standingsUpdatedAt": "2026-12-01T11:41:10.082Z",
+  "updatedAt": "2026-12-02T09:30:24.797Z",
+  "fixturesUpdatedAt": "2026-12-02T09:30:24.797Z",
+  "standingsUpdatedAt": "2026-12-02T09:30:24.797Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6020,6 +6020,30 @@
           "winner": null
         },
         {
+          "id": "401873119",
+          "startTime": "2026-12-13T18:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "Paycor Stadium",
+          "home": {
+            "id": "4",
+            "name": "Cincinnati Bengals",
+            "abbreviation": "CIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+            "color": "#fb4f14"
+          },
+          "away": {
+            "id": "12",
+            "name": "Kansas City Chiefs",
+            "abbreviation": "KC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+            "color": "#e31837"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
           "id": "401873110",
           "startTime": "2026-12-13T18:00:00.000Z",
           "status": "scheduled",
@@ -6230,30 +6254,6 @@
             "abbreviation": "LAC",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
             "color": "#0080c6"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
-          "id": "401873119",
-          "startTime": "2026-12-13T21:25:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
-          "venue": "Paycor Stadium",
-          "home": {
-            "id": "4",
-            "name": "Cincinnati Bengals",
-            "abbreviation": "CIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-            "color": "#fb4f14"
-          },
-          "away": {
-            "id": "12",
-            "name": "Kansas City Chiefs",
-            "abbreviation": "KC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-            "color": "#e31837"
           },
           "homeScore": null,
           "awayScore": null,

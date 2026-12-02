@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-01T11:41:10.082Z",
-  "fixturesUpdatedAt": "2026-12-01T11:41:10.082Z",
-  "standingsUpdatedAt": "2026-12-01T11:41:10.082Z",
+  "updatedAt": "2026-12-02T09:30:24.797Z",
+  "fixturesUpdatedAt": "2026-12-02T09:30:24.797Z",
+  "standingsUpdatedAt": "2026-12-02T09:30:24.797Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -2731,8 +2731,8 @@
         {
           "id": "401875308",
           "startTime": "2026-12-02T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "0:00 - 2nd",
           "venue": "",
           "home": {
             "id": "1",
@@ -2748,8 +2748,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 48,
+          "awayScore": 39,
           "winner": null
         }
       ]
