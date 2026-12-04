@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-03T11:43:13.620Z",
+  "updatedAt": "2026-12-04T07:25:32.170Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -29542,7 +29542,7 @@
           "startTime": "2026-12-04T07:05:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-12-03T11:43:13.620Z"
+          "updatedAt": "2026-12-04T07:25:32.170Z"
         },
         {
           "id": "f2/qualifying?meeting=1302&session=0",
@@ -29551,7 +29551,7 @@
           "startTime": "2026-12-04T11:00:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-12-03T11:43:13.620Z"
+          "updatedAt": "2026-12-04T07:25:32.170Z"
         },
         {
           "id": "f2/race?meeting=1302&session=1",
@@ -29560,7 +29560,7 @@
           "startTime": "2026-12-05T12:15:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-12-03T11:43:13.620Z"
+          "updatedAt": "2026-12-04T07:25:32.170Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -29569,7 +29569,7 @@
           "startTime": "2026-12-06T09:15:00.000Z",
           "state": "upcoming",
           "results": [],
-          "updatedAt": "2026-12-03T11:43:13.620Z"
+          "updatedAt": "2026-12-04T07:25:32.170Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
@@ -30067,17 +30067,15 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 51,
     "totalSessions": 55,
-    "requestedSessions": 51,
+    "requestedSessions": 2,
     "unavailable": [
-      "R10 Practice",
-      "R10 Qualifying",
-      "R10 Sprint Race",
       "R13",
-      "R10 Feature Race"
+      "R10 Practice",
+      "R10 Qualifying"
     ]
   },
   "pdfTimingCoverage": {
-    "enrichedSessions": 2,
+    "enrichedSessions": 0,
     "unavailable": []
   }
 }
