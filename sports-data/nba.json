@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-05T04:40:27.660Z",
-  "fixturesUpdatedAt": "2026-12-05T04:40:27.660Z",
-  "standingsUpdatedAt": "2026-12-05T04:40:27.660Z",
+  "updatedAt": "2026-12-05T13:50:51.624Z",
+  "fixturesUpdatedAt": "2026-12-05T13:50:51.624Z",
+  "standingsUpdatedAt": "2026-12-05T13:50:51.624Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -9920,8 +9920,8 @@
         {
           "id": "401909451",
           "startTime": "2026-12-05T02:30:00.000Z",
-          "status": "live",
-          "statusDetail": "50.6 - 3rd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "American Airlines Center",
           "home": {
             "id": "6",
@@ -9937,9 +9937,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
             "color": "#000000"
           },
-          "homeScore": 82,
-          "awayScore": 92,
-          "winner": null
+          "homeScore": 122,
+          "awayScore": 129,
+          "winner": "away"
         }
       ]
     },
@@ -32738,16 +32738,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
             "color": "#000000"
           },
-          "wins": 18,
+          "wins": 19,
           "losses": 5,
           "draws": 0,
-          "played": 23,
+          "played": 24,
           "points": null,
           "percentage": null,
-          "winPct": 0.7826087,
+          "winPct": 0.7916667,
           "gamesBehind": 0,
-          "for": 2698,
-          "against": 2456
+          "for": 2827,
+          "against": 2578
         },
         {
           "rank": 2,
@@ -32765,7 +32765,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.77272725,
-          "gamesBehind": 0.5,
+          "gamesBehind": 1,
           "for": 2602,
           "against": 2400
         },
@@ -32785,7 +32785,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.77272725,
-          "gamesBehind": 0.5,
+          "gamesBehind": 1,
           "for": 2582,
           "against": 2456
         },
@@ -32805,7 +32805,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.73913044,
-          "gamesBehind": 1,
+          "gamesBehind": 1.5,
           "for": 2670,
           "against": 2448
         },
@@ -32825,7 +32825,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.6818182,
-          "gamesBehind": 2.5,
+          "gamesBehind": 3,
           "for": 2552,
           "against": 2412
         },
@@ -32845,32 +32845,12 @@
           "points": null,
           "percentage": null,
           "winPct": 0.65217394,
-          "gamesBehind": 3,
+          "gamesBehind": 3.5,
           "for": 2676,
           "against": 2515
         },
         {
           "rank": 7,
-          "team": {
-            "id": "6",
-            "name": "Dallas Mavericks",
-            "abbreviation": "DAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-            "color": "#0064b1"
-          },
-          "wins": 12,
-          "losses": 9,
-          "draws": 0,
-          "played": 21,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.5714286,
-          "gamesBehind": 5,
-          "for": 2341,
-          "against": 2351
-        },
-        {
-          "rank": 8,
           "team": {
             "id": "7",
             "name": "Denver Nuggets",
@@ -32885,9 +32865,29 @@
           "points": null,
           "percentage": null,
           "winPct": 0.55,
-          "gamesBehind": 5.5,
+          "gamesBehind": 6,
           "for": 2283,
           "against": 2304
+        },
+        {
+          "rank": 8,
+          "team": {
+            "id": "6",
+            "name": "Dallas Mavericks",
+            "abbreviation": "DAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+            "color": "#0064b1"
+          },
+          "wins": 12,
+          "losses": 10,
+          "draws": 0,
+          "played": 22,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.54545456,
+          "gamesBehind": 6,
+          "for": 2463,
+          "against": 2480
         },
         {
           "rank": 9,
@@ -32905,7 +32905,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.52380955,
-          "gamesBehind": 6,
+          "gamesBehind": 6.5,
           "for": 2329,
           "against": 2348
         },
@@ -32925,7 +32925,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5,
-          "gamesBehind": 6.5,
+          "gamesBehind": 7,
           "for": 2478,
           "against": 2436
         },
@@ -32945,7 +32945,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.47619048,
-          "gamesBehind": 7,
+          "gamesBehind": 7.5,
           "for": 2359,
           "against": 2386
         },
@@ -32965,7 +32965,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.3043478,
-          "gamesBehind": 11,
+          "gamesBehind": 11.5,
           "for": 2626,
           "against": 2778
         },
@@ -32985,7 +32985,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.23809524,
-          "gamesBehind": 12,
+          "gamesBehind": 12.5,
           "for": 2301,
           "against": 2423
         },
@@ -33005,7 +33005,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.2173913,
-          "gamesBehind": 13,
+          "gamesBehind": 13.5,
           "for": 2491,
           "against": 2645
         },
@@ -33025,7 +33025,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.0952381,
-          "gamesBehind": 15,
+          "gamesBehind": 15.5,
           "for": 2230,
           "against": 2503
         }
