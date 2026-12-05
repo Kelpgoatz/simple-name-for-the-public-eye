@@ -37257,9 +37257,650 @@
           "label": "Q",
           "date": "2026-12-05",
           "startTime": "2026-12-05T14:00:00Z",
-          "source": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying/?limit=100",
-          "status": "SCHEDULED",
-          "results": []
+          "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying",
+          "status": "CONCLUDED",
+          "results": [
+            {
+              "driverId": "hadjar",
+              "driver": {
+                "name": "Isack",
+                "surname": "Hadjar",
+                "nationality": "French",
+                "birthday": "2004-09-28",
+                "number": 6,
+                "shortName": "HAD",
+                "url": "https://en.wikipedia.org/wiki/Isack_Hadjar"
+              },
+              "teamId": "red_bull",
+              "team": {
+                "teamName": "Red Bull Racing",
+                "country": "Austrian",
+                "firstAppareance": 2005,
+                "constructorsChampionships": 6,
+                "driversChampionships": 8,
+                "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+                "teamId": "red_bull"
+              },
+              "position": "1",
+              "q1": "1:24.544",
+              "q2": "1:24.110",
+              "q3": "1:23.956",
+              "bestLap": "1:23.956",
+              "timingSegment": "Q3",
+              "lapsCompleted": 15
+            },
+            {
+              "driverId": "antonelli",
+              "driver": {
+                "name": "Andrea",
+                "surname": "Kimi Antonelli",
+                "nationality": "Italian",
+                "birthday": "2006-08-25",
+                "number": 12,
+                "shortName": "ANT",
+                "url": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli"
+              },
+              "teamId": "mercedes",
+              "team": {
+                "teamName": "Mercedes Formula 1 Team",
+                "country": "German",
+                "firstAppareance": 1954,
+                "constructorsChampionships": 8,
+                "driversChampionships": 9,
+                "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+                "teamId": "mercedes"
+              },
+              "position": "2",
+              "q1": "1:25.142",
+              "q2": "1:24.692",
+              "q3": "1:24.073",
+              "bestLap": "1:24.073",
+              "timingSegment": "Q3",
+              "lapsCompleted": 20
+            },
+            {
+              "driverId": "russell",
+              "driver": {
+                "name": "George",
+                "surname": "Russell",
+                "nationality": "British",
+                "birthday": "1998-02-15",
+                "number": 63,
+                "shortName": "RUS",
+                "url": "http://en.wikipedia.org/wiki/George_Russell_(racing_driver)"
+              },
+              "teamId": "mercedes",
+              "team": {
+                "teamName": "Mercedes Formula 1 Team",
+                "country": "German",
+                "firstAppareance": 1954,
+                "constructorsChampionships": 8,
+                "driversChampionships": 9,
+                "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+                "teamId": "mercedes"
+              },
+              "position": "3",
+              "q1": "1:24.965",
+              "q2": "1:24.495",
+              "q3": "1:24.160",
+              "bestLap": "1:24.160",
+              "timingSegment": "Q3",
+              "lapsCompleted": 19
+            },
+            {
+              "driverId": "max_verstappen",
+              "driver": {
+                "name": "Max",
+                "surname": "Verstappen",
+                "nationality": "Dutch",
+                "birthday": "1997-09-30",
+                "number": 3,
+                "shortName": "VER",
+                "url": "http://en.wikipedia.org/wiki/Max_Verstappen"
+              },
+              "teamId": "red_bull",
+              "team": {
+                "teamName": "Red Bull Racing",
+                "country": "Austrian",
+                "firstAppareance": 2005,
+                "constructorsChampionships": 6,
+                "driversChampionships": 8,
+                "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+                "teamId": "red_bull"
+              },
+              "position": "4",
+              "q1": "1:24.635",
+              "q2": "1:24.171",
+              "q3": "1:24.164",
+              "bestLap": "1:24.164",
+              "timingSegment": "Q3",
+              "lapsCompleted": 15
+            },
+            {
+              "driverId": "piastri",
+              "driver": {
+                "name": "Oscar",
+                "surname": "Piastri",
+                "nationality": "Australian",
+                "birthday": "2001-04-06",
+                "number": 81,
+                "shortName": "PIA",
+                "url": "http://en.wikipedia.org/wiki/Oscar_Piastri"
+              },
+              "teamId": "mclaren",
+              "team": {
+                "teamName": "McLaren Formula 1 Team",
+                "country": "British",
+                "firstAppareance": 1966,
+                "constructorsChampionships": 10,
+                "driversChampionships": 13,
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "teamId": "mclaren"
+              },
+              "position": "5",
+              "q1": "1:25.028",
+              "q2": "1:24.360",
+              "q3": "1:24.222",
+              "bestLap": "1:24.222",
+              "timingSegment": "Q3",
+              "lapsCompleted": 17
+            },
+            {
+              "driverId": "hamilton",
+              "driver": {
+                "name": "Lewis",
+                "surname": "Hamilton",
+                "nationality": "British",
+                "birthday": "1985-01-07",
+                "number": 44,
+                "shortName": "HAM",
+                "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton"
+              },
+              "teamId": "ferrari",
+              "team": {
+                "teamName": "Scuderia Ferrari",
+                "country": "Italian",
+                "firstAppareance": 1950,
+                "constructorsChampionships": 16,
+                "driversChampionships": 15,
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "teamId": "ferrari"
+              },
+              "position": "6",
+              "q1": "1:25.000",
+              "q2": "1:24.578",
+              "q3": "1:24.225",
+              "bestLap": "1:24.225",
+              "timingSegment": "Q3",
+              "lapsCompleted": 15
+            },
+            {
+              "driverId": "norris",
+              "driver": {
+                "name": "Lando",
+                "surname": "Norris",
+                "nationality": "British",
+                "birthday": "1999-11-13",
+                "number": 1,
+                "shortName": "NOR",
+                "url": "http://en.wikipedia.org/wiki/Lando_Norris"
+              },
+              "teamId": "mclaren",
+              "team": {
+                "teamName": "McLaren Formula 1 Team",
+                "country": "British",
+                "firstAppareance": 1966,
+                "constructorsChampionships": 10,
+                "driversChampionships": 13,
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "teamId": "mclaren"
+              },
+              "position": "7",
+              "q1": "1:25.303",
+              "q2": "1:24.534",
+              "q3": "1:24.309",
+              "bestLap": "1:24.309",
+              "timingSegment": "Q3",
+              "lapsCompleted": 20
+            },
+            {
+              "driverId": "leclerc",
+              "driver": {
+                "name": "Charles",
+                "surname": "Leclerc",
+                "nationality": "Monegasque",
+                "birthday": "1997-10-16",
+                "number": 16,
+                "shortName": "LEC",
+                "url": "http://en.wikipedia.org/wiki/Charles_Leclerc"
+              },
+              "teamId": "ferrari",
+              "team": {
+                "teamName": "Scuderia Ferrari",
+                "country": "Italian",
+                "firstAppareance": 1950,
+                "constructorsChampionships": 16,
+                "driversChampionships": 15,
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "teamId": "ferrari"
+              },
+              "position": "8",
+              "q1": "1:24.980",
+              "q2": "1:24.648",
+              "q3": "1:24.390",
+              "bestLap": "1:24.390",
+              "timingSegment": "Q3",
+              "lapsCompleted": 18
+            },
+            {
+              "driverId": "lindblad",
+              "driver": {
+                "name": "Arvid",
+                "surname": "Lindblad",
+                "nationality": "British",
+                "birthday": "2007-08-08",
+                "number": 41,
+                "shortName": "LIN",
+                "url": "https://en.wikipedia.org/wiki/Arvid_Lindblad"
+              },
+              "teamId": "rb",
+              "team": {
+                "teamName": "RB F1 Team",
+                "country": "Italian",
+                "firstAppareance": 2024,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+                "teamId": "rb"
+              },
+              "position": "9",
+              "q1": "1:25.171",
+              "q2": "1:24.713",
+              "q3": "1:24.966",
+              "bestLap": "1:24.966",
+              "timingSegment": "Q3",
+              "lapsCompleted": 18
+            },
+            {
+              "driverId": "lawson",
+              "driver": {
+                "name": "Liam",
+                "surname": "Lawson",
+                "nationality": "New Zealander",
+                "birthday": "2002-02-11",
+                "number": 30,
+                "shortName": "LAW",
+                "url": "http://en.wikipedia.org/wiki/Liam_Lawson"
+              },
+              "teamId": "rb",
+              "team": {
+                "teamName": "RB F1 Team",
+                "country": "Italian",
+                "firstAppareance": 2024,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+                "teamId": "rb"
+              },
+              "position": "10",
+              "q1": "1:25.375",
+              "q2": "1:25.053",
+              "q3": "1:25.219",
+              "bestLap": "1:25.219",
+              "timingSegment": "Q3",
+              "lapsCompleted": 17
+            },
+            {
+              "driverId": "gasly",
+              "driver": {
+                "name": "Pierre",
+                "surname": "Gasly",
+                "nationality": "French",
+                "birthday": "1996-02-07",
+                "number": 10,
+                "shortName": "GAS",
+                "url": "http://en.wikipedia.org/wiki/Pierre_Gasly"
+              },
+              "teamId": "alpine",
+              "team": {
+                "teamName": "Alpine F1 Team",
+                "country": "French",
+                "firstAppareance": 2021,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+                "teamId": "alpine"
+              },
+              "position": "11",
+              "q1": "1:25.503",
+              "q2": "1:25.169",
+              "q3": null,
+              "bestLap": "1:25.169",
+              "timingSegment": "Q2",
+              "lapsCompleted": 14
+            },
+            {
+              "driverId": "hulkenberg",
+              "driver": {
+                "name": "Nico",
+                "surname": "Hulkenberg",
+                "nationality": "German",
+                "birthday": "1987-08-19",
+                "number": 27,
+                "shortName": "HUL",
+                "url": "http://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg"
+              },
+              "teamId": "audi",
+              "team": {
+                "teamName": "Audi Revolut F1 Team",
+                "country": "German",
+                "firstAppareance": 2026,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+                "teamId": "audi"
+              },
+              "position": "12",
+              "q1": "1:25.414",
+              "q2": "1:25.210",
+              "q3": null,
+              "bestLap": "1:25.210",
+              "timingSegment": "Q2",
+              "lapsCompleted": 15
+            },
+            {
+              "driverId": "colapinto",
+              "driver": {
+                "name": "Franco",
+                "surname": "Colapinto",
+                "nationality": "Argentine",
+                "birthday": "2003-05-27",
+                "number": 43,
+                "shortName": "COL",
+                "url": "http://en.wikipedia.org/wiki/Franco_Colapinto"
+              },
+              "teamId": "alpine",
+              "team": {
+                "teamName": "Alpine F1 Team",
+                "country": "French",
+                "firstAppareance": 2021,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+                "teamId": "alpine"
+              },
+              "position": "13",
+              "q1": "1:25.738",
+              "q2": "1:25.320",
+              "q3": null,
+              "bestLap": "1:25.320",
+              "timingSegment": "Q2",
+              "lapsCompleted": 14
+            },
+            {
+              "driverId": "bearman",
+              "driver": {
+                "name": "Oliver",
+                "surname": "Bearman",
+                "nationality": "British",
+                "birthday": "2005-05-08",
+                "number": 87,
+                "shortName": "BEA",
+                "url": "http://en.wikipedia.org/wiki/Oliver_Bearman"
+              },
+              "teamId": "haas",
+              "team": {
+                "teamName": "Haas F1 Team",
+                "country": "American",
+                "firstAppareance": 2016,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+                "teamId": "haas"
+              },
+              "position": "14",
+              "q1": "1:25.602",
+              "q2": "1:25.548",
+              "q3": null,
+              "bestLap": "1:25.548",
+              "timingSegment": "Q2",
+              "lapsCompleted": 12
+            },
+            {
+              "driverId": "sainz",
+              "driver": {
+                "name": "Carlos",
+                "surname": "Sainz",
+                "nationality": "Spanish",
+                "birthday": "1994-09-01",
+                "number": 55,
+                "shortName": "SAI",
+                "url": "http://en.wikipedia.org/wiki/Carlos_Sainz_Jr."
+              },
+              "teamId": "williams",
+              "team": {
+                "teamName": "Williams Racing",
+                "country": "British",
+                "firstAppareance": 1977,
+                "constructorsChampionships": 9,
+                "driversChampionships": 7,
+                "url": "https://en.wikipedia.org/wiki/Williams_Racing",
+                "teamId": "williams"
+              },
+              "position": "15",
+              "q1": "1:26.051",
+              "q2": "1:25.801",
+              "q3": null,
+              "bestLap": "1:25.801",
+              "timingSegment": "Q2",
+              "lapsCompleted": 15
+            },
+            {
+              "driverId": "bortoleto",
+              "driver": {
+                "name": "Gabriel",
+                "surname": "Bortoleto",
+                "nationality": "Brazilian",
+                "birthday": "2004-10-14",
+                "number": 5,
+                "shortName": "BOR",
+                "url": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto"
+              },
+              "teamId": "audi",
+              "team": {
+                "teamName": "Audi Revolut F1 Team",
+                "country": "German",
+                "firstAppareance": 2026,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+                "teamId": "audi"
+              },
+              "position": "16",
+              "q1": "1:25.476",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:25.476",
+              "timingSegment": "Q1",
+              "lapsCompleted": 8
+            },
+            {
+              "driverId": "albon",
+              "driver": {
+                "name": "Alex",
+                "surname": "Albon",
+                "nationality": "Thai",
+                "birthday": "1996-03-23",
+                "number": 23,
+                "shortName": "ALB",
+                "url": "http://en.wikipedia.org/wiki/Alexander_Albon"
+              },
+              "teamId": "williams",
+              "team": {
+                "teamName": "Williams Racing",
+                "country": "British",
+                "firstAppareance": 1977,
+                "constructorsChampionships": 9,
+                "driversChampionships": 7,
+                "url": "https://en.wikipedia.org/wiki/Williams_Racing",
+                "teamId": "williams"
+              },
+              "position": "17",
+              "q1": "1:26.102",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:26.102",
+              "timingSegment": "Q1",
+              "lapsCompleted": 9
+            },
+            {
+              "driverId": "rafael_camara",
+              "driver": {
+                "name": "Rafael",
+                "surname": "Camara",
+                "number": 51,
+                "nationality": "Brazilian",
+                "birthday": "2005-05-05",
+                "shortName": "CAM",
+                "url": "https://en.wikipedia.org/wiki/Rafael_C%C3%A2mara"
+              },
+              "teamId": "haas",
+              "team": {
+                "teamName": "Haas F1 Team",
+                "country": "American",
+                "firstAppareance": 2016,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+                "teamId": "haas"
+              },
+              "position": "18",
+              "q1": "1:26.458",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:26.458",
+              "timingSegment": "Q1",
+              "lapsCompleted": 8
+            },
+            {
+              "driverId": "alonso",
+              "driver": {
+                "name": "Fernando",
+                "surname": "Alonso",
+                "nationality": "Spanish",
+                "birthday": "1981-07-29",
+                "number": 14,
+                "shortName": "ALO",
+                "url": "http://en.wikipedia.org/wiki/Fernando_Alonso"
+              },
+              "teamId": "aston_martin",
+              "team": {
+                "teamName": "Aston Martin F1 Team",
+                "country": "British",
+                "firstAppareance": 1959,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+                "teamId": "aston_martin"
+              },
+              "position": "19",
+              "q1": "1:26.513",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:26.513",
+              "timingSegment": "Q1",
+              "lapsCompleted": 9
+            },
+            {
+              "driverId": "stroll",
+              "driver": {
+                "name": "Lance",
+                "surname": "Stroll",
+                "nationality": "Canadian",
+                "birthday": "1998-10-29",
+                "number": 18,
+                "shortName": "STR",
+                "url": "http://en.wikipedia.org/wiki/Lance_Stroll"
+              },
+              "teamId": "aston_martin",
+              "team": {
+                "teamName": "Aston Martin F1 Team",
+                "country": "British",
+                "firstAppareance": 1959,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+                "teamId": "aston_martin"
+              },
+              "position": "20",
+              "q1": "1:26.810",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:26.810",
+              "timingSegment": "Q1",
+              "lapsCompleted": 9
+            },
+            {
+              "driverId": "bottas",
+              "driver": {
+                "name": "Valtteri",
+                "surname": "Bottas",
+                "nationality": "Finnish",
+                "birthday": "1989-08-28",
+                "number": 77,
+                "shortName": "BOT",
+                "url": "http://en.wikipedia.org/wiki/Valtteri_Bottas"
+              },
+              "teamId": "cadillac",
+              "team": {
+                "teamName": "Cadillac Formula 1 Team",
+                "country": "American",
+                "firstAppareance": 2026,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+                "teamId": "cadillac"
+              },
+              "position": "21",
+              "q1": "1:26.851",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:26.851",
+              "timingSegment": "Q1",
+              "lapsCompleted": 9
+            },
+            {
+              "driverId": "perez",
+              "driver": {
+                "name": "Sergio",
+                "surname": "Pérez",
+                "nationality": "Mexican",
+                "birthday": "1990-01-26",
+                "number": 11,
+                "shortName": "PER",
+                "url": "http://en.wikipedia.org/wiki/Sergio_P%C3%A9rez"
+              },
+              "teamId": "cadillac",
+              "team": {
+                "teamName": "Cadillac Formula 1 Team",
+                "country": "American",
+                "firstAppareance": 2026,
+                "constructorsChampionships": null,
+                "driversChampionships": null,
+                "url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+                "teamId": "cadillac"
+              },
+              "position": "22",
+              "q1": "1:26.994",
+              "q2": null,
+              "q3": null,
+              "bestLap": "1:26.994",
+              "timingSegment": "Q1",
+              "lapsCompleted": 9
+            }
+          ],
+          "apiSource": "https://api.jolpi.ca/ergast/f1/2026/23/qualifying/?limit=100",
+          "checkedDate": "2026-12-05"
         }
       }
     }
