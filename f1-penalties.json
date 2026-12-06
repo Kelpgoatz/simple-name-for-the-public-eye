@@ -2,6 +2,24 @@
   "season": 2026,
   "source": "https://www.formula1.com/en/results/2026/races",
   "races": {
+    "abu_dhabi_2026": {
+      "lawson": [
+        {
+          "note": "5s time penalty — exceeding track limits.",
+          "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        }
+      ],
+      "norris": [
+        {
+          "note": "5s time penalty — leaving the track and gaining an advantage.",
+          "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        },
+        {
+          "note": "Result penalty.",
+          "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        }
+      ]
+    },
     "australian_2026": {},
     "austrian_2026": {},
     "azerbaijan_2026": {
@@ -207,6 +225,11 @@
     "united_states_2026": {}
   },
   "coverage": {
+    "abu_dhabi_2026": {
+      "status": "checked",
+      "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
+      "unmatched": []
+    },
     "australian_2026": {
       "status": "checked",
       "source": "https://www.formula1.com/en/results/2026/races/1279/australia/race-result",

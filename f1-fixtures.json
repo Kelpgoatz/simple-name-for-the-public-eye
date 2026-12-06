@@ -9232,11 +9232,390 @@
       },
       "lengthKm": 5.281,
       "corners": 16,
-      "status": "SCHEDULED",
-      "fastestLap": null,
-      "results": [],
+      "status": "CONCLUDED",
+      "fastestLap": {
+        "driverId": "max_verstappen",
+        "teamId": "red_bull",
+        "time": "1:27.335"
+      },
+      "results": [
+        {
+          "position": "1",
+          "grid": "4",
+          "driverId": "max_verstappen",
+          "driver": {
+            "name": "Max",
+            "surname": "Verstappen",
+            "number": 3
+          },
+          "teamId": "red_bull",
+          "points": 25,
+          "time": "1:27:36.635",
+          "retired": null,
+          "fastLap": "1:27.335",
+          "lapsCompleted": 58,
+          "fastestLapRank": 1
+        },
+        {
+          "position": "2",
+          "grid": "5",
+          "driverId": "piastri",
+          "driver": {
+            "name": "Oscar",
+            "surname": "Piastri",
+            "number": 81
+          },
+          "teamId": "mclaren",
+          "points": 18,
+          "time": "+1.672",
+          "retired": null,
+          "fastLap": "1:28.070",
+          "lapsCompleted": 58,
+          "fastestLapRank": 6
+        },
+        {
+          "position": "3",
+          "grid": "2",
+          "driverId": "antonelli",
+          "driver": {
+            "name": "Andrea",
+            "surname": "Kimi Antonelli",
+            "number": 12
+          },
+          "teamId": "mercedes",
+          "points": 15,
+          "time": "+2.315",
+          "retired": null,
+          "fastLap": "1:28.226",
+          "lapsCompleted": 58,
+          "fastestLapRank": 8
+        },
+        {
+          "position": "4",
+          "grid": "7",
+          "driverId": "norris",
+          "driver": {
+            "name": "Lando",
+            "surname": "Norris",
+            "number": 1
+          },
+          "teamId": "mclaren",
+          "points": 12,
+          "time": "+8.790",
+          "retired": null,
+          "fastLap": "1:27.949",
+          "lapsCompleted": 58,
+          "fastestLapRank": 4
+        },
+        {
+          "position": "5",
+          "grid": "3",
+          "driverId": "russell",
+          "driver": {
+            "name": "George",
+            "surname": "Russell",
+            "number": 63
+          },
+          "teamId": "mercedes",
+          "points": 10,
+          "time": "+9.533",
+          "retired": null,
+          "fastLap": "1:27.850",
+          "lapsCompleted": 58,
+          "fastestLapRank": 3
+        },
+        {
+          "position": "6",
+          "grid": "6",
+          "driverId": "hamilton",
+          "driver": {
+            "name": "Lewis",
+            "surname": "Hamilton",
+            "number": 44
+          },
+          "teamId": "ferrari",
+          "points": 8,
+          "time": "+15.802",
+          "retired": null,
+          "fastLap": "1:27.508",
+          "lapsCompleted": 58,
+          "fastestLapRank": 2
+        },
+        {
+          "position": "7",
+          "grid": "8",
+          "driverId": "leclerc",
+          "driver": {
+            "name": "Charles",
+            "surname": "Leclerc",
+            "number": 16
+          },
+          "teamId": "ferrari",
+          "points": 6,
+          "time": "+17.050",
+          "retired": null,
+          "fastLap": "1:27.970",
+          "lapsCompleted": 58,
+          "fastestLapRank": 5
+        },
+        {
+          "position": "8",
+          "grid": "1",
+          "driverId": "hadjar",
+          "driver": {
+            "name": "Isack",
+            "surname": "Hadjar",
+            "number": 6
+          },
+          "teamId": "red_bull",
+          "points": 4,
+          "time": "+23.772",
+          "retired": null,
+          "fastLap": "1:28.109",
+          "lapsCompleted": 58,
+          "fastestLapRank": 7
+        },
+        {
+          "position": "9",
+          "grid": "11",
+          "driverId": "gasly",
+          "driver": {
+            "name": "Pierre",
+            "surname": "Gasly",
+            "number": 10
+          },
+          "teamId": "alpine",
+          "points": 2,
+          "time": "+1:14.443",
+          "retired": null,
+          "fastLap": "1:30.027",
+          "lapsCompleted": 58,
+          "fastestLapRank": 19
+        },
+        {
+          "position": "10",
+          "grid": "14",
+          "driverId": "bearman",
+          "driver": {
+            "name": "Oliver",
+            "surname": "Bearman",
+            "number": 87
+          },
+          "teamId": "haas",
+          "points": 1,
+          "time": "+1:23.174",
+          "retired": null,
+          "fastLap": "1:28.953",
+          "lapsCompleted": 58,
+          "fastestLapRank": 13
+        },
+        {
+          "position": "11",
+          "grid": "13",
+          "driverId": "colapinto",
+          "driver": {
+            "name": "Franco",
+            "surname": "Colapinto",
+            "number": 43
+          },
+          "teamId": "alpine",
+          "points": 0,
+          "time": "+1:25.366",
+          "retired": null,
+          "fastLap": "1:28.587",
+          "lapsCompleted": 58,
+          "fastestLapRank": 10
+        },
+        {
+          "position": "12",
+          "grid": "12",
+          "driverId": "hulkenberg",
+          "driver": {
+            "name": "Nico",
+            "surname": "Hulkenberg",
+            "number": 27
+          },
+          "teamId": "audi",
+          "points": 0,
+          "time": "+1:26.310",
+          "retired": null,
+          "fastLap": "1:28.816",
+          "lapsCompleted": 58,
+          "fastestLapRank": 12
+        },
+        {
+          "position": "13",
+          "grid": "10",
+          "driverId": "lawson",
+          "driver": {
+            "name": "Liam",
+            "surname": "Lawson",
+            "number": 30
+          },
+          "teamId": "rb",
+          "points": 0,
+          "time": "+1:26.852",
+          "retired": null,
+          "fastLap": "1:29.659",
+          "lapsCompleted": 58,
+          "fastestLapRank": 17
+        },
+        {
+          "position": "14",
+          "grid": "15",
+          "driverId": "sainz",
+          "driver": {
+            "name": "Carlos",
+            "surname": "Sainz",
+            "number": 55
+          },
+          "teamId": "williams",
+          "points": 0,
+          "time": "+1 lap",
+          "retired": null,
+          "fastLap": "1:29.357",
+          "lapsCompleted": 57,
+          "fastestLapRank": 15
+        },
+        {
+          "position": "15",
+          "grid": "18",
+          "driverId": "rafael_camara",
+          "driver": {
+            "name": "Rafael",
+            "surname": "Camara",
+            "number": 51
+          },
+          "teamId": "haas",
+          "points": 0,
+          "time": "+1 lap",
+          "retired": null,
+          "fastLap": "1:28.799",
+          "lapsCompleted": 57,
+          "fastestLapRank": 11
+        },
+        {
+          "position": "16",
+          "grid": "19",
+          "driverId": "alonso",
+          "driver": {
+            "name": "Fernando",
+            "surname": "Alonso",
+            "number": 14
+          },
+          "teamId": "aston_martin",
+          "points": 0,
+          "time": "+1 lap",
+          "retired": null,
+          "fastLap": "1:29.172",
+          "lapsCompleted": 57,
+          "fastestLapRank": 14
+        },
+        {
+          "position": "17",
+          "grid": "17",
+          "driverId": "albon",
+          "driver": {
+            "name": "Alex",
+            "surname": "Albon",
+            "number": 23
+          },
+          "teamId": "williams",
+          "points": 0,
+          "time": "+1 lap",
+          "retired": null,
+          "fastLap": "1:28.532",
+          "lapsCompleted": 57,
+          "fastestLapRank": 9
+        },
+        {
+          "position": "18",
+          "grid": "20",
+          "driverId": "stroll",
+          "driver": {
+            "name": "Lance",
+            "surname": "Stroll",
+            "number": 18
+          },
+          "teamId": "aston_martin",
+          "points": 0,
+          "time": "+1 lap",
+          "retired": null,
+          "fastLap": "1:29.479",
+          "lapsCompleted": 57,
+          "fastestLapRank": 16
+        },
+        {
+          "position": "19",
+          "grid": "22",
+          "driverId": "perez",
+          "driver": {
+            "name": "Sergio",
+            "surname": "Pérez",
+            "number": 11
+          },
+          "teamId": "cadillac",
+          "points": 0,
+          "time": "+2 laps",
+          "retired": null,
+          "fastLap": "1:30.157",
+          "lapsCompleted": 56,
+          "fastestLapRank": 20
+        },
+        {
+          "position": "20",
+          "grid": "16",
+          "driverId": "bortoleto",
+          "driver": {
+            "name": "Gabriel",
+            "surname": "Bortoleto",
+            "number": 5
+          },
+          "teamId": "audi",
+          "points": 0,
+          "time": null,
+          "retired": "Retired",
+          "fastLap": "1:29.754",
+          "lapsCompleted": 36,
+          "fastestLapRank": 18
+        },
+        {
+          "position": "21",
+          "grid": "21",
+          "driverId": "bottas",
+          "driver": {
+            "name": "Valtteri",
+            "surname": "Bottas",
+            "number": 77
+          },
+          "teamId": "cadillac",
+          "points": 0,
+          "time": null,
+          "retired": "Retired",
+          "fastLap": "1:31.568",
+          "lapsCompleted": 23,
+          "fastestLapRank": 21
+        },
+        {
+          "position": "22",
+          "grid": "9",
+          "driverId": "lindblad",
+          "driver": {
+            "name": "Arvid",
+            "surname": "Lindblad",
+            "number": 41
+          },
+          "teamId": "rb",
+          "points": 0,
+          "time": null,
+          "retired": "Retired",
+          "fastLap": null,
+          "lapsCompleted": 0,
+          "fastestLapRank": null
+        }
+      ],
       "resultsSource": "https://api.jolpi.ca/ergast/f1/2026/23/results/?limit=100"
     }
   ],
-  "updatedAt": "2026-11-29T22:57:38.012Z"
+  "updatedAt": "2026-12-06T18:56:06.029Z"
 }
