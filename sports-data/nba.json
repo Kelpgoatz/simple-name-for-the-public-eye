@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-06T02:42:13.870Z",
-  "fixturesUpdatedAt": "2026-12-06T02:42:13.870Z",
-  "standingsUpdatedAt": "2026-12-06T02:42:13.870Z",
+  "updatedAt": "2026-12-06T10:57:33.924Z",
+  "fixturesUpdatedAt": "2026-12-06T10:57:33.924Z",
+  "standingsUpdatedAt": "2026-12-06T10:57:33.924Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -9951,8 +9951,8 @@
         {
           "id": "401909452",
           "startTime": "2026-12-06T00:30:00.000Z",
-          "status": "live",
-          "statusDetail": "5:40 - 4th",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Little Caesars Arena",
           "home": {
             "id": "8",
@@ -9968,15 +9968,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
             "color": "#008348"
           },
-          "homeScore": 95,
-          "awayScore": 104,
-          "winner": null
+          "homeScore": 103,
+          "awayScore": 117,
+          "winner": "away"
         },
         {
           "id": "401909453",
           "startTime": "2026-12-06T03:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Moda Center",
           "home": {
             "id": "22",
@@ -9992,9 +9992,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
             "color": "#5d76a9"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 88,
+          "awayScore": 102,
+          "winner": "away"
         }
       ]
     },
@@ -10203,54 +10203,6 @@
           "winner": null
         },
         {
-          "id": "401937079",
-          "startTime": null,
-          "status": "scheduled",
-          "statusDetail": "Time TBC",
-          "venue": "",
-          "home": {
-            "id": "-1",
-            "name": "TBD",
-            "abbreviation": "TBD",
-            "logo": null,
-            "color": "#073d2e"
-          },
-          "away": {
-            "id": "-2",
-            "name": "TBD",
-            "abbreviation": "TBD",
-            "logo": null,
-            "color": "#073d2e"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
-          "id": "401937080",
-          "startTime": null,
-          "status": "scheduled",
-          "statusDetail": "Time TBC",
-          "venue": "",
-          "home": {
-            "id": "-1",
-            "name": "TBD",
-            "abbreviation": "TBD",
-            "logo": null,
-            "color": "#073d2e"
-          },
-          "away": {
-            "id": "24",
-            "name": "San Antonio Spurs",
-            "abbreviation": "SA",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-            "color": "#000000"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
           "id": "401937104",
           "startTime": "2026-12-08T00:30:00.000Z",
           "status": "scheduled",
@@ -10317,6 +10269,61 @@
             "abbreviation": "GS",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
             "color": "#fdb927"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "label": "Wed, 9 Dec 2026",
+      "startDate": "2026-12-09T00:00:00Z",
+      "matches": [
+        {
+          "id": "401937079",
+          "startTime": "2026-12-09T00:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "State Farm Arena",
+          "home": {
+            "id": "1",
+            "name": "Atlanta Hawks",
+            "abbreviation": "ATL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+            "color": "#c8102e"
+          },
+          "away": {
+            "id": "2",
+            "name": "Boston Celtics",
+            "abbreviation": "BOS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+            "color": "#008348"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
+          "id": "401937080",
+          "startTime": "2026-12-09T02:30:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "FedExForum",
+          "home": {
+            "id": "29",
+            "name": "Memphis Grizzlies",
+            "abbreviation": "MEM",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+            "color": "#5d76a9"
+          },
+          "away": {
+            "id": "24",
+            "name": "San Antonio Spurs",
+            "abbreviation": "SA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+            "color": "#000000"
           },
           "homeScore": null,
           "awayScore": null,
@@ -10402,6 +10409,30 @@
           "winner": null
         },
         {
+          "id": "401938680",
+          "startTime": "2026-12-11T00:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "Xfinity Mobile Arena",
+          "home": {
+            "id": "20",
+            "name": "Philadelphia 76ers",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+            "color": "#1d428a"
+          },
+          "away": {
+            "id": "8",
+            "name": "Detroit Pistons",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+            "color": "#1d428a"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
           "id": "401937110",
           "startTime": "2026-12-11T00:30:00.000Z",
           "status": "scheduled",
@@ -10468,6 +10499,30 @@
             "abbreviation": "TOR",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
             "color": "#d91244"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
+          "id": "401938765",
+          "startTime": "2026-12-11T01:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "American Airlines Center",
+          "home": {
+            "id": "6",
+            "name": "Dallas Mavericks",
+            "abbreviation": "DAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+            "color": "#0064b1"
+          },
+          "away": {
+            "id": "22",
+            "name": "Portland Trail Blazers",
+            "abbreviation": "POR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+            "color": "#e03a3e"
           },
           "homeScore": null,
           "awayScore": null,
@@ -32466,22 +32521,22 @@
         {
           "rank": 3,
           "team": {
-            "id": "8",
-            "name": "Detroit Pistons",
-            "abbreviation": "DET",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-            "color": "#1d428a"
+            "id": "2",
+            "name": "Boston Celtics",
+            "abbreviation": "BOS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+            "color": "#008348"
           },
-          "wins": 14,
-          "losses": 7,
+          "wins": 15,
+          "losses": 8,
           "draws": 0,
-          "played": 21,
+          "played": 23,
           "points": null,
           "percentage": null,
-          "winPct": 0.6666667,
+          "winPct": 0.65217394,
           "gamesBehind": 2.5,
-          "for": 2341,
-          "against": 2217
+          "for": 2560,
+          "against": 2368
         },
         {
           "rank": 4,
@@ -32506,11 +32561,11 @@
         {
           "rank": 5,
           "team": {
-            "id": "2",
-            "name": "Boston Celtics",
-            "abbreviation": "BOS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-            "color": "#008348"
+            "id": "8",
+            "name": "Detroit Pistons",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+            "color": "#1d428a"
           },
           "wins": 14,
           "losses": 8,
@@ -32520,8 +32575,8 @@
           "percentage": null,
           "winPct": 0.6363636,
           "gamesBehind": 3,
-          "for": 2443,
-          "against": 2265
+          "for": 2444,
+          "against": 2334
         },
         {
           "rank": 6,
@@ -32812,31 +32867,31 @@
         {
           "rank": 5,
           "team": {
-            "id": "22",
-            "name": "Portland Trail Blazers",
-            "abbreviation": "POR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-            "color": "#e03a3e"
-          },
-          "wins": 15,
-          "losses": 7,
-          "draws": 0,
-          "played": 22,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.6818182,
-          "gamesBehind": 3,
-          "for": 2552,
-          "against": 2412
-        },
-        {
-          "rank": 6,
-          "team": {
             "id": "29",
             "name": "Memphis Grizzlies",
             "abbreviation": "MEM",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
             "color": "#5d76a9"
+          },
+          "wins": 16,
+          "losses": 8,
+          "draws": 0,
+          "played": 24,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.6666667,
+          "gamesBehind": 3,
+          "for": 2778,
+          "against": 2603
+        },
+        {
+          "rank": 6,
+          "team": {
+            "id": "22",
+            "name": "Portland Trail Blazers",
+            "abbreviation": "POR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+            "color": "#e03a3e"
           },
           "wins": 15,
           "losses": 8,
@@ -32846,8 +32901,8 @@
           "percentage": null,
           "winPct": 0.65217394,
           "gamesBehind": 3.5,
-          "for": 2676,
-          "against": 2515
+          "for": 2640,
+          "against": 2514
         },
         {
           "rank": 7,

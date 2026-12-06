@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-06T02:42:13.870Z",
-  "fixturesUpdatedAt": "2026-12-06T02:42:13.870Z",
-  "standingsUpdatedAt": "2026-12-06T02:42:13.870Z",
+  "updatedAt": "2026-12-06T10:57:33.924Z",
+  "fixturesUpdatedAt": "2026-12-06T10:57:33.924Z",
+  "standingsUpdatedAt": "2026-12-06T10:57:33.924Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -2903,8 +2903,8 @@
         {
           "id": "401875312",
           "startTime": "2026-12-06T04:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "5",
@@ -2920,15 +2920,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
             "color": "#1f4fa2"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 101,
+          "awayScore": 81,
+          "winner": "home"
         },
         {
           "id": "401875325",
           "startTime": "2026-12-06T06:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "9",
@@ -2944,9 +2944,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 89,
+          "awayScore": 90,
+          "winner": "away"
         }
       ]
     },
@@ -5331,39 +5331,19 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png",
             "color": "#4370b7"
           },
-          "wins": 10,
+          "wins": 11,
           "losses": 6,
           "draws": 0,
-          "played": 16,
+          "played": 17,
           "points": null,
           "percentage": null,
-          "winPct": 0.625,
-          "gamesBehind": 1.5,
-          "for": 1577,
-          "against": 1477
+          "winPct": 0.64705884,
+          "gamesBehind": 1,
+          "for": 1678,
+          "against": 1558
         },
         {
           "rank": 3,
-          "team": {
-            "id": "9",
-            "name": "Sydney Kings",
-            "abbreviation": "SYD",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
-            "color": "#552583"
-          },
-          "wins": 9,
-          "losses": 6,
-          "draws": 0,
-          "played": 15,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.6,
-          "gamesBehind": 2,
-          "for": 1473,
-          "against": 1381
-        },
-        {
-          "rank": 4,
           "team": {
             "id": "3",
             "name": "Cairns Taipans",
@@ -5383,6 +5363,26 @@
           "against": 1637
         },
         {
+          "rank": 4,
+          "team": {
+            "id": "9",
+            "name": "Sydney Kings",
+            "abbreviation": "SYD",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
+            "color": "#552583"
+          },
+          "wins": 9,
+          "losses": 7,
+          "draws": 0,
+          "played": 16,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5625,
+          "gamesBehind": 2.5,
+          "for": 1562,
+          "against": 1471
+        },
+        {
           "rank": 5,
           "team": {
             "id": "7",
@@ -5391,16 +5391,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "wins": 8,
+          "wins": 9,
           "losses": 7,
           "draws": 0,
-          "played": 15,
+          "played": 16,
           "points": null,
           "percentage": null,
-          "winPct": 0.53333336,
-          "gamesBehind": 3,
-          "for": 1435,
-          "against": 1454
+          "winPct": 0.5625,
+          "gamesBehind": 2.5,
+          "for": 1525,
+          "against": 1543
         },
         {
           "rank": 6,
@@ -5432,15 +5432,15 @@
             "color": "#1f4fa2"
           },
           "wins": 7,
-          "losses": 9,
+          "losses": 10,
           "draws": 0,
-          "played": 16,
+          "played": 17,
           "points": null,
           "percentage": null,
-          "winPct": 0.4375,
-          "gamesBehind": 4.5,
-          "for": 1521,
-          "against": 1594
+          "winPct": 0.4117647,
+          "gamesBehind": 5,
+          "for": 1602,
+          "against": 1695
         },
         {
           "rank": 8,
