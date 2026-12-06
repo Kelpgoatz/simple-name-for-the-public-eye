@@ -16,7 +16,7 @@
         "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
         "teamId": "mercedes"
       },
-      "points": 709,
+      "points": 734,
       "position": 1,
       "wins": 13
     },
@@ -31,24 +31,9 @@
         "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
         "teamId": "ferrari"
       },
-      "points": 531,
+      "points": 545,
       "position": 2,
       "wins": 2
-    },
-    {
-      "teamId": "red_bull",
-      "team": {
-        "teamName": "Red Bull Racing",
-        "country": "Austrian",
-        "firstAppareance": 2005,
-        "constructorsChampionships": 6,
-        "driversChampionships": 8,
-        "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
-        "teamId": "red_bull"
-      },
-      "points": 456,
-      "position": 3,
-      "wins": 4
     },
     {
       "teamId": "mclaren",
@@ -61,9 +46,24 @@
         "url": "https://en.wikipedia.org/wiki/McLaren",
         "teamId": "mclaren"
       },
-      "points": 456,
-      "position": 4,
+      "points": 486,
+      "position": 3,
       "wins": 3
+    },
+    {
+      "teamId": "red_bull",
+      "team": {
+        "teamName": "Red Bull Racing",
+        "country": "Austrian",
+        "firstAppareance": 2005,
+        "constructorsChampionships": 6,
+        "driversChampionships": 8,
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+        "teamId": "red_bull"
+      },
+      "points": 485,
+      "position": 4,
+      "wins": 5
     },
     {
       "teamId": "rb",
@@ -91,7 +91,7 @@
         "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
         "teamId": "alpine"
       },
-      "points": 87,
+      "points": 89,
       "position": 6,
       "wins": 0
     },
@@ -106,7 +106,7 @@
         "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
         "teamId": "haas"
       },
-      "points": 31,
+      "points": 32,
       "position": 7,
       "wins": 0
     },
