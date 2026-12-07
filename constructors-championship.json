@@ -16,7 +16,7 @@
         "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
         "teamId": "mercedes"
       },
-      "points": 734,
+      "points": 736,
       "position": 1,
       "wins": 13
     },
@@ -36,21 +36,6 @@
       "wins": 2
     },
     {
-      "teamId": "mclaren",
-      "team": {
-        "teamName": "McLaren Formula 1 Team",
-        "country": "British",
-        "firstAppareance": 1966,
-        "constructorsChampionships": 10,
-        "driversChampionships": 13,
-        "url": "https://en.wikipedia.org/wiki/McLaren",
-        "teamId": "mclaren"
-      },
-      "points": 486,
-      "position": 3,
-      "wins": 3
-    },
-    {
       "teamId": "red_bull",
       "team": {
         "teamName": "Red Bull Racing",
@@ -62,8 +47,23 @@
         "teamId": "red_bull"
       },
       "points": 485,
-      "position": 4,
+      "position": 3,
       "wins": 5
+    },
+    {
+      "teamId": "mclaren",
+      "team": {
+        "teamName": "McLaren Formula 1 Team",
+        "country": "British",
+        "firstAppareance": 1966,
+        "constructorsChampionships": 10,
+        "driversChampionships": 13,
+        "url": "https://en.wikipedia.org/wiki/McLaren",
+        "teamId": "mclaren"
+      },
+      "points": 484,
+      "position": 4,
+      "wins": 3
     },
     {
       "teamId": "rb",
