@@ -9292,23 +9292,6 @@
         },
         {
           "position": "4",
-          "grid": "7",
-          "driverId": "norris",
-          "driver": {
-            "name": "Lando",
-            "surname": "Norris",
-            "number": 1
-          },
-          "teamId": "mclaren",
-          "points": 12,
-          "time": "+8.790",
-          "retired": null,
-          "fastLap": "1:27.949",
-          "lapsCompleted": 58,
-          "fastestLapRank": 4
-        },
-        {
-          "position": "5",
           "grid": "3",
           "driverId": "russell",
           "driver": {
@@ -9317,12 +9300,29 @@
             "number": 63
           },
           "teamId": "mercedes",
-          "points": 10,
+          "points": 12,
           "time": "+9.533",
           "retired": null,
           "fastLap": "1:27.850",
           "lapsCompleted": 58,
           "fastestLapRank": 3
+        },
+        {
+          "position": "5",
+          "grid": "7",
+          "driverId": "norris",
+          "driver": {
+            "name": "Lando",
+            "surname": "Norris",
+            "number": 1
+          },
+          "teamId": "mclaren",
+          "points": 10,
+          "time": "+13.790",
+          "retired": null,
+          "fastLap": "1:27.949",
+          "lapsCompleted": 58,
+          "fastestLapRank": 4
         },
         {
           "position": "6",
@@ -9617,5 +9617,5 @@
       "resultsSource": "https://api.jolpi.ca/ergast/f1/2026/23/results/?limit=100"
     }
   ],
-  "updatedAt": "2026-12-06T18:56:06.029Z"
+  "updatedAt": "2026-12-07T01:17:12.237Z"
 }
