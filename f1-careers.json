@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-06T00:59:06.983Z",
+  "updatedAt": "2026-12-07T01:14:11.859Z",
   "source": {
     "name": "Jolpica F1",
     "url": "https://api.jolpi.ca/ergast/f1/",
@@ -11,31 +11,33 @@
       "kind": "driver",
       "sourceId": "antonelli",
       "sourceName": "Andrea Kimi Antonelli",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/antonelli/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2025,
       "lastSeason": 2026,
       "totals": {
-        "starts": 46,
-        "entries": 46,
+        "starts": 47,
+        "entries": 47,
         "wins": 10,
-        "podiums": 20,
+        "podiums": 21,
         "poleStarts": 7,
-        "titles": 0
+        "titles": 1
       },
       "averages": {
-        "winRate": 21.73913043478261,
-        "podiumsPerStart": 0.43478260869565216,
-        "finish": 5.642857142857143,
-        "grid": 6.434782608695652
+        "winRate": 21.27659574468085,
+        "podiumsPerStart": 0.44680851063829785,
+        "finish": 5.5813953488372094,
+        "grid": 6.340425531914893
       },
-      "titleYears": [],
+      "titleYears": [
+        2026
+      ],
       "bestChampionship": {
         "id": "antonelli",
-        "season": 2025,
-        "position": 7,
-        "points": 150
+        "season": 2026,
+        "position": 1,
+        "points": 442
       },
       "bestResult": {
         "season": 2026,
@@ -55,11 +57,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 10,
-          "podiums": 17,
-          "championship": null,
-          "complete": false
+          "podiums": 18,
+          "championship": 1,
+          "complete": true
         },
         {
           "season": 2025,
@@ -77,24 +79,24 @@
       "kind": "driver",
       "sourceId": "max_verstappen",
       "sourceName": "Max Verstappen",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/max_verstappen/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2015,
       "lastSeason": 2026,
       "totals": {
-        "starts": 255,
-        "entries": 255,
-        "wins": 75,
-        "podiums": 140,
+        "starts": 256,
+        "entries": 256,
+        "wins": 76,
+        "podiums": 141,
         "poleStarts": 51,
         "titles": 4
       },
       "averages": {
-        "winRate": 29.411764705882355,
-        "podiumsPerStart": 0.5490196078431373,
-        "finish": 3.520361990950226,
-        "grid": 4.937007874015748
+        "winRate": 29.6875,
+        "podiumsPerStart": 0.55078125,
+        "finish": 3.509009009009009,
+        "grid": 4.933333333333334
       },
       "titleYears": [
         2021,
@@ -110,27 +112,27 @@
       },
       "bestResult": {
         "season": 2026,
-        "round": 21,
-        "race": "Las Vegas Grand Prix",
-        "date": "2026-11-22",
-        "url": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
+        "round": 23,
+        "race": "Abu Dhabi Grand Prix",
+        "date": "2026-12-06",
+        "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
         "driverId": "max_verstappen",
         "driverName": "Max Verstappen",
         "constructorId": "red_bull",
         "position": 1,
         "positionText": "1",
-        "grid": 1,
+        "grid": 4,
         "points": 25,
         "status": "Finished"
       },
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
-          "wins": 4,
-          "podiums": 13,
-          "championship": null,
-          "complete": false
+          "starts": 23,
+          "wins": 5,
+          "podiums": 14,
+          "championship": 2,
+          "complete": true
         },
         {
           "season": 2025,
@@ -228,31 +230,31 @@
       "kind": "driver",
       "sourceId": "russell",
       "sourceName": "George Russell",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/russell/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2019,
       "lastSeason": 2026,
       "totals": {
-        "starts": 174,
-        "entries": 174,
+        "starts": 175,
+        "entries": 175,
         "wins": 8,
         "podiums": 33,
         "poleStarts": 14,
         "titles": 0
       },
       "averages": {
-        "winRate": 4.597701149425287,
-        "podiumsPerStart": 0.1896551724137931,
-        "finish": 8.083870967741936,
-        "grid": 8.543859649122806
+        "winRate": 4.571428571428571,
+        "podiumsPerStart": 0.18857142857142858,
+        "finish": 8.057692307692308,
+        "grid": 8.511627906976743
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "russell",
-        "season": 2025,
-        "position": 4,
-        "points": 319
+        "season": 2026,
+        "position": 3,
+        "points": 294
       },
       "bestResult": {
         "season": 2026,
@@ -272,11 +274,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 3,
           "podiums": 9,
-          "championship": null,
-          "complete": false
+          "championship": 3,
+          "complete": true
         },
         {
           "season": 2025,
@@ -338,28 +340,144 @@
       "complete": true,
       "missingChampionshipYears": []
     },
+    "norris": {
+      "kind": "driver",
+      "sourceId": "norris",
+      "sourceName": "Lando Norris",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
+      "source": "https://api.jolpi.ca/ergast/f1/drivers/norris/results/",
+      "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
+      "firstSeason": 2019,
+      "lastSeason": 2026,
+      "totals": {
+        "starts": 173,
+        "entries": 175,
+        "wins": 14,
+        "podiums": 51,
+        "poleStarts": 20,
+        "titles": 1
+      },
+      "averages": {
+        "winRate": 8.092485549132949,
+        "podiumsPerStart": 0.2947976878612717,
+        "finish": 6.211180124223603,
+        "grid": 6.364161849710983
+      },
+      "titleYears": [
+        2025
+      ],
+      "bestChampionship": {
+        "id": "norris",
+        "season": 2025,
+        "position": 1,
+        "points": 423
+      },
+      "bestResult": {
+        "season": 2026,
+        "round": 20,
+        "race": "Brazilian Grand Prix",
+        "date": "2026-11-08",
+        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix",
+        "driverId": "norris",
+        "driverName": "Lando Norris",
+        "constructorId": "mclaren",
+        "position": 1,
+        "positionText": "1",
+        "grid": 1,
+        "points": 25,
+        "status": "Finished"
+      },
+      "seasons": [
+        {
+          "season": 2026,
+          "starts": 22,
+          "wins": 3,
+          "podiums": 7,
+          "championship": 4,
+          "complete": true
+        },
+        {
+          "season": 2025,
+          "starts": 24,
+          "wins": 7,
+          "podiums": 18,
+          "championship": 1,
+          "complete": true
+        },
+        {
+          "season": 2024,
+          "starts": 24,
+          "wins": 4,
+          "podiums": 13,
+          "championship": 2,
+          "complete": true
+        },
+        {
+          "season": 2023,
+          "starts": 22,
+          "wins": 0,
+          "podiums": 7,
+          "championship": 6,
+          "complete": true
+        },
+        {
+          "season": 2022,
+          "starts": 22,
+          "wins": 0,
+          "podiums": 1,
+          "championship": 7,
+          "complete": true
+        },
+        {
+          "season": 2021,
+          "starts": 22,
+          "wins": 0,
+          "podiums": 4,
+          "championship": 6,
+          "complete": true
+        },
+        {
+          "season": 2020,
+          "starts": 17,
+          "wins": 0,
+          "podiums": 1,
+          "championship": 9,
+          "complete": true
+        },
+        {
+          "season": 2019,
+          "starts": 20,
+          "wins": 0,
+          "podiums": 0,
+          "championship": 11,
+          "complete": true
+        }
+      ],
+      "complete": true,
+      "missingChampionshipYears": []
+    },
     "hamilton": {
       "kind": "driver",
       "sourceId": "hamilton",
       "sourceName": "Lewis Hamilton",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/hamilton/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2007,
       "lastSeason": 2026,
       "totals": {
-        "starts": 402,
-        "entries": 402,
+        "starts": 403,
+        "entries": 403,
         "wins": 106,
         "podiums": 209,
         "poleStarts": 105,
         "titles": 7
       },
       "averages": {
-        "winRate": 26.368159203980102,
-        "podiumsPerStart": 0.5199004975124378,
-        "finish": 3.8831521739130435,
-        "grid": 4.708955223880597
+        "winRate": 26.302729528535977,
+        "podiumsPerStart": 0.5186104218362283,
+        "finish": 3.888888888888889,
+        "grid": 4.712158808933003
       },
       "titleYears": [
         2008,
@@ -394,11 +512,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 1,
           "podiums": 7,
-          "championship": null,
-          "complete": false
+          "championship": 5,
+          "complete": true
         },
         {
           "season": 2025,
@@ -556,144 +674,28 @@
       "complete": true,
       "missingChampionshipYears": []
     },
-    "norris": {
-      "kind": "driver",
-      "sourceId": "norris",
-      "sourceName": "Lando Norris",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
-      "source": "https://api.jolpi.ca/ergast/f1/drivers/norris/results/",
-      "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
-      "firstSeason": 2019,
-      "lastSeason": 2026,
-      "totals": {
-        "starts": 172,
-        "entries": 174,
-        "wins": 14,
-        "podiums": 51,
-        "poleStarts": 20,
-        "titles": 1
-      },
-      "averages": {
-        "winRate": 8.13953488372093,
-        "podiumsPerStart": 0.29651162790697677,
-        "finish": 6.21875,
-        "grid": 6.3604651162790695
-      },
-      "titleYears": [
-        2025
-      ],
-      "bestChampionship": {
-        "id": "norris",
-        "season": 2025,
-        "position": 1,
-        "points": 423
-      },
-      "bestResult": {
-        "season": 2026,
-        "round": 20,
-        "race": "Brazilian Grand Prix",
-        "date": "2026-11-08",
-        "url": "https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix",
-        "driverId": "norris",
-        "driverName": "Lando Norris",
-        "constructorId": "mclaren",
-        "position": 1,
-        "positionText": "1",
-        "grid": 1,
-        "points": 25,
-        "status": "Finished"
-      },
-      "seasons": [
-        {
-          "season": 2026,
-          "starts": 21,
-          "wins": 3,
-          "podiums": 7,
-          "championship": null,
-          "complete": false
-        },
-        {
-          "season": 2025,
-          "starts": 24,
-          "wins": 7,
-          "podiums": 18,
-          "championship": 1,
-          "complete": true
-        },
-        {
-          "season": 2024,
-          "starts": 24,
-          "wins": 4,
-          "podiums": 13,
-          "championship": 2,
-          "complete": true
-        },
-        {
-          "season": 2023,
-          "starts": 22,
-          "wins": 0,
-          "podiums": 7,
-          "championship": 6,
-          "complete": true
-        },
-        {
-          "season": 2022,
-          "starts": 22,
-          "wins": 0,
-          "podiums": 1,
-          "championship": 7,
-          "complete": true
-        },
-        {
-          "season": 2021,
-          "starts": 22,
-          "wins": 0,
-          "podiums": 4,
-          "championship": 6,
-          "complete": true
-        },
-        {
-          "season": 2020,
-          "starts": 17,
-          "wins": 0,
-          "podiums": 1,
-          "championship": 9,
-          "complete": true
-        },
-        {
-          "season": 2019,
-          "starts": 20,
-          "wins": 0,
-          "podiums": 0,
-          "championship": 11,
-          "complete": true
-        }
-      ],
-      "complete": true,
-      "missingChampionshipYears": []
-    },
     "leclerc": {
       "kind": "driver",
       "sourceId": "leclerc",
       "sourceName": "Charles Leclerc",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/leclerc/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2018,
       "lastSeason": 2026,
       "totals": {
-        "starts": 194,
-        "entries": 195,
+        "starts": 195,
+        "entries": 196,
         "wins": 9,
         "podiums": 56,
         "poleStarts": 27,
         "titles": 0
       },
       "averages": {
-        "winRate": 4.639175257731959,
-        "podiumsPerStart": 0.28865979381443296,
-        "finish": 5.383233532934132,
-        "grid": 6.170103092783505
+        "winRate": 4.615384615384616,
+        "podiumsPerStart": 0.28717948717948716,
+        "finish": 5.392857142857143,
+        "grid": 6.17948717948718
       },
       "titleYears": [],
       "bestChampionship": {
@@ -720,11 +722,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 1,
           "podiums": 6,
-          "championship": null,
-          "complete": false
+          "championship": 6,
+          "complete": true
         },
         {
           "season": 2025,
@@ -798,24 +800,24 @@
       "kind": "driver",
       "sourceId": "piastri",
       "sourceName": "Oscar Piastri",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/piastri/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2023,
       "lastSeason": 2026,
       "totals": {
-        "starts": 90,
-        "entries": 92,
+        "starts": 91,
+        "entries": 93,
         "wins": 9,
-        "podiums": 30,
+        "podiums": 31,
         "poleStarts": 6,
         "titles": 0
       },
       "averages": {
-        "winRate": 10,
-        "podiumsPerStart": 0.3333333333333333,
-        "finish": 5.7976190476190474,
-        "grid": 6.088888888888889
+        "winRate": 9.89010989010989,
+        "podiumsPerStart": 0.34065934065934067,
+        "finish": 5.752941176470588,
+        "grid": 6.076923076923077
       },
       "titleYears": [],
       "bestChampionship": {
@@ -842,11 +844,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 20,
+          "starts": 21,
           "wins": 0,
-          "podiums": 4,
-          "championship": null,
-          "complete": false
+          "podiums": 5,
+          "championship": 7,
+          "complete": true
         },
         {
           "season": 2025,
@@ -880,31 +882,31 @@
       "kind": "driver",
       "sourceId": "hadjar",
       "sourceName": "Isack Hadjar",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/hadjar/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2025,
       "lastSeason": 2026,
       "totals": {
-        "starts": 43,
-        "entries": 43,
+        "starts": 44,
+        "entries": 44,
         "wins": 0,
         "podiums": 4,
-        "poleStarts": 0,
+        "poleStarts": 1,
         "titles": 0
       },
       "averages": {
         "winRate": 0,
-        "podiumsPerStart": 0.09302325581395349,
-        "finish": 9.282051282051283,
-        "grid": 9.186046511627907
+        "podiumsPerStart": 0.09090909090909091,
+        "finish": 9.25,
+        "grid": 9
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "hadjar",
-        "season": 2025,
-        "position": 12,
-        "points": 51
+        "season": 2026,
+        "position": 8,
+        "points": 130
       },
       "bestResult": {
         "season": 2026,
@@ -924,11 +926,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 19,
+          "starts": 20,
           "wins": 0,
           "podiums": 3,
-          "championship": null,
-          "complete": false
+          "championship": 8,
+          "complete": true
         },
         {
           "season": 2025,
@@ -946,14 +948,14 @@
       "kind": "driver",
       "sourceId": "lawson",
       "sourceName": "Liam Lawson",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/lawson/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2023,
       "lastSeason": 2026,
       "totals": {
-        "starts": 57,
-        "entries": 57,
+        "starts": 58,
+        "entries": 58,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -962,15 +964,15 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 10.627450980392156,
-        "grid": 11.912280701754385
+        "finish": 10.673076923076923,
+        "grid": 11.879310344827585
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "lawson",
-        "season": 2025,
-        "position": 14,
-        "points": 38
+        "season": 2026,
+        "position": 9,
+        "points": 91
       },
       "bestResult": {
         "season": 2026,
@@ -990,11 +992,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 9,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1028,24 +1030,24 @@
       "kind": "driver",
       "sourceId": "gasly",
       "sourceName": "Pierre Gasly",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/gasly/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2017,
       "lastSeason": 2026,
       "totals": {
-        "starts": 199,
-        "entries": 200,
+        "starts": 200,
+        "entries": 201,
         "wins": 1,
         "podiums": 5,
         "poleStarts": 1,
         "titles": 0
       },
       "averages": {
-        "winRate": 0.5025125628140703,
-        "podiumsPerStart": 0.02512562814070352,
-        "finish": 10.565714285714286,
-        "grid": 11.256410256410257
+        "winRate": 0.5,
+        "podiumsPerStart": 0.025,
+        "finish": 10.556818181818182,
+        "grid": 11.255102040816327
       },
       "titleYears": [],
       "bestChampionship": {
@@ -1072,11 +1074,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 10,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1158,14 +1160,14 @@
       "kind": "driver",
       "sourceId": "arvid_lindblad",
       "sourceName": "Arvid Lindblad",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/arvid_lindblad/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2026,
       "lastSeason": 2026,
       "totals": {
-        "starts": 21,
-        "entries": 22,
+        "starts": 22,
+        "entries": 23,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -1175,10 +1177,15 @@
         "winRate": 0,
         "podiumsPerStart": 0,
         "finish": 10.166666666666666,
-        "grid": 11.380952380952381
+        "grid": 11.272727272727273
       },
       "titleYears": [],
-      "bestChampionship": null,
+      "bestChampionship": {
+        "id": "arvid_lindblad",
+        "season": 2026,
+        "position": 11,
+        "points": 38
+      },
       "bestResult": {
         "season": 2026,
         "round": 6,
@@ -1197,11 +1204,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 21,
+          "starts": 22,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 11,
+          "complete": true
         }
       ],
       "complete": true,
@@ -1211,14 +1218,14 @@
       "kind": "driver",
       "sourceId": "colapinto",
       "sourceName": "Franco Colapinto",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/colapinto/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2024,
       "lastSeason": 2026,
       "totals": {
-        "starts": 48,
-        "entries": 49,
+        "starts": 49,
+        "entries": 50,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -1227,15 +1234,15 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 13.142857142857142,
-        "grid": 14.770833333333334
+        "finish": 13.093023255813954,
+        "grid": 14.73469387755102
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "colapinto",
-        "season": 2024,
-        "position": 19,
-        "points": 5
+        "season": 2026,
+        "position": 12,
+        "points": 35
       },
       "bestResult": {
         "season": 2026,
@@ -1255,11 +1262,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 12,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1285,14 +1292,14 @@
       "kind": "driver",
       "sourceId": "bearman",
       "sourceName": "Oliver Bearman",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/bearman/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2024,
       "lastSeason": 2026,
       "totals": {
-        "starts": 49,
-        "entries": 49,
+        "starts": 50,
+        "entries": 50,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -1301,15 +1308,15 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 11.463414634146341,
-        "grid": 14.122448979591837
+        "finish": 11.428571428571429,
+        "grid": 14.12
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "bearman",
-        "season": 2025,
+        "season": 2026,
         "position": 13,
-        "points": 41
+        "points": 24
       },
       "bestResult": {
         "season": 2025,
@@ -1329,11 +1336,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 13,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1359,14 +1366,14 @@
       "kind": "driver",
       "sourceId": "bortoleto",
       "sourceName": "Gabriel Bortoleto",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/bortoleto/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2025,
       "lastSeason": 2026,
       "totals": {
-        "starts": 45,
-        "entries": 46,
+        "starts": 46,
+        "entries": 47,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -1376,14 +1383,14 @@
         "winRate": 0,
         "podiumsPerStart": 0,
         "finish": 12.538461538461538,
-        "grid": 13.733333333333333
+        "grid": 13.782608695652174
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "bortoleto",
-        "season": 2025,
-        "position": 19,
-        "points": 19
+        "season": 2026,
+        "position": 14,
+        "points": 15
       },
       "bestResult": {
         "season": 2025,
@@ -1403,11 +1410,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 21,
+          "starts": 22,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 14,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1425,14 +1432,14 @@
       "kind": "driver",
       "sourceId": "hulkenberg",
       "sourceName": "Nico Hülkenberg",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/hulkenberg/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2010,
       "lastSeason": 2026,
       "totals": {
-        "starts": 274,
-        "entries": 276,
+        "starts": 275,
+        "entries": 277,
         "wins": 0,
         "podiums": 1,
         "poleStarts": 1,
@@ -1440,9 +1447,9 @@
       },
       "averages": {
         "winRate": 0,
-        "podiumsPerStart": 0.0036496350364963502,
-        "finish": 10.393805309734514,
-        "grid": 11.205128205128204
+        "podiumsPerStart": 0.0036363636363636364,
+        "finish": 10.400881057268723,
+        "grid": 11.208029197080291
       },
       "titleYears": [],
       "bestChampionship": {
@@ -1469,11 +1476,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 21,
+          "starts": 22,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 15,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1595,24 +1602,24 @@
       "kind": "driver",
       "sourceId": "sainz",
       "sourceName": "Carlos Sainz",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/sainz/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2015,
       "lastSeason": 2026,
       "totals": {
-        "starts": 252,
-        "entries": 254,
+        "starts": 253,
+        "entries": 255,
         "wins": 4,
         "podiums": 29,
         "poleStarts": 6,
         "titles": 0
       },
       "averages": {
-        "winRate": 1.5873015873015872,
-        "podiumsPerStart": 0.11507936507936507,
-        "finish": 8.2,
-        "grid": 9.51792828685259
+        "winRate": 1.5810276679841897,
+        "podiumsPerStart": 0.11462450592885376,
+        "finish": 8.227488151658768,
+        "grid": 9.53968253968254
       },
       "titleYears": [],
       "bestChampionship": {
@@ -1639,11 +1646,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 16,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1741,7 +1748,7 @@
       "kind": "driver",
       "sourceId": "ocon",
       "sourceName": "Esteban Ocon",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/ocon/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2016,
@@ -1788,8 +1795,8 @@
           "starts": 18,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 17,
+          "complete": true
         },
         {
           "season": 2025,
@@ -1871,24 +1878,24 @@
       "kind": "driver",
       "sourceId": "alonso",
       "sourceName": "Fernando Alonso",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/alonso/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2001,
       "lastSeason": 2026,
       "totals": {
-        "starts": 448,
-        "entries": 450,
+        "starts": 449,
+        "entries": 451,
         "wins": 32,
         "podiums": 106,
         "poleStarts": 22,
         "titles": 2
       },
       "averages": {
-        "winRate": 7.142857142857142,
-        "podiumsPerStart": 0.23660714285714285,
-        "finish": 6.983651226158038,
-        "grid": 9.171875
+        "winRate": 7.126948775055679,
+        "podiumsPerStart": 0.23608017817371937,
+        "finish": 7.008152173913044,
+        "grid": 9.193763919821826
       },
       "titleYears": [
         2005,
@@ -1918,11 +1925,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 18,
+          "complete": true
         },
         {
           "season": 2025,
@@ -2108,14 +2115,14 @@
       "kind": "driver",
       "sourceId": "albon",
       "sourceName": "Alexander Albon",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/albon/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2019,
       "lastSeason": 2026,
       "totals": {
-        "starts": 148,
-        "entries": 151,
+        "starts": 149,
+        "entries": 152,
         "wins": 0,
         "podiums": 2,
         "poleStarts": 0,
@@ -2123,9 +2130,9 @@
       },
       "averages": {
         "winRate": 0,
-        "podiumsPerStart": 0.013513513513513514,
-        "finish": 11,
-        "grid": 12.582191780821917
+        "podiumsPerStart": 0.013422818791946308,
+        "finish": 11.048387096774194,
+        "grid": 12.612244897959183
       },
       "titleYears": [],
       "bestChampionship": {
@@ -2152,11 +2159,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 20,
+          "starts": 21,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 19,
+          "complete": true
         },
         {
           "season": 2025,
@@ -2214,7 +2221,7 @@
       "kind": "driver",
       "sourceId": "tsunoda",
       "sourceName": "Yuki Tsunoda",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/tsunoda/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2021,
@@ -2261,8 +2268,8 @@
           "starts": 3,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 20,
+          "complete": true
         },
         {
           "season": 2025,
@@ -2312,7 +2319,7 @@
       "kind": "driver",
       "sourceId": "ryo_hirakawa",
       "sourceName": "Ryo Hirakawa",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/ryo_hirakawa/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2026,
@@ -2332,7 +2339,12 @@
         "grid": 18
       },
       "titleYears": [],
-      "bestChampionship": null,
+      "bestChampionship": {
+        "id": "ryo_hirakawa",
+        "season": 2026,
+        "position": 21,
+        "points": 1
+      },
       "bestResult": {
         "season": 2026,
         "round": 19,
@@ -2354,8 +2366,8 @@
           "starts": 1,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 21,
+          "complete": true
         }
       ],
       "complete": true,
@@ -2365,14 +2377,14 @@
       "kind": "driver",
       "sourceId": "stroll",
       "sourceName": "Lance Stroll",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/stroll/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2017,
       "lastSeason": 2026,
       "totals": {
-        "starts": 211,
-        "entries": 213,
+        "starts": 212,
+        "entries": 214,
         "wins": 0,
         "podiums": 3,
         "poleStarts": 1,
@@ -2380,9 +2392,9 @@
       },
       "averages": {
         "winRate": 0,
-        "podiumsPerStart": 0.014218009478672985,
-        "finish": 11.744186046511627,
-        "grid": 14.4688995215311
+        "podiumsPerStart": 0.014150943396226415,
+        "finish": 11.780346820809248,
+        "grid": 14.495238095238095
       },
       "titleYears": [],
       "bestChampionship": {
@@ -2409,11 +2421,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 22,
+          "complete": true
         },
         {
           "season": 2025,
@@ -2495,24 +2507,24 @@
       "kind": "driver",
       "sourceId": "bottas",
       "sourceName": "Valtteri Bottas",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/bottas/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2013,
       "lastSeason": 2026,
       "totals": {
-        "starts": 267,
-        "entries": 269,
+        "starts": 268,
+        "entries": 270,
         "wins": 10,
         "podiums": 67,
         "poleStarts": 20,
         "titles": 0
       },
       "averages": {
-        "winRate": 3.7453183520599254,
-        "podiumsPerStart": 0.250936329588015,
+        "winRate": 3.731343283582089,
+        "podiumsPerStart": 0.25,
         "finish": 8.327586206896552,
-        "grid": 8.969924812030076
+        "grid": 9.014981273408239
       },
       "titleYears": [],
       "bestChampionship": {
@@ -2539,11 +2551,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 21,
+          "starts": 22,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 23,
+          "complete": true
         },
         {
           "season": 2024,
@@ -2649,24 +2661,24 @@
       "kind": "driver",
       "sourceId": "perez",
       "sourceName": "Sergio Pérez",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/perez/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2011,
       "lastSeason": 2026,
       "totals": {
-        "starts": 304,
-        "entries": 305,
+        "starts": 305,
+        "entries": 306,
         "wins": 6,
         "podiums": 39,
         "poleStarts": 3,
         "titles": 0
       },
       "averages": {
-        "winRate": 1.9736842105263157,
-        "podiumsPerStart": 0.12828947368421054,
-        "finish": 8.50561797752809,
-        "grid": 10.550335570469798
+        "winRate": 1.9672131147540985,
+        "podiumsPerStart": 0.12786885245901639,
+        "finish": 8.544776119402986,
+        "grid": 10.588628762541806
       },
       "titleYears": [],
       "bestChampionship": {
@@ -2693,11 +2705,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 24,
+          "complete": true
         },
         {
           "season": 2024,
@@ -2819,14 +2831,14 @@
       "kind": "driver",
       "sourceId": "rafael_camara",
       "sourceName": "Rafael Camara",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/rafael_camara/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2026,
       "lastSeason": 2026,
       "totals": {
-        "starts": 3,
-        "entries": 3,
+        "starts": 4,
+        "entries": 4,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -2835,22 +2847,27 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 17.333333333333332,
-        "grid": 14.666666666666666
+        "finish": 16.75,
+        "grid": 15.5
       },
       "titleYears": [],
-      "bestChampionship": null,
+      "bestChampionship": {
+        "id": "rafael_camara",
+        "season": 2026,
+        "position": 25,
+        "points": 0
+      },
       "bestResult": {
         "season": 2026,
-        "round": 22,
-        "race": "Qatar Grand Prix",
-        "date": "2026-11-29",
-        "url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
+        "round": 23,
+        "race": "Abu Dhabi Grand Prix",
+        "date": "2026-12-06",
+        "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
         "driverId": "rafael_camara",
         "driverName": "Rafael Camara",
         "constructorId": "haas",
-        "position": 16,
-        "positionText": "16",
+        "position": 15,
+        "positionText": "15",
         "grid": 18,
         "points": 0,
         "status": "Lapped"
@@ -2858,11 +2875,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 3,
+          "starts": 4,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 25,
+          "complete": true
         }
       ],
       "complete": true,
@@ -2872,7 +2889,7 @@
       "kind": "driver",
       "sourceId": "jak_crawford",
       "sourceName": "Jak Crawford",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/jak_crawford/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -2902,7 +2919,7 @@
       "kind": "driver",
       "sourceId": "leonardo_fornaroli",
       "sourceName": "Leonardo Fornaroli",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/leonardo_fornaroli/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -2932,7 +2949,7 @@
       "kind": "driver",
       "sourceId": "paul_aron",
       "sourceName": "Paul Aron",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/paul_aron/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -2962,7 +2979,7 @@
       "kind": "driver",
       "sourceId": "dino_beganovic",
       "sourceName": "Dino Beganovic",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/dino_beganovic/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -2992,7 +3009,7 @@
       "kind": "driver",
       "sourceId": "ayumu_iwasa",
       "sourceName": "Ayumu Iwasa",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/ayumu_iwasa/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3022,7 +3039,7 @@
       "kind": "driver",
       "sourceId": "frederik_vesti",
       "sourceName": "Frederik Vesti",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/frederik_vesti/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3052,7 +3069,7 @@
       "kind": "driver",
       "sourceId": "colton_herta",
       "sourceName": "Colton Herta",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/colton_herta/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3082,7 +3099,7 @@
       "kind": "driver",
       "sourceId": "luke_browning",
       "sourceName": "Luke Browning",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/luke_browning/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3112,7 +3129,7 @@
       "kind": "driver",
       "sourceId": "nikola_tsolov",
       "sourceName": "Nikola Tsolov",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/nikola_tsolov/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3142,7 +3159,7 @@
       "kind": "driver",
       "sourceId": "gabriele_mini",
       "sourceName": "Gabriele Mini",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/gabriele_mini/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3172,7 +3189,7 @@
       "kind": "driver",
       "sourceId": "freddie_slater",
       "sourceName": "Freddie Slater",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/freddie_slater/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": null,
@@ -3202,7 +3219,7 @@
       "kind": "driver",
       "sourceId": "vandoorne",
       "sourceName": "Stoffel Vandoorne",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/drivers/vandoorne/results/",
       "scope": "Formula 1 World Championship Grand Prix results only; sprint results are excluded.",
       "firstSeason": 2016,
@@ -3278,24 +3295,24 @@
       "kind": "team",
       "sourceId": "alpine",
       "sourceName": "Alpine F1 Team",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/alpine/results/",
       "scope": "Exact Jolpica constructor identity “Alpine F1 Team” (alpine). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 2021,
       "lastSeason": 2026,
       "totals": {
-        "starts": 136,
-        "entries": 136,
+        "starts": 137,
+        "entries": 137,
         "wins": 1,
         "podiums": 6,
         "poleStarts": 1,
         "titles": 0
       },
       "averages": {
-        "winRate": 0.7352941176470588,
-        "podiumsPerStart": 0.04411764705882353,
-        "finish": 10.98728813559322,
-        "grid": 12.044776119402986
+        "winRate": 0.7299270072992701,
+        "podiumsPerStart": 0.043795620437956206,
+        "finish": 10.978991596638656,
+        "grid": 12.044444444444444
       },
       "titleYears": [],
       "bestChampionship": {
@@ -3322,11 +3339,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 6,
+          "complete": true
         },
         {
           "season": 2025,
@@ -3376,14 +3393,14 @@
       "kind": "team",
       "sourceId": "aston_martin",
       "sourceName": "Aston Martin",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/aston_martin/results/",
       "scope": "Exact Jolpica constructor identity “Aston Martin” (aston_martin). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 1959,
       "lastSeason": 2026,
       "totals": {
-        "starts": 141,
-        "entries": 142,
+        "starts": 142,
+        "entries": 143,
         "wins": 0,
         "podiums": 9,
         "poleStarts": 0,
@@ -3391,9 +3408,9 @@
       },
       "averages": {
         "winRate": 0,
-        "podiumsPerStart": 0.06382978723404255,
-        "finish": 10.94273127753304,
-        "grid": 13.164233576642335
+        "podiumsPerStart": 0.06338028169014084,
+        "finish": 10.995633187772926,
+        "grid": 13.210144927536232
       },
       "titleYears": [],
       "bestChampionship": {
@@ -3420,11 +3437,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 10,
+          "complete": true
         },
         {
           "season": 2025,
@@ -3490,14 +3507,14 @@
       "kind": "team",
       "sourceId": "audi",
       "sourceName": "Audi",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/audi/results/",
       "scope": "Exact Jolpica constructor identity “Audi” (audi). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 2026,
       "lastSeason": 2026,
       "totals": {
-        "starts": 22,
-        "entries": 22,
+        "starts": 23,
+        "entries": 23,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -3506,11 +3523,16 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 11.447368421052632,
-        "grid": 12.452380952380953
+        "finish": 11.461538461538462,
+        "grid": 12.522727272727273
       },
       "titleYears": [],
-      "bestChampionship": null,
+      "bestChampionship": {
+        "id": "audi",
+        "season": 2026,
+        "position": 8,
+        "points": 29
+      },
       "bestResult": {
         "season": 2026,
         "round": 19,
@@ -3529,11 +3551,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 8,
+          "complete": true
         }
       ],
       "complete": true,
@@ -3543,14 +3565,14 @@
       "kind": "team",
       "sourceId": "cadillac",
       "sourceName": "Cadillac F1 Team",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/cadillac/results/",
       "scope": "Exact Jolpica constructor identity “Cadillac F1 Team” (cadillac). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 2026,
       "lastSeason": 2026,
       "totals": {
-        "starts": 22,
-        "entries": 22,
+        "starts": 23,
+        "entries": 23,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -3559,11 +3581,16 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 16.785714285714285,
-        "grid": 19.348837209302324
+        "finish": 16.862068965517242,
+        "grid": 19.444444444444443
       },
       "titleYears": [],
-      "bestChampionship": null,
+      "bestChampionship": {
+        "id": "cadillac",
+        "season": 2026,
+        "position": 11,
+        "points": 0
+      },
       "bestResult": {
         "season": 2026,
         "round": 2,
@@ -3582,11 +3609,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 11,
+          "complete": true
         }
       ],
       "complete": true,
@@ -3596,24 +3623,24 @@
       "kind": "team",
       "sourceId": "ferrari",
       "sourceName": "Ferrari",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/ferrari/results/",
       "scope": "Exact Jolpica constructor identity “Ferrari” (ferrari). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 1950,
       "lastSeason": 2026,
       "totals": {
-        "starts": 1146,
-        "entries": 1146,
+        "starts": 1147,
+        "entries": 1147,
         "wins": 250,
         "podiums": 849,
         "poleStarts": 255,
         "titles": 16
       },
       "averages": {
-        "winRate": 21.81500872600349,
-        "podiumsPerStart": 0.7408376963350786,
-        "finish": 4.6983516483516485,
-        "grid": 6.290674202664514
+        "winRate": 21.795989537925024,
+        "podiumsPerStart": 0.7401918047079338,
+        "finish": 4.70032930845225,
+        "grid": 6.291246470350948
       },
       "titleYears": [
         1961,
@@ -3657,11 +3684,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 2,
           "podiums": 13,
-          "championship": null,
-          "complete": false
+          "championship": 2,
+          "complete": true
         },
         {
           "season": 2025,
@@ -4279,14 +4306,14 @@
       "kind": "team",
       "sourceId": "haas",
       "sourceName": "Haas F1 Team",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/haas/results/",
       "scope": "Exact Jolpica constructor identity “Haas F1 Team” (haas). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 2016,
       "lastSeason": 2026,
       "totals": {
-        "starts": 236,
-        "entries": 236,
+        "starts": 237,
+        "entries": 237,
         "wins": 0,
         "podiums": 0,
         "poleStarts": 0,
@@ -4295,8 +4322,8 @@
       "averages": {
         "winRate": 0,
         "podiumsPerStart": 0,
-        "finish": 13.045801526717558,
-        "grid": 13.909287257019438
+        "finish": 13.043037974683545,
+        "grid": 13.918279569892473
       },
       "titleYears": [],
       "bestChampionship": {
@@ -4323,11 +4350,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 7,
+          "complete": true
         },
         {
           "season": 2025,
@@ -4417,24 +4444,24 @@
       "kind": "team",
       "sourceId": "mclaren",
       "sourceName": "McLaren",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/mclaren/results/",
       "scope": "Exact Jolpica constructor identity “McLaren” (mclaren). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 1968,
       "lastSeason": 2026,
       "totals": {
-        "starts": 972,
-        "entries": 974,
+        "starts": 973,
+        "entries": 975,
         "wins": 202,
-        "podiums": 553,
+        "podiums": 554,
         "poleStarts": 181,
         "titles": 10
       },
       "averages": {
-        "winRate": 20.781893004115226,
-        "podiumsPerStart": 0.5689300411522634,
-        "finish": 5.8168822328114365,
-        "grid": 7.80978809283552
+        "winRate": 20.76053442959918,
+        "podiumsPerStart": 0.5693730729701952,
+        "finish": 5.813732154996601,
+        "grid": 7.807963709677419
       },
       "titleYears": [
         1974,
@@ -4472,11 +4499,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 21,
+          "starts": 22,
           "wins": 3,
-          "podiums": 11,
-          "championship": null,
-          "complete": false
+          "podiums": 12,
+          "championship": 4,
+          "complete": true
         },
         {
           "season": 2025,
@@ -4934,24 +4961,24 @@
       "kind": "team",
       "sourceId": "mercedes",
       "sourceName": "Mercedes",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/mercedes/results/",
       "scope": "Exact Jolpica constructor identity “Mercedes” (mercedes). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 1954,
       "lastSeason": 2026,
       "totals": {
-        "starts": 363,
-        "entries": 363,
+        "starts": 364,
+        "entries": 364,
         "wins": 144,
-        "podiums": 336,
+        "podiums": 337,
         "poleStarts": 157,
-        "titles": 8
+        "titles": 9
       },
       "averages": {
-        "winRate": 39.66942148760331,
-        "podiumsPerStart": 0.9256198347107438,
-        "finish": 4.491704374057315,
-        "grid": 5.055405405405406
+        "winRate": 39.56043956043956,
+        "podiumsPerStart": 0.9258241758241759,
+        "finish": 4.488721804511278,
+        "grid": 5.048517520215634
       },
       "titleYears": [
         2014,
@@ -4961,13 +4988,14 @@
         2018,
         2019,
         2020,
-        2021
+        2021,
+        2026
       ],
       "bestChampionship": {
         "id": "mercedes",
-        "season": 2021,
+        "season": 2026,
         "position": 1,
-        "points": 613.5
+        "points": 736
       },
       "bestResult": {
         "season": 2026,
@@ -4987,11 +5015,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 13,
-          "podiums": 26,
-          "championship": null,
-          "complete": false
+          "podiums": 27,
+          "championship": 1,
+          "complete": true
         },
         {
           "season": 2025,
@@ -5145,14 +5173,14 @@
       "kind": "team",
       "sourceId": "rb",
       "sourceName": "RB F1 Team",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/rb/results/",
       "scope": "Exact Jolpica constructor identity “RB F1 Team” (rb). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 2024,
       "lastSeason": 2026,
       "totals": {
-        "starts": 70,
-        "entries": 70,
+        "starts": 71,
+        "entries": 71,
         "wins": 0,
         "podiums": 1,
         "poleStarts": 0,
@@ -5160,16 +5188,16 @@
       },
       "averages": {
         "winRate": 0,
-        "podiumsPerStart": 0.014285714285714285,
-        "finish": 11.178861788617887,
-        "grid": 11.266187050359711
+        "podiumsPerStart": 0.014084507042253521,
+        "finish": 11.193548387096774,
+        "grid": 11.24113475177305
       },
       "titleYears": [],
       "bestChampionship": {
         "id": "rb",
-        "season": 2025,
-        "position": 6,
-        "points": 92
+        "season": 2026,
+        "position": 5,
+        "points": 116
       },
       "bestResult": {
         "season": 2025,
@@ -5189,11 +5217,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 5,
+          "complete": true
         },
         {
           "season": 2025,
@@ -5219,24 +5247,24 @@
       "kind": "team",
       "sourceId": "red_bull",
       "sourceName": "Red Bull",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/red_bull/results/",
       "scope": "Exact Jolpica constructor identity “Red Bull” (red_bull). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 2005,
       "lastSeason": 2026,
       "totals": {
-        "starts": 439,
-        "entries": 440,
-        "wins": 134,
-        "podiums": 313,
-        "poleStarts": 114,
+        "starts": 440,
+        "entries": 441,
+        "wins": 135,
+        "podiums": 314,
+        "poleStarts": 115,
         "titles": 6
       },
       "averages": {
-        "winRate": 30.52391799544419,
-        "podiumsPerStart": 0.7129840546697038,
-        "finish": 5.2979865771812085,
-        "grid": 6.758342922899885
+        "winRate": 30.681818181818183,
+        "podiumsPerStart": 0.7136363636363636,
+        "finish": 5.295850066934404,
+        "grid": 6.748564867967853
       },
       "titleYears": [
         2010,
@@ -5254,27 +5282,27 @@
       },
       "bestResult": {
         "season": 2026,
-        "round": 21,
-        "race": "Las Vegas Grand Prix",
-        "date": "2026-11-22",
-        "url": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
+        "round": 23,
+        "race": "Abu Dhabi Grand Prix",
+        "date": "2026-12-06",
+        "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
         "driverId": "max_verstappen",
         "driverName": "Max Verstappen",
         "constructorId": "red_bull",
         "position": 1,
         "positionText": "1",
-        "grid": 1,
+        "grid": 4,
         "points": 25,
         "status": "Finished"
       },
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
-          "wins": 4,
-          "podiums": 16,
-          "championship": null,
-          "complete": false
+          "starts": 23,
+          "wins": 5,
+          "podiums": 17,
+          "championship": 3,
+          "complete": true
         },
         {
           "season": 2025,
@@ -5452,24 +5480,24 @@
       "kind": "team",
       "sourceId": "williams",
       "sourceName": "Williams",
-      "updatedAt": "2026-12-06T00:59:06.983Z",
+      "updatedAt": "2026-12-07T01:14:11.859Z",
       "source": "https://api.jolpi.ca/ergast/f1/constructors/williams/results/",
       "scope": "Exact Jolpica constructor identity “Williams” (williams). Predecessor or renamed constructor identities are not merged.",
       "firstSeason": 1975,
       "lastSeason": 2026,
       "totals": {
-        "starts": 886,
-        "entries": 887,
+        "starts": 887,
+        "entries": 888,
         "wins": 114,
         "podiums": 316,
         "poleStarts": 128,
         "titles": 9
       },
       "averages": {
-        "winRate": 12.866817155756207,
-        "podiumsPerStart": 0.35665914221218964,
-        "finish": 8.489922480620155,
-        "grid": 9.558434081750145
+        "winRate": 12.852311161217585,
+        "podiumsPerStart": 0.35625704622322435,
+        "finish": 8.50077399380805,
+        "grid": 9.565842438182864
       },
       "titleYears": [
         1980,
@@ -5506,11 +5534,11 @@
       "seasons": [
         {
           "season": 2026,
-          "starts": 22,
+          "starts": 23,
           "wins": 0,
           "podiums": 0,
-          "championship": null,
-          "complete": false
+          "championship": 9,
+          "complete": true
         },
         {
           "season": 2025,
