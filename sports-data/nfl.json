@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-07T23:44:27.500Z",
-  "fixturesUpdatedAt": "2026-12-07T23:44:27.500Z",
-  "standingsUpdatedAt": "2026-12-07T23:44:27.500Z",
+  "updatedAt": "2026-12-08T08:39:00.873Z",
+  "fixturesUpdatedAt": "2026-12-08T08:39:00.873Z",
+  "standingsUpdatedAt": "2026-12-08T08:39:00.873Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -5967,8 +5967,8 @@
         {
           "id": "401873108",
           "startTime": "2026-12-08T01:15:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Lumen Field",
           "home": {
             "id": "26",
@@ -5984,9 +5984,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
             "color": "#002a5c"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 36,
+          "awayScore": 10,
+          "winner": "home"
         }
       ]
     },
@@ -8729,26 +8729,6 @@
         {
           "rank": 7,
           "team": {
-            "id": "14",
-            "name": "Los Angeles Rams",
-            "abbreviation": "LAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-            "color": "#003594"
-          },
-          "wins": 7,
-          "losses": 5,
-          "draws": 0,
-          "played": 12,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.5833333,
-          "gamesBehind": 4,
-          "for": 284,
-          "against": 217
-        },
-        {
-          "rank": 8,
-          "team": {
             "id": "9",
             "name": "Green Bay Packers",
             "abbreviation": "GB",
@@ -8767,7 +8747,7 @@
           "against": 267
         },
         {
-          "rank": 9,
+          "rank": 8,
           "team": {
             "id": "26",
             "name": "Seattle Seahawks",
@@ -8775,16 +8755,36 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
             "color": "#002a5c"
           },
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "draws": 0,
-          "played": 11,
+          "played": 12,
           "points": null,
           "percentage": null,
-          "winPct": 0.54545456,
-          "gamesBehind": 4.5,
-          "for": 240,
-          "against": 195
+          "winPct": 0.5833333,
+          "gamesBehind": 4,
+          "for": 276,
+          "against": 205
+        },
+        {
+          "rank": 9,
+          "team": {
+            "id": "14",
+            "name": "Los Angeles Rams",
+            "abbreviation": "LAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+            "color": "#003594"
+          },
+          "wins": 7,
+          "losses": 5,
+          "draws": 0,
+          "played": 12,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5833333,
+          "gamesBehind": 4,
+          "for": 284,
+          "against": 217
         },
         {
           "rank": 10,
@@ -8816,15 +8816,15 @@
             "color": "#002a5c"
           },
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "draws": 0,
-          "played": 12,
+          "played": 13,
           "points": null,
           "percentage": null,
-          "winPct": 0.41666666,
-          "gamesBehind": 6,
-          "for": 375,
-          "against": 351
+          "winPct": 0.3846154,
+          "gamesBehind": 6.5,
+          "for": 385,
+          "against": 387
         },
         {
           "rank": 12,
