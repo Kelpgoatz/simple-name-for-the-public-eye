@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-07T10:33:51.539Z",
+  "updatedAt": "2026-12-08T00:04:18.452Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -30949,7 +30949,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z"
+          "updatedAt": "2026-12-08T00:04:18.452Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -31443,7 +31443,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z"
+          "updatedAt": "2026-12-08T00:04:18.452Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
