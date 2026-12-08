@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-08T00:04:18.452Z",
+  "updatedAt": "2026-12-08T10:59:55.060Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -30949,7 +30949,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-08T00:04:18.452Z"
+          "updatedAt": "2026-12-08T10:59:55.060Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -31443,7 +31443,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-08T00:04:18.452Z"
+          "updatedAt": "2026-12-08T10:59:55.060Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
@@ -31456,7 +31456,7 @@
       "id": "ALEDUN01",
       "name": "Alexander Dunne",
       "rank": 1,
-      "points": 242,
+      "points": 237,
       "teamId": "636",
       "teamName": "Rodin Motorsport",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/aledun01/2026rodinmotorsportaledun01right.webp",
@@ -31516,7 +31516,7 @@
       "id": "NOELEO01",
       "name": "Noel Leon",
       "rank": 5,
-      "points": 168,
+      "points": 166,
       "teamId": "610",
       "teamName": "Campos Racing",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/noeleo01/2026camposracingnoeleo01right.webp",
@@ -31531,7 +31531,7 @@
       "id": "DINBEG01",
       "name": "Dino Beganovic",
       "rank": 6,
-      "points": 161,
+      "points": 159,
       "teamId": "613",
       "teamName": "DAMS Lucas Oil",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/dinbeg01/2026damslucasoildinbeg01right.webp",
@@ -31558,24 +31558,9 @@
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/martinius-stenshorne"
     },
     {
-      "id": "LAUVAN01",
-      "name": "Laurens van Hoepen",
-      "rank": 8,
-      "points": 106,
-      "teamId": "619",
-      "teamName": "TRIDENT",
-      "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/lauvan01/2026tridentlauvan01right.webp",
-      "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
-      "number": "24",
-      "flagUrl": "https://flagcdn.com/w160/nl.png",
-      "nationality": "Netherlands",
-      "countryCode": "nl",
-      "nationalitySource": "https://www.fiaformula2.com/en/drivers/laurens-van-hoepen"
-    },
-    {
       "id": "JOSDUR01",
       "name": "Joshua Dürksen",
-      "rank": 9,
+      "rank": 8,
       "points": 105,
       "teamId": "674",
       "teamName": "Invicta Racing",
@@ -31586,6 +31571,21 @@
       "nationality": "Paraguay",
       "countryCode": "py",
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/joshua-durksen"
+    },
+    {
+      "id": "LAUVAN01",
+      "name": "Laurens van Hoepen",
+      "rank": 9,
+      "points": 104,
+      "teamId": "619",
+      "teamName": "TRIDENT",
+      "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/lauvan01/2026tridentlauvan01right.webp",
+      "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
+      "number": "24",
+      "flagUrl": "https://flagcdn.com/w160/nl.png",
+      "nationality": "Netherlands",
+      "countryCode": "nl",
+      "nationalitySource": "https://www.fiaformula2.com/en/drivers/laurens-van-hoepen"
     },
     {
       "id": "KUSMAI01",
@@ -31606,7 +31606,7 @@
       "id": "RITMIY01",
       "name": "Ritomo Miyata",
       "rank": 11,
-      "points": 86,
+      "points": 85,
       "teamId": "614",
       "teamName": "Hitech",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/ritmiy01/2026hitechritmiy01right.webp",
@@ -31621,7 +31621,7 @@
       "id": "TASINT01",
       "name": "Tasanapol Inthraphuvasak",
       "rank": 12,
-      "points": 77,
+      "points": 75,
       "teamId": "609",
       "teamName": "ART Grand Prix",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/tasint01/2026artgrandprixtasint01right.webp",
@@ -31651,7 +31651,7 @@
       "id": "JOHBEN01",
       "name": "John Bennett",
       "rank": 14,
-      "points": 50,
+      "points": 48,
       "teamId": "619",
       "teamName": "TRIDENT",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/johben01/2026tridentjohben01right.webp",
@@ -31666,7 +31666,7 @@
       "id": "RAFVIL01",
       "name": "Rafael Villagomez",
       "rank": 15,
-      "points": 44,
+      "points": 43,
       "teamId": "620",
       "teamName": "Van Amersfoort Racing",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/rafvil01/2026vanamersfoortracingrafvil01right.webp",
@@ -31696,7 +31696,7 @@
       "id": "SEBMON01",
       "name": "Sebastian Montoya",
       "rank": 17,
-      "points": 34,
+      "points": 33,
       "teamId": "613",
       "teamName": "DAMS Lucas Oil",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/sebmon01/2026damslucasoilsebmon01right.webp",
@@ -31738,9 +31738,24 @@
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/colton-herta"
     },
     {
+      "id": "UGOUGO01",
+      "name": "Ugo Ugochukwu",
+      "rank": 20,
+      "points": 21,
+      "teamId": "620",
+      "teamName": "Van Amersfoort Racing",
+      "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/ugougo01/2026vanamersfoortracingugougo01right.webp",
+      "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
+      "number": "22",
+      "flagUrl": "https://flagcdn.com/w160/us.png",
+      "nationality": "United States of America",
+      "countryCode": "us",
+      "nationalitySource": "https://www.fiaformula2.com/en/drivers/ugo-ugochukwu"
+    },
+    {
       "id": "MARBOY01",
       "name": "Mari Boya",
-      "rank": 20,
+      "rank": 21,
       "points": 21,
       "teamId": "617",
       "teamName": "PREMA Racing",
@@ -31755,7 +31770,7 @@
     {
       "id": "NICVAR01",
       "name": "Nico Varrone",
-      "rank": 21,
+      "rank": 22,
       "points": 15,
       "teamId": "620",
       "teamName": "Van Amersfoort Racing",
@@ -31770,7 +31785,7 @@
     {
       "id": "CIASHI01",
       "name": "Cian Shields",
-      "rank": 22,
+      "rank": 23,
       "points": 10,
       "teamId": "675",
       "teamName": "AIX Racing",
@@ -31785,8 +31800,8 @@
     {
       "id": "FRESLA01",
       "name": "Freddie Slater",
-      "rank": 23,
-      "points": 7,
+      "rank": 24,
+      "points": 6,
       "teamId": "674",
       "teamName": "Invicta Racing",
       "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/fresla01/2026invictaracingfresla01right.webp",
@@ -31800,7 +31815,7 @@
     {
       "id": "HIYYAM01",
       "name": "Hiyu Yamakoshi",
-      "rank": 24,
+      "rank": 25,
       "points": 2,
       "teamId": "620",
       "teamName": "Van Amersfoort Racing",
@@ -31811,21 +31826,6 @@
       "nationality": "Japan",
       "countryCode": "jp",
       "nationalitySource": "https://www.fiaformula2.com/en/drivers/hiyu-yamakoshi"
-    },
-    {
-      "id": "UGOUGO01",
-      "name": "Ugo Ugochukwu",
-      "rank": 25,
-      "points": 2,
-      "teamId": "620",
-      "teamName": "Van Amersfoort Racing",
-      "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/ugougo01/2026vanamersfoortracingugougo01right.webp",
-      "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
-      "number": "22",
-      "flagUrl": "https://flagcdn.com/w160/us.png",
-      "nationality": "United States of America",
-      "countryCode": "us",
-      "nationalitySource": "https://www.fiaformula2.com/en/drivers/ugo-ugochukwu"
     },
     {
       "id": "NICLAR02",
