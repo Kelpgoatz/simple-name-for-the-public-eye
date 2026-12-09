@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-09T07:13:09.458Z",
+  "updatedAt": "2026-12-09T22:32:00.370Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -29506,7 +29506,7 @@
               "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r2_timing_featureraceprovisionalclassification_v01.pdf"
             }
           ],
-          "updatedAt": "2026-12-02T09:06:30.632Z",
+          "updatedAt": "2026-12-09T22:32:00.370Z",
           "timingRetained": 22,
           "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r2_timing_featureraceprovisionalclassification_v01.pdf",
           "pdfTimingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r2_timing_featureraceprovisionalclassification_v01.pdf",
