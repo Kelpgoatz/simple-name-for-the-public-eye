@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-09T22:32:00.370Z",
+  "updatedAt": "2026-12-10T10:52:18.104Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -27524,7 +27524,10 @@
               "driverPageUrl": "/en/drivers/martinius-stenshorne",
               "flagUrl": "https://flagcdn.com/w160/no.png",
               "nationality": "Norway",
-              "countryCode": "no"
+              "countryCode": "no",
+              "bestLapNumber": 19,
+              "interval": "",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "2",
@@ -27545,7 +27548,10 @@
               "driverPageUrl": "/en/drivers/john-bennett",
               "flagUrl": "https://flagcdn.com/w160/gb.png",
               "nationality": "Great Britain",
-              "countryCode": "gb"
+              "countryCode": "gb",
+              "bestLapNumber": 15,
+              "interval": "0.115",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "3",
@@ -27566,7 +27572,10 @@
               "driverPageUrl": "/en/drivers/dino-beganovic",
               "flagUrl": "https://flagcdn.com/w160/se.png",
               "nationality": "Sweden",
-              "countryCode": "se"
+              "countryCode": "se",
+              "bestLapNumber": 17,
+              "interval": "0.089",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "4",
@@ -27587,7 +27596,10 @@
               "driverPageUrl": "/en/drivers/rafael-villagomez",
               "flagUrl": "https://flagcdn.com/w160/mx.png",
               "nationality": "Mexico",
-              "countryCode": "mx"
+              "countryCode": "mx",
+              "bestLapNumber": 17,
+              "interval": "0.157",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "5",
@@ -27608,7 +27620,10 @@
               "driverPageUrl": "/en/drivers/noel-leon",
               "flagUrl": "https://flagcdn.com/w160/mx.png",
               "nationality": "Mexico",
-              "countryCode": "mx"
+              "countryCode": "mx",
+              "bestLapNumber": 17,
+              "interval": "0.057",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "6",
@@ -27629,7 +27644,10 @@
               "driverPageUrl": "/en/drivers/kush-maini",
               "flagUrl": "https://flagcdn.com/w160/in.png",
               "nationality": "India",
-              "countryCode": "in"
+              "countryCode": "in",
+              "bestLapNumber": 17,
+              "interval": "0.007",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "7",
@@ -27650,7 +27668,10 @@
               "driverPageUrl": "/en/drivers/nikola-tsolov",
               "flagUrl": "https://flagcdn.com/w160/bg.png",
               "nationality": "Bulgaria",
-              "countryCode": "bg"
+              "countryCode": "bg",
+              "bestLapNumber": 14,
+              "interval": "0.005",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "8",
@@ -27671,7 +27692,10 @@
               "driverPageUrl": "/en/drivers/freddie-slater",
               "flagUrl": "https://flagcdn.com/w160/gb.png",
               "nationality": "Great Britain",
-              "countryCode": "gb"
+              "countryCode": "gb",
+              "bestLapNumber": 17,
+              "interval": "0.023",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "9",
@@ -27692,7 +27716,10 @@
               "driverPageUrl": "/en/drivers/oliver-goethe",
               "flagUrl": "https://flagcdn.com/w160/de.png",
               "nationality": "Germany",
-              "countryCode": "de"
+              "countryCode": "de",
+              "bestLapNumber": 16,
+              "interval": "0.084",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "10",
@@ -27713,7 +27740,10 @@
               "driverPageUrl": "/en/drivers/gabriele-mini",
               "flagUrl": "https://flagcdn.com/w160/it.png",
               "nationality": "Italy",
-              "countryCode": "it"
+              "countryCode": "it",
+              "bestLapNumber": 14,
+              "interval": "0.012",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "11",
@@ -27734,7 +27764,10 @@
               "driverPageUrl": "/en/drivers/ugo-ugochukwu",
               "flagUrl": "https://flagcdn.com/w160/us.png",
               "nationality": "United States of America",
-              "countryCode": "us"
+              "countryCode": "us",
+              "bestLapNumber": 17,
+              "interval": "0.010",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "12",
@@ -27755,7 +27788,10 @@
               "driverPageUrl": "/en/drivers/laurens-van-hoepen",
               "flagUrl": "https://flagcdn.com/w160/nl.png",
               "nationality": "Netherlands",
-              "countryCode": "nl"
+              "countryCode": "nl",
+              "bestLapNumber": 10,
+              "interval": "0.003",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "13",
@@ -27776,7 +27812,10 @@
               "driverPageUrl": "/en/drivers/alexander-dunne",
               "flagUrl": "https://flagcdn.com/w160/ie.png",
               "nationality": "Ireland",
-              "countryCode": "ie"
+              "countryCode": "ie",
+              "bestLapNumber": 13,
+              "interval": "0.031",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "14",
@@ -27797,7 +27836,10 @@
               "driverPageUrl": "/en/drivers/joshua-durksen",
               "flagUrl": "https://flagcdn.com/w160/py.png",
               "nationality": "Paraguay",
-              "countryCode": "py"
+              "countryCode": "py",
+              "bestLapNumber": 13,
+              "interval": "0.172",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "15",
@@ -27818,7 +27860,10 @@
               "driverPageUrl": "/en/drivers/ritomo-miyata",
               "flagUrl": "https://flagcdn.com/w160/jp.png",
               "nationality": "Japan",
-              "countryCode": "jp"
+              "countryCode": "jp",
+              "bestLapNumber": 18,
+              "interval": "0.409",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "16",
@@ -27839,7 +27884,10 @@
               "driverPageUrl": "/en/drivers/tasanapol-inthraphuvasak",
               "flagUrl": "https://flagcdn.com/w160/th.png",
               "nationality": "Thailand",
-              "countryCode": "th"
+              "countryCode": "th",
+              "bestLapNumber": 15,
+              "interval": "0.047",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "17",
@@ -27860,7 +27908,10 @@
               "driverPageUrl": "/en/drivers/sebastian-montoya",
               "flagUrl": "https://flagcdn.com/w160/co.png",
               "nationality": "Colombia",
-              "countryCode": "co"
+              "countryCode": "co",
+              "bestLapNumber": 12,
+              "interval": "0.246",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "18",
@@ -27881,7 +27932,10 @@
               "driverPageUrl": "/en/drivers/emerson-fittipaldi-jr",
               "flagUrl": "https://flagcdn.com/w160/br.png",
               "nationality": "Brazil",
-              "countryCode": "br"
+              "countryCode": "br",
+              "bestLapNumber": 17,
+              "interval": "0.030",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "19",
@@ -27902,7 +27956,10 @@
               "driverPageUrl": "/en/drivers/mari-boya",
               "flagUrl": "https://flagcdn.com/w160/es.png",
               "nationality": "Spain",
-              "countryCode": "es"
+              "countryCode": "es",
+              "bestLapNumber": 11,
+              "interval": "0.242",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "20",
@@ -27923,7 +27980,10 @@
               "driverPageUrl": "/en/drivers/roman-bilinski",
               "flagUrl": "https://flagcdn.com/w160/pl.png",
               "nationality": "Poland",
-              "countryCode": "pl"
+              "countryCode": "pl",
+              "bestLapNumber": 17,
+              "interval": "0.384",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "21",
@@ -27944,7 +28004,10 @@
               "driverPageUrl": "/en/drivers/nicola-lacorte",
               "flagUrl": "https://flagcdn.com/w160/it.png",
               "nationality": "Italy",
-              "countryCode": "it"
+              "countryCode": "it",
+              "bestLapNumber": 14,
+              "interval": "0.308",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
               "position": "22",
@@ -27965,10 +28028,23 @@
               "driverPageUrl": "/en/drivers/nicolas-pino",
               "flagUrl": "https://flagcdn.com/w160/gb.png",
               "nationality": "Great Britain",
-              "countryCode": "gb"
+              "countryCode": "gb",
+              "bestLapNumber": 12,
+              "interval": "0.971",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z"
+          "updatedAt": "2026-12-07T10:33:51.539Z",
+          "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications",
+          "timingCoverage": {
+            "matched": 22,
+            "total": 22
+          },
+          "fastestLap": {
+            "driverId": "MARSTE01",
+            "time": "1:38.030",
+            "lap": 19
+          }
         },
         {
           "id": "f2/qualifying?meeting=1301&session=0",
@@ -27995,7 +28071,11 @@
               "driverPageUrl": "/en/drivers/ugo-ugochukwu",
               "flagUrl": "https://flagcdn.com/w160/us.png",
               "nationality": "United States of America",
-              "countryCode": "us"
+              "countryCode": "us",
+              "bestLapNumber": 11,
+              "gap": "",
+              "interval": "",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "2",
@@ -28015,7 +28095,11 @@
               "driverPageUrl": "/en/drivers/gabriele-mini",
               "flagUrl": "https://flagcdn.com/w160/it.png",
               "nationality": "Italy",
-              "countryCode": "it"
+              "countryCode": "it",
+              "bestLapNumber": 12,
+              "gap": "0.044",
+              "interval": "0.044",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "3",
@@ -28035,7 +28119,11 @@
               "driverPageUrl": "/en/drivers/alexander-dunne",
               "flagUrl": "https://flagcdn.com/w160/ie.png",
               "nationality": "Ireland",
-              "countryCode": "ie"
+              "countryCode": "ie",
+              "bestLapNumber": 11,
+              "gap": "0.151",
+              "interval": "0.107",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "4",
@@ -28055,7 +28143,11 @@
               "driverPageUrl": "/en/drivers/oliver-goethe",
               "flagUrl": "https://flagcdn.com/w160/de.png",
               "nationality": "Germany",
-              "countryCode": "de"
+              "countryCode": "de",
+              "bestLapNumber": 12,
+              "gap": "0.201",
+              "interval": "0.050",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "5",
@@ -28075,7 +28167,11 @@
               "driverPageUrl": "/en/drivers/noel-leon",
               "flagUrl": "https://flagcdn.com/w160/mx.png",
               "nationality": "Mexico",
-              "countryCode": "mx"
+              "countryCode": "mx",
+              "bestLapNumber": 11,
+              "gap": "0.372",
+              "interval": "0.171",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "6",
@@ -28095,7 +28191,11 @@
               "driverPageUrl": "/en/drivers/john-bennett",
               "flagUrl": "https://flagcdn.com/w160/gb.png",
               "nationality": "Great Britain",
-              "countryCode": "gb"
+              "countryCode": "gb",
+              "bestLapNumber": 12,
+              "gap": "0.460",
+              "interval": "0.088",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "7",
@@ -28115,7 +28215,11 @@
               "driverPageUrl": "/en/drivers/nikola-tsolov",
               "flagUrl": "https://flagcdn.com/w160/bg.png",
               "nationality": "Bulgaria",
-              "countryCode": "bg"
+              "countryCode": "bg",
+              "bestLapNumber": 11,
+              "gap": "0.512",
+              "interval": "0.052",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "8",
@@ -28135,7 +28239,11 @@
               "driverPageUrl": "/en/drivers/joshua-durksen",
               "flagUrl": "https://flagcdn.com/w160/py.png",
               "nationality": "Paraguay",
-              "countryCode": "py"
+              "countryCode": "py",
+              "bestLapNumber": 12,
+              "gap": "0.611",
+              "interval": "0.099",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "9",
@@ -28155,7 +28263,11 @@
               "driverPageUrl": "/en/drivers/freddie-slater",
               "flagUrl": "https://flagcdn.com/w160/gb.png",
               "nationality": "Great Britain",
-              "countryCode": "gb"
+              "countryCode": "gb",
+              "bestLapNumber": 5,
+              "gap": "0.628",
+              "interval": "0.017",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "10",
@@ -28175,7 +28287,11 @@
               "driverPageUrl": "/en/drivers/martinius-stenshorne",
               "flagUrl": "https://flagcdn.com/w160/no.png",
               "nationality": "Norway",
-              "countryCode": "no"
+              "countryCode": "no",
+              "bestLapNumber": 11,
+              "gap": "0.649",
+              "interval": "0.021",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "11",
@@ -28195,7 +28311,11 @@
               "driverPageUrl": "/en/drivers/ritomo-miyata",
               "flagUrl": "https://flagcdn.com/w160/jp.png",
               "nationality": "Japan",
-              "countryCode": "jp"
+              "countryCode": "jp",
+              "bestLapNumber": 11,
+              "gap": "0.766",
+              "interval": "0.117",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "12",
@@ -28215,7 +28335,11 @@
               "driverPageUrl": "/en/drivers/rafael-villagomez",
               "flagUrl": "https://flagcdn.com/w160/mx.png",
               "nationality": "Mexico",
-              "countryCode": "mx"
+              "countryCode": "mx",
+              "bestLapNumber": 5,
+              "gap": "0.940",
+              "interval": "0.174",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "13",
@@ -28235,7 +28359,11 @@
               "driverPageUrl": "/en/drivers/roman-bilinski",
               "flagUrl": "https://flagcdn.com/w160/pl.png",
               "nationality": "Poland",
-              "countryCode": "pl"
+              "countryCode": "pl",
+              "bestLapNumber": 11,
+              "gap": "1.015",
+              "interval": "0.075",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "14",
@@ -28255,7 +28383,11 @@
               "driverPageUrl": "/en/drivers/mari-boya",
               "flagUrl": "https://flagcdn.com/w160/es.png",
               "nationality": "Spain",
-              "countryCode": "es"
+              "countryCode": "es",
+              "bestLapNumber": 9,
+              "gap": "1.073",
+              "interval": "0.058",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "15",
@@ -28275,7 +28407,11 @@
               "driverPageUrl": "/en/drivers/laurens-van-hoepen",
               "flagUrl": "https://flagcdn.com/w160/nl.png",
               "nationality": "Netherlands",
-              "countryCode": "nl"
+              "countryCode": "nl",
+              "bestLapNumber": 12,
+              "gap": "1.135",
+              "interval": "0.062",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "16",
@@ -28295,7 +28431,11 @@
               "driverPageUrl": "/en/drivers/dino-beganovic",
               "flagUrl": "https://flagcdn.com/w160/se.png",
               "nationality": "Sweden",
-              "countryCode": "se"
+              "countryCode": "se",
+              "bestLapNumber": 12,
+              "gap": "1.255",
+              "interval": "0.120",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "17",
@@ -28315,7 +28455,11 @@
               "driverPageUrl": "/en/drivers/emerson-fittipaldi-jr",
               "flagUrl": "https://flagcdn.com/w160/br.png",
               "nationality": "Brazil",
-              "countryCode": "br"
+              "countryCode": "br",
+              "bestLapNumber": 11,
+              "gap": "1.372",
+              "interval": "0.117",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "18",
@@ -28335,7 +28479,11 @@
               "driverPageUrl": "/en/drivers/kush-maini",
               "flagUrl": "https://flagcdn.com/w160/in.png",
               "nationality": "India",
-              "countryCode": "in"
+              "countryCode": "in",
+              "bestLapNumber": 5,
+              "gap": "1.607",
+              "interval": "0.235",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "19",
@@ -28355,7 +28503,11 @@
               "driverPageUrl": "/en/drivers/tasanapol-inthraphuvasak",
               "flagUrl": "https://flagcdn.com/w160/th.png",
               "nationality": "Thailand",
-              "countryCode": "th"
+              "countryCode": "th",
+              "bestLapNumber": 12,
+              "gap": "1.646",
+              "interval": "0.039",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "20",
@@ -28375,7 +28527,11 @@
               "driverPageUrl": "/en/drivers/sebastian-montoya",
               "flagUrl": "https://flagcdn.com/w160/co.png",
               "nationality": "Colombia",
-              "countryCode": "co"
+              "countryCode": "co",
+              "bestLapNumber": 5,
+              "gap": "1.789",
+              "interval": "0.143",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "21",
@@ -28395,7 +28551,11 @@
               "driverPageUrl": "/en/drivers/nicola-lacorte",
               "flagUrl": "https://flagcdn.com/w160/it.png",
               "nationality": "Italy",
-              "countryCode": "it"
+              "countryCode": "it",
+              "bestLapNumber": 5,
+              "gap": "1.987",
+              "interval": "0.198",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
               "position": "22",
@@ -28415,10 +28575,24 @@
               "driverPageUrl": "/en/drivers/nicolas-pino",
               "flagUrl": "https://flagcdn.com/w160/gb.png",
               "nationality": "Great Britain",
-              "countryCode": "gb"
+              "countryCode": "gb",
+              "bestLapNumber": 5,
+              "gap": "3.588",
+              "interval": "1.601",
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z"
+          "updatedAt": "2026-12-07T10:33:51.539Z",
+          "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification",
+          "timingCoverage": {
+            "matched": 22,
+            "total": 22
+          },
+          "fastestLap": {
+            "driverId": "UGOUGO01",
+            "time": "1:35.818",
+            "lap": 11
+          }
         },
         {
           "id": "f2/race?meeting=1301&session=1",
@@ -31954,11 +32128,10 @@
   ],
   "timingCoverage": {
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
-    "availableSessions": 51,
+    "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 2,
+    "requestedSessions": 4,
     "unavailable": [
-      "R13",
       "R14",
       "R10 Practice",
       "R10 Qualifying"
