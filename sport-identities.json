@@ -275,9 +275,8 @@
       "source": "https://www.fiaformula2.com/en/drivers/gabriele-mini"
     },
     "rafael_camara": {
-      "nationality": "Brazil",
-      "image": "https://flagcdn.com/w40/br.png",
-      "source": "https://www.fiaformula2.com/en/drivers/rafael-camara"
+      "nationality": "Brazilian",
+      "image": "https://flagcdn.com/w40/br.png"
     },
     "nikola_tsolov": {
       "nationality": "Bulgaria",
@@ -338,6 +337,6 @@
     "flags": "https://flagcdn.com/",
     "driverResults": "https://www.formula1.com/en/results/2026/drivers"
   },
-  "constructorsUpdatedAt": "2026-11-06T19:40:19.742Z",
-  "aflUpdatedAt": "2026-11-06T19:40:19.722Z"
+  "constructorsUpdatedAt": "2026-12-10T23:29:31.099Z",
+  "aflUpdatedAt": "2026-12-10T23:29:31.263Z"
 }

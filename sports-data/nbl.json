@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-11-07T01:09:52.918Z",
-  "fixturesUpdatedAt": "2026-11-07T01:09:52.918Z",
-  "standingsUpdatedAt": "2026-11-07T01:09:52.918Z",
+  "updatedAt": "2026-12-11T01:55:10.938Z",
+  "fixturesUpdatedAt": "2026-12-11T01:55:10.938Z",
+  "standingsUpdatedAt": "2026-12-11T01:55:10.938Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -2167,8 +2167,8 @@
         {
           "id": "401875289",
           "startTime": "2026-11-07T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "1",
@@ -2184,15 +2184,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 106,
+          "awayScore": 78,
+          "winner": "home"
         },
         {
           "id": "401875286",
           "startTime": "2026-11-07T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "5",
@@ -2208,9 +2208,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
             "color": "#1f4fa2"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 120,
+          "awayScore": 92,
+          "winner": "home"
         }
       ]
     },
@@ -2222,8 +2222,8 @@
         {
           "id": "401875307",
           "startTime": "2026-11-08T04:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "9",
@@ -2239,15 +2239,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 110,
+          "awayScore": 99,
+          "winner": "home"
         },
         {
           "id": "401875296",
           "startTime": "2026-11-08T06:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "7",
@@ -2263,9 +2263,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
             "color": "#f69138"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 92,
+          "awayScore": 100,
+          "winner": "away"
         }
       ]
     },
@@ -2277,8 +2277,8 @@
         {
           "id": "401875326",
           "startTime": "2026-11-11T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "8",
@@ -2294,9 +2294,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 110,
+          "awayScore": 120,
+          "winner": "away"
         }
       ]
     },
@@ -2308,8 +2308,8 @@
         {
           "id": "401875328",
           "startTime": "2026-11-12T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "1",
@@ -2325,15 +2325,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png",
             "color": "#4370b7"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 101,
+          "awayScore": 93,
+          "winner": "home"
         },
         {
           "id": "401875297",
           "startTime": "2026-11-12T10:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "7",
@@ -2349,9 +2349,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 98,
+          "awayScore": 92,
+          "winner": "home"
         }
       ]
     },
@@ -2363,8 +2363,8 @@
         {
           "id": "401875310",
           "startTime": "2026-11-13T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final/OT",
           "venue": "",
           "home": {
             "id": "6",
@@ -2380,15 +2380,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
             "color": "#1f4fa2"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 94,
+          "awayScore": 90,
+          "winner": "home"
         },
         {
           "id": "401875299",
           "startTime": "2026-11-13T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "3",
@@ -2404,9 +2404,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
             "color": "#552583"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 84,
+          "awayScore": 82,
+          "winner": "home"
         }
       ]
     },
@@ -2418,8 +2418,8 @@
         {
           "id": "401875356",
           "startTime": "2026-11-14T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "5",
@@ -2435,15 +2435,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 102,
+          "awayScore": 95,
+          "winner": "home"
         },
         {
           "id": "401875302",
           "startTime": "2026-11-14T10:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final/OT",
           "venue": "",
           "home": {
             "id": "7",
@@ -2459,9 +2459,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 111,
+          "awayScore": 100,
+          "winner": "home"
         }
       ]
     },
@@ -2473,8 +2473,8 @@
         {
           "id": "401875298",
           "startTime": "2026-11-15T04:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final/2OT",
           "venue": "",
           "home": {
             "id": "9",
@@ -2490,15 +2490,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
             "color": "#e33c95"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 111,
+          "awayScore": 102,
+          "winner": "home"
         },
         {
           "id": "401875300",
           "startTime": "2026-11-15T06:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "2",
@@ -2514,9 +2514,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 92,
+          "awayScore": 104,
+          "winner": "away"
         }
       ]
     },
@@ -2528,8 +2528,8 @@
         {
           "id": "401875306",
           "startTime": "2026-11-18T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "6",
@@ -2545,9 +2545,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 96,
+          "awayScore": 101,
+          "winner": "away"
         }
       ]
     },
@@ -2559,8 +2559,8 @@
         {
           "id": "401875305",
           "startTime": "2026-11-19T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "4",
@@ -2576,9 +2576,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
             "color": "#ed302e"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 103,
+          "awayScore": 97,
+          "winner": "home"
         }
       ]
     },
@@ -2590,8 +2590,8 @@
         {
           "id": "401875351",
           "startTime": "2026-11-20T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "3",
@@ -2607,9 +2607,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 98,
+          "awayScore": 90,
+          "winner": "home"
         }
       ]
     },
@@ -2621,8 +2621,8 @@
         {
           "id": "401875338",
           "startTime": "2026-11-21T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "10",
@@ -2638,15 +2638,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 95,
+          "awayScore": 82,
+          "winner": "home"
         },
         {
           "id": "401875314",
           "startTime": "2026-11-21T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "5",
@@ -2662,9 +2662,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
             "color": "#e33c95"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 94,
+          "awayScore": 91,
+          "winner": "home"
         }
       ]
     },
@@ -2676,8 +2676,8 @@
         {
           "id": "401875315",
           "startTime": "2026-11-22T04:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "8",
@@ -2693,15 +2693,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
             "color": "#f69138"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 92,
+          "awayScore": 95,
+          "winner": "away"
         },
         {
           "id": "401875309",
           "startTime": "2026-11-22T06:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "2",
@@ -2717,9 +2717,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
             "color": "#552583"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 115,
+          "awayScore": 104,
+          "winner": "home"
         }
       ]
     },
@@ -2731,8 +2731,8 @@
         {
           "id": "401875308",
           "startTime": "2026-12-02T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "1",
@@ -2748,9 +2748,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 86,
+          "awayScore": 75,
+          "winner": "home"
         }
       ]
     },
@@ -2762,8 +2762,8 @@
         {
           "id": "401875304",
           "startTime": "2026-12-03T09:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "2",
@@ -2779,9 +2779,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 85,
+          "awayScore": 101,
+          "winner": "away"
         }
       ]
     },
@@ -2793,8 +2793,8 @@
         {
           "id": "401875321",
           "startTime": "2026-12-04T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "6",
@@ -2810,15 +2810,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png",
             "color": "#4370b7"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 99,
+          "awayScore": 107,
+          "winner": "away"
         },
         {
           "id": "401875323",
           "startTime": "2026-12-04T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "4",
@@ -2834,9 +2834,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
             "color": "#552583"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 100,
+          "awayScore": 87,
+          "winner": "home"
         }
       ]
     },
@@ -2848,8 +2848,8 @@
         {
           "id": "401875340",
           "startTime": "2026-12-05T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "3",
@@ -2865,15 +2865,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 103,
+          "awayScore": 112,
+          "winner": "away"
         },
         {
           "id": "401875311",
           "startTime": "2026-12-05T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "1",
@@ -2889,9 +2889,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 90,
+          "awayScore": 99,
+          "winner": "away"
         }
       ]
     },
@@ -2903,8 +2903,8 @@
         {
           "id": "401875312",
           "startTime": "2026-12-06T04:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "5",
@@ -2920,15 +2920,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
             "color": "#1f4fa2"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 101,
+          "awayScore": 81,
+          "winner": "home"
         },
         {
           "id": "401875325",
           "startTime": "2026-12-06T06:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "9",
@@ -2944,9 +2944,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 89,
+          "awayScore": 90,
+          "winner": "away"
         }
       ]
     },
@@ -2957,9 +2957,9 @@
       "matches": [
         {
           "id": "401875303",
-          "startTime": "2026-12-09T07:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "startTime": "2026-12-09T08:30:00.000Z",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "3",
@@ -2975,9 +2975,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
             "color": "#ed302e"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 105,
+          "awayScore": 94,
+          "winner": "home"
         }
       ]
     },
@@ -2989,8 +2989,8 @@
         {
           "id": "401875339",
           "startTime": "2026-12-10T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "4",
@@ -3006,9 +3006,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 92,
+          "awayScore": 87,
+          "winner": "home"
         }
       ]
     },
@@ -4605,7 +4605,7 @@
         },
         {
           "id": "401875370",
-          "startTime": "2027-01-27T07:30:00.000Z",
+          "startTime": "2027-01-27T08:30:00.000Z",
           "status": "scheduled",
           "statusDetail": "Scheduled",
           "venue": "",
@@ -5311,39 +5311,19 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "wins": 8,
-          "losses": 3,
+          "wins": 11,
+          "losses": 5,
           "draws": 0,
-          "played": 11,
+          "played": 16,
           "points": null,
           "percentage": null,
-          "winPct": 0.72727275,
+          "winPct": 0.6875,
           "gamesBehind": 0,
-          "for": 1035,
-          "against": 985
+          "for": 1512,
+          "against": 1439
         },
         {
           "rank": 2,
-          "team": {
-            "id": "9",
-            "name": "Sydney Kings",
-            "abbreviation": "SYD",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
-            "color": "#552583"
-          },
-          "wins": 7,
-          "losses": 3,
-          "draws": 0,
-          "played": 10,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.7,
-          "gamesBehind": 0.5,
-          "for": 979,
-          "against": 881
-        },
-        {
-          "rank": 3,
           "team": {
             "id": "5",
             "name": "Melbourne United",
@@ -5351,39 +5331,19 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png",
             "color": "#4370b7"
           },
-          "wins": 6,
-          "losses": 5,
+          "wins": 11,
+          "losses": 6,
           "draws": 0,
-          "played": 11,
+          "played": 17,
           "points": null,
           "percentage": null,
-          "winPct": 0.54545456,
-          "gamesBehind": 2,
-          "for": 1061,
-          "against": 999
+          "winPct": 0.64705884,
+          "gamesBehind": 0.5,
+          "for": 1678,
+          "against": 1558
         },
         {
-          "rank": 4,
-          "team": {
-            "id": "2",
-            "name": "Brisbane Bullets",
-            "abbreviation": "BRI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
-            "color": "#1f4fa2"
-          },
-          "wins": 6,
-          "losses": 5,
-          "draws": 0,
-          "played": 11,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.54545456,
-          "gamesBehind": 2,
-          "for": 1047,
-          "against": 1071
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "team": {
             "id": "3",
             "name": "Cairns Taipans",
@@ -5391,19 +5351,39 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
             "color": "#f69138"
           },
-          "wins": 6,
-          "losses": 6,
+          "wins": 11,
+          "losses": 7,
           "draws": 0,
-          "played": 12,
+          "played": 18,
           "points": null,
           "percentage": null,
-          "winPct": 0.5,
-          "gamesBehind": 2.5,
-          "for": 1109,
-          "against": 1169
+          "winPct": 0.6111111,
+          "gamesBehind": 1,
+          "for": 1694,
+          "against": 1731
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "team": {
+            "id": "9",
+            "name": "Sydney Kings",
+            "abbreviation": "SYD",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
+            "color": "#552583"
+          },
+          "wins": 9,
+          "losses": 7,
+          "draws": 0,
+          "played": 16,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5625,
+          "gamesBehind": 2,
+          "for": 1562,
+          "against": 1471
+        },
+        {
+          "rank": 5,
           "team": {
             "id": "7",
             "name": "Perth Wildcats",
@@ -5411,19 +5391,19 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "wins": 5,
-          "losses": 5,
+          "wins": 9,
+          "losses": 7,
           "draws": 0,
-          "played": 10,
+          "played": 16,
           "points": null,
           "percentage": null,
-          "winPct": 0.5,
-          "gamesBehind": 2.5,
-          "for": 943,
-          "against": 979
+          "winPct": 0.5625,
+          "gamesBehind": 2,
+          "for": 1525,
+          "against": 1543
         },
         {
-          "rank": 7,
+          "rank": 6,
           "team": {
             "id": "1",
             "name": "Adelaide 36ers",
@@ -5431,59 +5411,19 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
             "color": "#ed302e"
           },
-          "wins": 5,
-          "losses": 6,
+          "wins": 8,
+          "losses": 9,
           "draws": 0,
-          "played": 11,
+          "played": 17,
           "points": null,
           "percentage": null,
-          "winPct": 0.45454547,
-          "gamesBehind": 3,
-          "for": 1001,
-          "against": 1031
-        },
-        {
-          "rank": 8,
-          "team": {
-            "id": "8",
-            "name": "South East Melbourne Phoenix",
-            "abbreviation": "PNX",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
-            "color": "#69bf29"
-          },
-          "wins": 4,
-          "losses": 6,
-          "draws": 0,
-          "played": 10,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.4,
+          "winPct": 0.47058824,
           "gamesBehind": 3.5,
-          "for": 969,
-          "against": 943
+          "for": 1575,
+          "against": 1584
         },
         {
-          "rank": 9,
-          "team": {
-            "id": "6",
-            "name": "New Zealand Breakers",
-            "abbreviation": "NZL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
-            "color": "#e33c95"
-          },
-          "wins": 4,
-          "losses": 8,
-          "draws": 0,
-          "played": 12,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.33333334,
-          "gamesBehind": 4.5,
-          "for": 1073,
-          "against": 1079
-        },
-        {
-          "rank": 10,
+          "rank": 7,
           "team": {
             "id": "4",
             "name": "Illawarra Hawks",
@@ -5491,16 +5431,76 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "wins": 4,
-          "losses": 8,
+          "wins": 8,
+          "losses": 11,
           "draws": 0,
-          "played": 12,
+          "played": 19,
           "points": null,
           "percentage": null,
-          "winPct": 0.33333334,
+          "winPct": 0.42105263,
           "gamesBehind": 4.5,
-          "for": 1164,
-          "against": 1244
+          "for": 1839,
+          "against": 1937
+        },
+        {
+          "rank": 8,
+          "team": {
+            "id": "2",
+            "name": "Brisbane Bullets",
+            "abbreviation": "BRI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
+            "color": "#1f4fa2"
+          },
+          "wins": 7,
+          "losses": 10,
+          "draws": 0,
+          "played": 17,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.4117647,
+          "gamesBehind": 4.5,
+          "for": 1602,
+          "against": 1695
+        },
+        {
+          "rank": 9,
+          "team": {
+            "id": "8",
+            "name": "South East Melbourne Phoenix",
+            "abbreviation": "PNX",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
+            "color": "#69bf29"
+          },
+          "wins": 6,
+          "losses": 11,
+          "draws": 0,
+          "played": 17,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.3529412,
+          "gamesBehind": 5.5,
+          "for": 1653,
+          "against": 1655
+        },
+        {
+          "rank": 10,
+          "team": {
+            "id": "6",
+            "name": "New Zealand Breakers",
+            "abbreviation": "NZL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
+            "color": "#e33c95"
+          },
+          "wins": 5,
+          "losses": 12,
+          "draws": 0,
+          "played": 17,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.29411766,
+          "gamesBehind": 6.5,
+          "for": 1555,
+          "against": 1582
         }
       ]
     }
