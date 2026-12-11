@@ -1,0 +1,33 @@
+{
+  "seasons": {
+    "2026": {
+      "australian_2026": [{ "id": "pZo_-e9WpJA", "title": "Formula 1: Australian Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=pZo_-e9WpJA" }],
+      "chinese_2026": [{ "id": "SNLdYtBz6DM", "title": "Formula 1: Chinese Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=SNLdYtBz6DM" }],
+      "japanese_2026": [{ "id": "CGCF11Ih9y8", "title": "Formula 1: Japanese Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=CGCF11Ih9y8" }],
+      "miami_2026": [{ "id": "W9Z_k8U-vww", "title": "Formula 1: Miami Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=W9Z_k8U-vww" }],
+      "canadian_2026": [{ "id": "qjclDgks4pk", "title": "F1 Extended Highlights: Canadian Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=qjclDgks4pk" }],
+      "monaco_2026": [{ "id": "AUyVnd86FCE", "title": "F1 Extended Highlights: Monaco Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=AUyVnd86FCE" }],
+      "catalunya_2026": [{ "id": "fX8eFNh_BXU", "title": "F1 Extended Highlights: Barcelona-Catalunya Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=fX8eFNh_BXU" }],
+      "austrian_2026": [{ "id": "AzdRpsRGeqI", "title": "F1 Extended Highlights: Austrian Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=AzdRpsRGeqI" }],
+      "british_2026": [{ "id": "xrIjES0q7dA", "title": "F1 Extended Highlights: British Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=xrIjES0q7dA" }],
+      "belgian_2026": [{ "id": "wWyd2IGCs5k", "title": "F1 Extended Highlights: Belgian Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=wWyd2IGCs5k" }],
+      "hungarian_2026": [{ "id": "SP0_hRUiJhs", "title": "F1 Extended Highlights: Hungarian Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=SP0_hRUiJhs" }],
+      "dutch_2026": [{ "id": "qUinUfEZiAk", "title": "F1 Extended Highlights: Dutch Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=qUinUfEZiAk" }],
+      "italian_2026": [{ "id": "iOiRNdcuHBc", "title": "F1 Extended Highlights: Italian Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=iOiRNdcuHBc" }],
+      "spanish_2026": [{ "id": "QB2_hCZ39ks", "title": "F1 Extended Highlights: Spanish Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=QB2_hCZ39ks" }],
+      "azerbaijan_2026": [{ "id": "4srRsUuWV9o", "title": "F1 Extended Highlights: Azerbaijan Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=4srRsUuWV9o" }],
+      "bahrain_2026": [{ "id": "qYg1M4MQ2P4", "title": "F1 Extended Highlights: Bahrain Grand Prix in Malaysia", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=qYg1M4MQ2P4" }],
+      "singapore_2026": [{ "id": "nVXKXzQAwyo", "title": "F1 Extended Highlights: Singapore Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=nVXKXzQAwyo" }],
+      "las_vegas_2026": [{ "id": "PAvR4CCvbPg", "title": "F1 Extended Highlights: Las Vegas Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=PAvR4CCvbPg" }],
+      "qatar_2026": [{ "id": "U9gZb77yWj8", "title": "Formula 1: Qatar Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=U9gZb77yWj8" }],
+      "abu_dhabi_2026": [{ "id": "MyFpZJxmzM4", "title": "F1 Extended Highlights: Abu Dhabi Grand Prix", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=MyFpZJxmzM4" }]
+    }
+  },
+  "researchedVideos": [
+    { "season": 2025, "grandPrix": "Spanish Grand Prix", "id": "2Vig2KV5SAw", "title": "Spanish Grand Prix: F1 Extended Highlights", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=2Vig2KV5SAw" },
+    { "season": 2025, "grandPrix": "Monaco Grand Prix", "id": "huMevQm7udw", "title": "Monaco Grand Prix: F1 Extended Highlights", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=huMevQm7udw" },
+    { "season": 2025, "grandPrix": "Abu Dhabi Grand Prix", "id": "B9lUAFzfFOU", "title": "F1: Abu Dhabi Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=B9lUAFzfFOU" },
+    { "season": 2025, "grandPrix": "Qatar Grand Prix", "id": "HjxMma0uEjI", "title": "F1: Qatar Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=HjxMma0uEjI" },
+    { "season": 2025, "grandPrix": "Las Vegas Grand Prix", "id": "SX5NoZPlwPo", "title": "F1: Las Vegas Grand Prix | FULL HIGHLIGHTS", "publisher": "TSN", "url": "https://www.youtube.com/watch?v=SX5NoZPlwPo" }
+  ]
+}

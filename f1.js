@@ -28,6 +28,7 @@
     let selectedSession = Object.hasOwn(sessionDefinitions, params.get("session")) ? params.get("session") : "race";
     let sessionWeekends = {};
     let drivers = [], constructors = [], races = [], circuitData = {}, penaltyData = {}, penaltyCoverage = {};
+    let highlightsData = {};
     let driverSeason, constructorSeason, season, updatedAt, selectedIndex = 0;
     let driverById = new Map();
     let profileSelection = params.get("driver") ? {kind: "driver", id: params.get("driver")} : params.get("team") ? {kind: "team", id: params.get("team")} : null;
@@ -274,6 +275,72 @@
         profileLink(identity, "driver", info.id, info.name, "race-driver__name race-driver__profile-link");
         SportIdentity.inline(profileLink(identity, "team", info.teamId, getTeam(info.teamId).display, "race-driver__team race-driver__profile-link"), "constructors", info.teamId);
         text("strong", "fastest-lap__time fastest-lap-badge", race.fastestLap.time, row);
+    }
+
+    let youtubeApiPromise;
+    let youtubePlayerId = 0;
+    function loadYouTubeIframeAPI() {
+        if (window.YT?.Player) return Promise.resolve(window.YT);
+        if (youtubeApiPromise) return youtubeApiPromise;
+        youtubeApiPromise = new Promise(resolve => {
+            const ready = window.onYouTubeIframeAPIReady;
+            const timeout = setTimeout(() => resolve(null), 10000);
+            window.onYouTubeIframeAPIReady = () => {
+                clearTimeout(timeout);
+                if (typeof ready === "function") ready();
+                resolve(window.YT || null);
+            };
+            const script = document.createElement("script");
+            script.src = "https://www.youtube.com/iframe_api";
+            script.async = true;
+            script.onerror = () => { clearTimeout(timeout); resolve(null); };
+            document.head.append(script);
+        });
+        return youtubeApiPromise;
+    }
+    function renderHighlights(race, parent) {
+        const videos = highlightsData?.[season]?.[race.raceId] || [];
+        if (!videos.length) return;
+        const section = text("section", "f1-highlights", "", parent);
+        section.setAttribute("aria-labelledby", "f1-highlights-title");
+        text("h3", "race-section-title", "Grand Prix highlights", section).id = "f1-highlights-title";
+        const list = text("div", "f1-highlights__list", "", section);
+        for (const video of videos) {
+            const card = text("article", "f1-highlight", "", list);
+            text("h4", "f1-highlight__title", video.title, card);
+            const player = text("div", "f1-highlight__player", "", card);
+            const iframe = document.createElement("iframe");
+            iframe.id = `f1-youtube-player-${++youtubePlayerId}`;
+            iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(video.id)}?enablejsapi=1&origin=${encodeURIComponent(location.origin)}&playsinline=1&rel=0`;
+            iframe.title = `${video.title} — YouTube video player`;
+            iframe.loading = "lazy";
+            iframe.referrerPolicy = "strict-origin-when-cross-origin";
+            iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+            iframe.allowFullscreen = true;
+            player.append(iframe);
+            const fallback = text("p", "f1-highlight__fallback", "This video cannot be embedded here. ", card);
+            fallback.hidden = true;
+            const source = text("p", "f1-highlight__source", "Original publisher: ", card);
+            const publisher = link(source, video.publisher || "TSN", video.url);
+            publisher.target = "_blank";
+            publisher.rel = "noopener noreferrer";
+            const original = link(source, "Watch on YouTube", video.url);
+            original.target = "_blank";
+            original.rel = "noopener noreferrer";
+            loadYouTubeIframeAPI().then(api => {
+                if (!iframe.isConnected) return;
+                if (!api?.Player) {
+                    player.hidden = true;
+                    fallback.hidden = false;
+                    return;
+                }
+                new api.Player(iframe, { events: { onError: () => {
+                    if (!iframe.isConnected) return;
+                    player.hidden = true;
+                    fallback.hidden = false;
+                } } });
+            });
+        }
     }
 
     function renderResults(race, parent, sessionKey = "race", session = race) {
@@ -551,6 +618,7 @@
         if (Number(race.lengthKm) > 0) facts.push(`${Number(race.lengthKm).toFixed(3)} km`);
         if (race.corners) facts.push(`${race.corners} corners`);
         if (facts.length) text("p", "race-facts", facts.join(" · "), intro);
+        renderHighlights(race, article);
         renderSessionSelector(race, article);
         fixturesNote.hidden = false;
         fixturesNote.replaceChildren();
@@ -654,7 +722,11 @@
         const focused = fixtures.contains(document.activeElement);
         SportsUI.loadingPanel(fixtures, "Loading F1 fixtures…", "fixtures");
         try {
-            const calendar = await SportsSnapshots.read("f1-fixtures.json");
+            const [calendar, highlights] = await Promise.all([
+                SportsSnapshots.read("f1-fixtures.json"),
+                SportsSnapshots.read("f1-highlights.json").catch(() => null)
+            ]);
+            highlightsData = highlights?.seasons || {};
             const validRace = race => isRecord(race) && race.raceId && Number.isInteger(Number(race.round)) && Number(race.round) > 0 && validResults(race);
             if (!Number(calendar?.season) || !Array.isArray(calendar.races) || !calendar.races.every(validRace)) {
                 throw new Error("Invalid F1 calendar snapshot");
