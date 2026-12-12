@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-11T17:57:47.457Z",
-  "fixturesUpdatedAt": "2026-12-11T17:57:47.457Z",
-  "standingsUpdatedAt": "2026-12-11T17:57:47.457Z",
+  "updatedAt": "2026-12-12T09:22:38.365Z",
+  "fixturesUpdatedAt": "2026-12-12T09:22:38.365Z",
+  "standingsUpdatedAt": "2026-12-12T09:22:38.365Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3051,8 +3051,8 @@
         {
           "id": "401875322",
           "startTime": "2026-12-12T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "3",
@@ -3068,15 +3068,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
             "color": "#1f4fa2"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 104,
+          "awayScore": 107,
+          "winner": "away"
         },
         {
           "id": "401875316",
           "startTime": "2026-12-12T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "2:59 - 2nd",
           "venue": "",
           "home": {
             "id": "5",
@@ -3092,8 +3092,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 51,
+          "awayScore": 32,
           "winner": null
         }
       ]
@@ -5345,26 +5345,6 @@
         {
           "rank": 3,
           "team": {
-            "id": "3",
-            "name": "Cairns Taipans",
-            "abbreviation": "CNS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-            "color": "#f69138"
-          },
-          "wins": 11,
-          "losses": 7,
-          "draws": 0,
-          "played": 18,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.6111111,
-          "gamesBehind": 1,
-          "for": 1694,
-          "against": 1731
-        },
-        {
-          "rank": 4,
-          "team": {
             "id": "9",
             "name": "Sydney Kings",
             "abbreviation": "SYD",
@@ -5381,6 +5361,26 @@
           "gamesBehind": 1.5,
           "for": 1649,
           "against": 1552
+        },
+        {
+          "rank": 4,
+          "team": {
+            "id": "3",
+            "name": "Cairns Taipans",
+            "abbreviation": "CNS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
+            "color": "#f69138"
+          },
+          "wins": 11,
+          "losses": 8,
+          "draws": 0,
+          "played": 19,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.57894737,
+          "gamesBehind": 1.5,
+          "for": 1798,
+          "against": 1838
         },
         {
           "rank": 5,
@@ -5425,6 +5425,26 @@
         {
           "rank": 7,
           "team": {
+            "id": "2",
+            "name": "Brisbane Bullets",
+            "abbreviation": "BRI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
+            "color": "#1f4fa2"
+          },
+          "wins": 8,
+          "losses": 10,
+          "draws": 0,
+          "played": 18,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.44444445,
+          "gamesBehind": 4,
+          "for": 1709,
+          "against": 1799
+        },
+        {
+          "rank": 8,
+          "team": {
             "id": "4",
             "name": "Illawarra Hawks",
             "abbreviation": "HWK",
@@ -5441,26 +5461,6 @@
           "gamesBehind": 4.5,
           "for": 1839,
           "against": 1937
-        },
-        {
-          "rank": 8,
-          "team": {
-            "id": "2",
-            "name": "Brisbane Bullets",
-            "abbreviation": "BRI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
-            "color": "#1f4fa2"
-          },
-          "wins": 7,
-          "losses": 10,
-          "draws": 0,
-          "played": 17,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.4117647,
-          "gamesBehind": 4.5,
-          "for": 1602,
-          "against": 1695
         },
         {
           "rank": 9,
