@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-12T09:22:38.365Z",
-  "fixturesUpdatedAt": "2026-12-12T09:22:38.365Z",
-  "standingsUpdatedAt": "2026-12-12T09:22:38.365Z",
+  "updatedAt": "2026-12-13T01:28:24.110Z",
+  "fixturesUpdatedAt": "2026-12-13T01:28:24.110Z",
+  "standingsUpdatedAt": "2026-12-13T01:28:24.110Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3075,8 +3075,8 @@
         {
           "id": "401875316",
           "startTime": "2026-12-12T08:30:00.000Z",
-          "status": "live",
-          "statusDetail": "2:59 - 2nd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "5",
@@ -3092,9 +3092,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
             "color": "#008b45"
           },
-          "homeScore": 51,
-          "awayScore": 32,
-          "winner": null
+          "homeScore": 109,
+          "awayScore": 86,
+          "winner": "home"
         }
       ]
     },
@@ -5305,31 +5305,31 @@
         {
           "rank": 1,
           "team": {
-            "id": "10",
-            "name": "Tasmania JackJumpers",
-            "abbreviation": "TAS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
-            "color": "#008b45"
-          },
-          "wins": 11,
-          "losses": 5,
-          "draws": 0,
-          "played": 16,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.6875,
-          "gamesBehind": 0,
-          "for": 1512,
-          "against": 1439
-        },
-        {
-          "rank": 2,
-          "team": {
             "id": "5",
             "name": "Melbourne United",
             "abbreviation": "MEL",
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png",
             "color": "#4370b7"
+          },
+          "wins": 12,
+          "losses": 6,
+          "draws": 0,
+          "played": 18,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.6666667,
+          "gamesBehind": 0,
+          "for": 1787,
+          "against": 1644
+        },
+        {
+          "rank": 2,
+          "team": {
+            "id": "10",
+            "name": "Tasmania JackJumpers",
+            "abbreviation": "TAS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/tas.png",
+            "color": "#008b45"
           },
           "wins": 11,
           "losses": 6,
@@ -5339,8 +5339,8 @@
           "percentage": null,
           "winPct": 0.64705884,
           "gamesBehind": 0.5,
-          "for": 1678,
-          "against": 1558
+          "for": 1598,
+          "against": 1548
         },
         {
           "rank": 3,
