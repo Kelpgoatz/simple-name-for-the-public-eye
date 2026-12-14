@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-13T14:57:20.135Z",
-  "fixturesUpdatedAt": "2026-12-13T14:57:20.135Z",
-  "standingsUpdatedAt": "2026-12-13T14:57:20.135Z",
+  "updatedAt": "2026-12-14T05:33:31.715Z",
+  "fixturesUpdatedAt": "2026-12-14T05:33:31.715Z",
+  "standingsUpdatedAt": "2026-12-14T05:33:31.715Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -10888,8 +10888,8 @@
         {
           "id": "401910098",
           "startTime": "2026-12-13T20:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Barclays Center",
           "home": {
             "id": "17",
@@ -10905,15 +10905,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
             "color": "#008348"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 105,
+          "awayScore": 115,
+          "winner": "away"
         },
         {
           "id": "401910099",
           "startTime": "2026-12-13T20:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Paycom Center",
           "home": {
             "id": "25",
@@ -10929,15 +10929,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
             "color": "#d91244"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 116,
+          "awayScore": 110,
+          "winner": "home"
         },
         {
           "id": "401910100",
           "startTime": "2026-12-13T22:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Gainbridge Fieldhouse",
           "home": {
             "id": "11",
@@ -10953,15 +10953,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
             "color": "#1d428a"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 122,
+          "awayScore": 108,
+          "winner": "home"
         },
         {
           "id": "401910101",
           "startTime": "2026-12-13T23:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "United Center",
           "home": {
             "id": "4",
@@ -10977,15 +10977,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
             "color": "#ce0e2d"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 115,
+          "awayScore": 107,
+          "winner": "home"
         },
         {
           "id": "401910102",
           "startTime": "2026-12-14T00:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final/OT",
           "venue": "Frost Bank Center",
           "home": {
             "id": "24",
@@ -11001,15 +11001,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
             "color": "#12173f"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 111,
+          "awayScore": 106,
+          "winner": "home"
         },
         {
           "id": "401910103",
           "startTime": "2026-12-14T02:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Golden 1 Center",
           "home": {
             "id": "23",
@@ -11025,9 +11025,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
             "color": "#0a2240"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 110,
+          "awayScore": 122,
+          "winner": "away"
         }
       ]
     },
@@ -32501,6 +32501,26 @@
         {
           "rank": 2,
           "team": {
+            "id": "2",
+            "name": "Boston Celtics",
+            "abbreviation": "BOS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+            "color": "#008348"
+          },
+          "wins": 17,
+          "losses": 8,
+          "draws": 0,
+          "played": 25,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.68,
+          "gamesBehind": 0.5,
+          "for": 2786,
+          "against": 2570
+        },
+        {
+          "rank": 3,
+          "team": {
             "id": "14",
             "name": "Miami Heat",
             "abbreviation": "MIA",
@@ -32519,47 +32539,7 @@
           "against": 2792
         },
         {
-          "rank": 3,
-          "team": {
-            "id": "2",
-            "name": "Boston Celtics",
-            "abbreviation": "BOS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-            "color": "#008348"
-          },
-          "wins": 16,
-          "losses": 8,
-          "draws": 0,
-          "played": 24,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.6666667,
-          "gamesBehind": 1,
-          "for": 2671,
-          "against": 2465
-        },
-        {
           "rank": 4,
-          "team": {
-            "id": "8",
-            "name": "Detroit Pistons",
-            "abbreviation": "DET",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-            "color": "#1d428a"
-          },
-          "wins": 15,
-          "losses": 8,
-          "draws": 0,
-          "played": 23,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.65217394,
-          "gamesBehind": 1.5,
-          "for": 2554,
-          "against": 2427
-        },
-        {
-          "rank": 5,
           "team": {
             "id": "1",
             "name": "Atlanta Hawks",
@@ -32577,6 +32557,26 @@
           "gamesBehind": 2,
           "for": 2747,
           "against": 2680
+        },
+        {
+          "rank": 5,
+          "team": {
+            "id": "8",
+            "name": "Detroit Pistons",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+            "color": "#1d428a"
+          },
+          "wins": 15,
+          "losses": 9,
+          "draws": 0,
+          "played": 24,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.625,
+          "gamesBehind": 2,
+          "for": 2662,
+          "against": 2549
         },
         {
           "rank": 6,
@@ -32628,18 +32628,38 @@
             "color": "#d91244"
           },
           "wins": 10,
-          "losses": 13,
+          "losses": 14,
           "draws": 0,
-          "played": 23,
+          "played": 24,
           "points": null,
           "percentage": null,
-          "winPct": 0.4347826,
-          "gamesBehind": 6.5,
-          "for": 2608,
-          "against": 2572
+          "winPct": 0.41666666,
+          "gamesBehind": 7,
+          "for": 2718,
+          "against": 2688
         },
         {
           "rank": 9,
+          "team": {
+            "id": "4",
+            "name": "Chicago Bulls",
+            "abbreviation": "CHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+            "color": "#ce1141"
+          },
+          "wins": 10,
+          "losses": 14,
+          "draws": 0,
+          "played": 24,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.41666666,
+          "gamesBehind": 7,
+          "for": 2742,
+          "against": 2872
+        },
+        {
+          "rank": 10,
           "team": {
             "id": "5",
             "name": "Cleveland Cavaliers",
@@ -32659,26 +32679,6 @@
           "against": 2948
         },
         {
-          "rank": 10,
-          "team": {
-            "id": "4",
-            "name": "Chicago Bulls",
-            "abbreviation": "CHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-            "color": "#ce1141"
-          },
-          "wins": 9,
-          "losses": 14,
-          "draws": 0,
-          "played": 23,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.39130434,
-          "gamesBehind": 7.5,
-          "for": 2627,
-          "against": 2765
-        },
-        {
           "rank": 11,
           "team": {
             "id": "11",
@@ -32687,16 +32687,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
             "color": "#0c2340"
           },
-          "wins": 9,
+          "wins": 10,
           "losses": 15,
           "draws": 0,
-          "played": 24,
+          "played": 25,
           "points": null,
           "percentage": null,
-          "winPct": 0.375,
-          "gamesBehind": 8,
-          "for": 2711,
-          "against": 2744
+          "winPct": 0.4,
+          "gamesBehind": 7.5,
+          "for": 2833,
+          "against": 2852
         },
         {
           "rank": 12,
@@ -32728,15 +32728,15 @@
             "color": "#000000"
           },
           "wins": 8,
-          "losses": 15,
+          "losses": 16,
           "draws": 0,
-          "played": 23,
+          "played": 24,
           "points": null,
           "percentage": null,
-          "winPct": 0.3478261,
-          "gamesBehind": 8.5,
-          "for": 2560,
-          "against": 2688
+          "winPct": 0.33333334,
+          "gamesBehind": 9,
+          "for": 2665,
+          "against": 2803
         },
         {
           "rank": 14,
@@ -32793,16 +32793,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
             "color": "#000000"
           },
-          "wins": 20,
+          "wins": 21,
           "losses": 5,
           "draws": 0,
-          "played": 25,
+          "played": 26,
           "points": null,
           "percentage": null,
-          "winPct": 0.8,
+          "winPct": 0.8076923,
           "gamesBehind": 0,
-          "for": 2936,
-          "against": 2669
+          "for": 3047,
+          "against": 2775
         },
         {
           "rank": 2,
@@ -32814,15 +32814,15 @@
             "color": "#ce0e2d"
           },
           "wins": 19,
-          "losses": 5,
+          "losses": 6,
           "draws": 0,
-          "played": 24,
+          "played": 25,
           "points": null,
           "percentage": null,
-          "winPct": 0.7916667,
-          "gamesBehind": 0.5,
-          "for": 2850,
-          "against": 2623
+          "winPct": 0.76,
+          "gamesBehind": 1.5,
+          "for": 2957,
+          "against": 2738
         },
         {
           "rank": 3,
@@ -32840,7 +32840,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.75,
-          "gamesBehind": 1.5,
+          "gamesBehind": 2,
           "for": 2818,
           "against": 2689
         },
@@ -32860,7 +32860,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.7307692,
-          "gamesBehind": 1.5,
+          "gamesBehind": 2,
           "for": 3012,
           "against": 2780
         },
@@ -32880,7 +32880,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.65384614,
-          "gamesBehind": 3.5,
+          "gamesBehind": 4,
           "for": 3005,
           "against": 2815
         },
@@ -32900,7 +32900,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.6,
-          "gamesBehind": 5,
+          "gamesBehind": 5.5,
           "for": 2849,
           "against": 2764
         },
@@ -32920,7 +32920,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5833333,
-          "gamesBehind": 5.5,
+          "gamesBehind": 6,
           "for": 2707,
           "against": 2690
         },
@@ -32940,7 +32940,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5652174,
-          "gamesBehind": 6,
+          "gamesBehind": 6.5,
           "for": 2592,
           "against": 2575
         },
@@ -32960,7 +32960,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5652174,
-          "gamesBehind": 6,
+          "gamesBehind": 6.5,
           "for": 2652,
           "against": 2671
         },
@@ -32973,16 +32973,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
             "color": "#007ac1"
           },
-          "wins": 12,
+          "wins": 13,
           "losses": 12,
           "draws": 0,
-          "played": 24,
+          "played": 25,
           "points": null,
           "percentage": null,
-          "winPct": 0.5,
+          "winPct": 0.52,
           "gamesBehind": 7.5,
-          "for": 2714,
-          "against": 2657
+          "for": 2830,
+          "against": 2767
         },
         {
           "rank": 11,
@@ -33000,7 +33000,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.41666666,
-          "gamesBehind": 9.5,
+          "gamesBehind": 10,
           "for": 2692,
           "against": 2761
         },
@@ -33013,16 +33013,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
             "color": "#0a2240"
           },
-          "wins": 7,
+          "wins": 8,
           "losses": 18,
           "draws": 0,
-          "played": 25,
+          "played": 26,
           "points": null,
           "percentage": null,
-          "winPct": 0.28,
+          "winPct": 0.30769232,
           "gamesBehind": 13,
-          "for": 2861,
-          "against": 3019
+          "for": 2983,
+          "against": 3129
         },
         {
           "rank": 13,
@@ -33040,7 +33040,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.26923078,
-          "gamesBehind": 13.5,
+          "gamesBehind": 14,
           "for": 2870,
           "against": 3010
         },
@@ -33054,15 +33054,15 @@
             "color": "#12173f"
           },
           "wins": 5,
-          "losses": 18,
+          "losses": 19,
           "draws": 0,
-          "played": 23,
+          "played": 24,
           "points": null,
           "percentage": null,
-          "winPct": 0.2173913,
-          "gamesBehind": 14,
-          "for": 2518,
-          "against": 2655
+          "winPct": 0.20833333,
+          "gamesBehind": 15,
+          "for": 2624,
+          "against": 2766
         },
         {
           "rank": 15,
@@ -33074,15 +33074,15 @@
             "color": "#5a2d81"
           },
           "wins": 3,
-          "losses": 20,
+          "losses": 21,
           "draws": 0,
-          "played": 23,
+          "played": 24,
           "points": null,
           "percentage": null,
-          "winPct": 0.13043478,
-          "gamesBehind": 16,
-          "for": 2441,
-          "against": 2724
+          "winPct": 0.125,
+          "gamesBehind": 17,
+          "for": 2551,
+          "against": 2846
         }
       ]
     }
