@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-14T05:33:31.715Z",
-  "fixturesUpdatedAt": "2026-12-14T05:33:31.715Z",
-  "standingsUpdatedAt": "2026-12-14T05:33:31.715Z",
+  "updatedAt": "2026-12-14T23:15:52.202Z",
+  "fixturesUpdatedAt": "2026-12-14T23:15:52.202Z",
+  "standingsUpdatedAt": "2026-12-14T23:15:52.202Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6754,102 +6754,6 @@
       "startDate": "2026-12-23T08:00:00.000Z",
       "matches": [
         {
-          "id": "401873146",
-          "startTime": null,
-          "status": "scheduled",
-          "statusDetail": "Time TBC",
-          "venue": "Mercedes-Benz Stadium",
-          "home": {
-            "id": "1",
-            "name": "Atlanta Falcons",
-            "abbreviation": "ATL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-            "color": "#a71930"
-          },
-          "away": {
-            "id": "27",
-            "name": "Tampa Bay Buccaneers",
-            "abbreviation": "TB",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-            "color": "#bd1c36"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
-          "id": "401873145",
-          "startTime": null,
-          "status": "scheduled",
-          "statusDetail": "Time TBC",
-          "venue": "Lucas Oil Stadium",
-          "home": {
-            "id": "11",
-            "name": "Indianapolis Colts",
-            "abbreviation": "IND",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-            "color": "#003b75"
-          },
-          "away": {
-            "id": "4",
-            "name": "Cincinnati Bengals",
-            "abbreviation": "CIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-            "color": "#fb4f14"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
-          "id": "401873147",
-          "startTime": null,
-          "status": "scheduled",
-          "statusDetail": "Time TBC",
-          "venue": "U.S. Bank Stadium",
-          "home": {
-            "id": "16",
-            "name": "Minnesota Vikings",
-            "abbreviation": "MIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-            "color": "#4f2683"
-          },
-          "away": {
-            "id": "28",
-            "name": "Washington Commanders",
-            "abbreviation": "WSH",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-            "color": "#5a1414"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
-          "id": "401873144",
-          "startTime": null,
-          "status": "scheduled",
-          "statusDetail": "Time TBC",
-          "venue": "Acrisure Stadium",
-          "home": {
-            "id": "23",
-            "name": "Pittsburgh Steelers",
-            "abbreviation": "PIT",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-            "color": "#000000"
-          },
-          "away": {
-            "id": "29",
-            "name": "Carolina Panthers",
-            "abbreviation": "CAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-            "color": "#0085ca"
-          },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
-        },
-        {
           "id": "401873140",
           "startTime": "2026-12-25T01:15:00.000Z",
           "status": "scheduled",
@@ -6946,6 +6850,78 @@
           "winner": null
         },
         {
+          "id": "401873145",
+          "startTime": "2026-12-26T21:30:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "Lucas Oil Stadium",
+          "home": {
+            "id": "11",
+            "name": "Indianapolis Colts",
+            "abbreviation": "IND",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+            "color": "#003b75"
+          },
+          "away": {
+            "id": "4",
+            "name": "Cincinnati Bengals",
+            "abbreviation": "CIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+            "color": "#fb4f14"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
+          "id": "401873147",
+          "startTime": "2026-12-27T01:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "U.S. Bank Stadium",
+          "home": {
+            "id": "16",
+            "name": "Minnesota Vikings",
+            "abbreviation": "MIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+            "color": "#4f2683"
+          },
+          "away": {
+            "id": "28",
+            "name": "Washington Commanders",
+            "abbreviation": "WSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+            "color": "#5a1414"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
+          "id": "401873146",
+          "startTime": "2026-12-27T18:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "Mercedes-Benz Stadium",
+          "home": {
+            "id": "1",
+            "name": "Atlanta Falcons",
+            "abbreviation": "ATL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+            "color": "#a71930"
+          },
+          "away": {
+            "id": "27",
+            "name": "Tampa Bay Buccaneers",
+            "abbreviation": "TB",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+            "color": "#bd1c36"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
           "id": "401873150",
           "startTime": "2026-12-27T18:00:00.000Z",
           "status": "scheduled",
@@ -7012,6 +6988,30 @@
             "abbreviation": "NE",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
             "color": "#002a5c"
+          },
+          "homeScore": null,
+          "awayScore": null,
+          "winner": null
+        },
+        {
+          "id": "401873144",
+          "startTime": "2026-12-27T18:00:00.000Z",
+          "status": "scheduled",
+          "statusDetail": "Scheduled",
+          "venue": "Acrisure Stadium",
+          "home": {
+            "id": "23",
+            "name": "Pittsburgh Steelers",
+            "abbreviation": "PIT",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+            "color": "#000000"
+          },
+          "away": {
+            "id": "29",
+            "name": "Carolina Panthers",
+            "abbreviation": "CAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+            "color": "#0085ca"
           },
           "homeScore": null,
           "awayScore": null,
