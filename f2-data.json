@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-14T08:00:08.101Z",
+  "updatedAt": "2026-12-15T05:18:08.166Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -27518,6 +27518,7 @@
               "time": "1:38.030",
               "bestLap": "1:38.030",
               "gap": "0",
+              "interval": "",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/marste01/2026rodinmotorsportmarste01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
@@ -27526,7 +27527,6 @@
               "nationality": "Norway",
               "countryCode": "no",
               "bestLapNumber": 19,
-              "interval": "",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27542,6 +27542,7 @@
               "time": "+0.115s",
               "bestLap": "1:38.145",
               "gap": "0.115",
+              "interval": "0.115",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/johben01/2026tridentjohben01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
@@ -27550,7 +27551,6 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 15,
-              "interval": "0.115",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27566,6 +27566,7 @@
               "time": "+0.204s",
               "bestLap": "1:38.234",
               "gap": "0.204",
+              "interval": "0.089",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/dinbeg01/2026damslucasoildinbeg01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/2026damslucasoillogowhite.webp",
@@ -27574,7 +27575,6 @@
               "nationality": "Sweden",
               "countryCode": "se",
               "bestLapNumber": 17,
-              "interval": "0.089",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27590,6 +27590,7 @@
               "time": "+0.361s",
               "bestLap": "1:38.391",
               "gap": "0.361",
+              "interval": "0.157",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/rafvil01/2026vanamersfoortracingrafvil01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
@@ -27598,7 +27599,6 @@
               "nationality": "Mexico",
               "countryCode": "mx",
               "bestLapNumber": 17,
-              "interval": "0.157",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27614,6 +27614,7 @@
               "time": "+0.418s",
               "bestLap": "1:38.448",
               "gap": "0.418",
+              "interval": "0.057",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/noeleo01/2026camposracingnoeleo01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/2026camposracinglogowhite.webp",
@@ -27622,7 +27623,6 @@
               "nationality": "Mexico",
               "countryCode": "mx",
               "bestLapNumber": 17,
-              "interval": "0.057",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27638,6 +27638,7 @@
               "time": "+0.425s",
               "bestLap": "1:38.455",
               "gap": "0.425",
+              "interval": "0.007",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/kusmai01/2026artgrandprixkusmai01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.webp",
@@ -27646,7 +27647,6 @@
               "nationality": "India",
               "countryCode": "in",
               "bestLapNumber": 17,
-              "interval": "0.007",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27662,6 +27662,7 @@
               "time": "+0.430s",
               "bestLap": "1:38.460",
               "gap": "0.43",
+              "interval": "0.005",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/niktso01/2026camposracingniktso01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/2026camposracinglogowhite.webp",
@@ -27670,7 +27671,6 @@
               "nationality": "Bulgaria",
               "countryCode": "bg",
               "bestLapNumber": 14,
-              "interval": "0.005",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27686,6 +27686,7 @@
               "time": "+0.453s",
               "bestLap": "1:38.483",
               "gap": "0.453",
+              "interval": "0.023",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/fresla01/2026invictaracingfresla01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/2026invictaracinglogowhite.webp",
@@ -27694,7 +27695,6 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 17,
-              "interval": "0.023",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27710,6 +27710,7 @@
               "time": "+0.537s",
               "bestLap": "1:38.567",
               "gap": "0.537",
+              "interval": "0.084",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/oligoe01/2026mpmotorsportoligoe01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.webp",
@@ -27718,7 +27719,6 @@
               "nationality": "Germany",
               "countryCode": "de",
               "bestLapNumber": 16,
-              "interval": "0.084",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27734,6 +27734,7 @@
               "time": "+0.549s",
               "bestLap": "1:38.579",
               "gap": "0.549",
+              "interval": "0.012",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/gabmin01/2026mpmotorsportgabmin01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.webp",
@@ -27742,7 +27743,6 @@
               "nationality": "Italy",
               "countryCode": "it",
               "bestLapNumber": 14,
-              "interval": "0.012",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27758,6 +27758,7 @@
               "time": "+0.559s",
               "bestLap": "1:38.589",
               "gap": "0.559",
+              "interval": "0.010",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/ugougo01/2026vanamersfoortracingugougo01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
@@ -27766,7 +27767,6 @@
               "nationality": "United States of America",
               "countryCode": "us",
               "bestLapNumber": 17,
-              "interval": "0.010",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27782,6 +27782,7 @@
               "time": "+0.562s",
               "bestLap": "1:38.592",
               "gap": "0.562",
+              "interval": "0.003",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/lauvan01/2026tridentlauvan01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
@@ -27790,7 +27791,6 @@
               "nationality": "Netherlands",
               "countryCode": "nl",
               "bestLapNumber": 10,
-              "interval": "0.003",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27806,6 +27806,7 @@
               "time": "+0.593s",
               "bestLap": "1:38.623",
               "gap": "0.593",
+              "interval": "0.031",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/aledun01/2026rodinmotorsportaledun01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
@@ -27814,7 +27815,6 @@
               "nationality": "Ireland",
               "countryCode": "ie",
               "bestLapNumber": 13,
-              "interval": "0.031",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27830,6 +27830,7 @@
               "time": "+0.765s",
               "bestLap": "1:38.795",
               "gap": "0.765",
+              "interval": "0.172",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/josdur01/2026invictaracingjosdur01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/2026invictaracinglogowhite.webp",
@@ -27838,7 +27839,6 @@
               "nationality": "Paraguay",
               "countryCode": "py",
               "bestLapNumber": 13,
-              "interval": "0.172",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27854,6 +27854,7 @@
               "time": "+1.174s",
               "bestLap": "1:39.204",
               "gap": "1.174",
+              "interval": "0.409",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/ritmiy01/2026hitechritmiy01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/2026hitechlogowhite.webp",
@@ -27862,7 +27863,6 @@
               "nationality": "Japan",
               "countryCode": "jp",
               "bestLapNumber": 18,
-              "interval": "0.409",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27878,6 +27878,7 @@
               "time": "+1.221s",
               "bestLap": "1:39.251",
               "gap": "1.221",
+              "interval": "0.047",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/tasint01/2026artgrandprixtasint01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.webp",
@@ -27886,7 +27887,6 @@
               "nationality": "Thailand",
               "countryCode": "th",
               "bestLapNumber": 15,
-              "interval": "0.047",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27902,6 +27902,7 @@
               "time": "+1.467s",
               "bestLap": "1:39.497",
               "gap": "1.467",
+              "interval": "0.246",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/sebmon01/2026damslucasoilsebmon01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/2026damslucasoillogowhite.webp",
@@ -27910,7 +27911,6 @@
               "nationality": "Colombia",
               "countryCode": "co",
               "bestLapNumber": 12,
-              "interval": "0.246",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27926,6 +27926,7 @@
               "time": "+1.497s",
               "bestLap": "1:39.527",
               "gap": "1.497",
+              "interval": "0.030",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/emefit02/2026aixracingemefit02right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/2026aixracinglogowhite.webp",
@@ -27934,7 +27935,6 @@
               "nationality": "Brazil",
               "countryCode": "br",
               "bestLapNumber": 17,
-              "interval": "0.030",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27950,6 +27950,7 @@
               "time": "+1.739s",
               "bestLap": "1:39.769",
               "gap": "1.739",
+              "interval": "0.242",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/marboy01/2026premaracingmarboy01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
@@ -27958,7 +27959,6 @@
               "nationality": "Spain",
               "countryCode": "es",
               "bestLapNumber": 11,
-              "interval": "0.242",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27974,6 +27974,7 @@
               "time": "+2.123s",
               "bestLap": "1:40.153",
               "gap": "2.123",
+              "interval": "0.384",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/rombil01/2026hitechrombil01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/2026hitechlogowhite.webp",
@@ -27982,7 +27983,6 @@
               "nationality": "Poland",
               "countryCode": "pl",
               "bestLapNumber": 17,
-              "interval": "0.384",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -27998,6 +27998,7 @@
               "time": "+2.431s",
               "bestLap": "1:40.461",
               "gap": "2.431",
+              "interval": "0.308",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/niclar02/2026premaracingniclar02right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
@@ -28006,7 +28007,6 @@
               "nationality": "Italy",
               "countryCode": "it",
               "bestLapNumber": 14,
-              "interval": "0.308",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             },
             {
@@ -28022,6 +28022,7 @@
               "time": "+3.402s",
               "bestLap": "1:41.432",
               "gap": "3.402",
+              "interval": "0.971",
               "status": null,
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/nicpin01/2026aixracingnicpin01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/2026aixracinglogowhite.webp",
@@ -28030,11 +28031,10 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 12,
-              "interval": "0.971",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z",
+          "updatedAt": "2026-12-15T05:18:08.166Z",
           "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/session-classifications",
           "timingCoverage": {
             "matched": 22,
@@ -28065,6 +28065,8 @@
               "laps": 11,
               "time": "1:35.818",
               "bestLap": "1:35.818",
+              "gap": "",
+              "interval": "",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/ugougo01/2026vanamersfoortracingugougo01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
@@ -28073,8 +28075,6 @@
               "nationality": "United States of America",
               "countryCode": "us",
               "bestLapNumber": 11,
-              "gap": "",
-              "interval": "",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28089,6 +28089,8 @@
               "laps": 12,
               "time": "1:35.862",
               "bestLap": "1:35.862",
+              "gap": "0.044",
+              "interval": "0.044",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/gabmin01/2026mpmotorsportgabmin01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.webp",
@@ -28097,8 +28099,6 @@
               "nationality": "Italy",
               "countryCode": "it",
               "bestLapNumber": 12,
-              "gap": "0.044",
-              "interval": "0.044",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28113,6 +28113,8 @@
               "laps": 11,
               "time": "1:35.969",
               "bestLap": "1:35.969",
+              "gap": "0.151",
+              "interval": "0.107",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/aledun01/2026rodinmotorsportaledun01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
@@ -28121,8 +28123,6 @@
               "nationality": "Ireland",
               "countryCode": "ie",
               "bestLapNumber": 11,
-              "gap": "0.151",
-              "interval": "0.107",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28137,6 +28137,8 @@
               "laps": 12,
               "time": "1:36.019",
               "bestLap": "1:36.019",
+              "gap": "0.201",
+              "interval": "0.050",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/oligoe01/2026mpmotorsportoligoe01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.webp",
@@ -28145,8 +28147,6 @@
               "nationality": "Germany",
               "countryCode": "de",
               "bestLapNumber": 12,
-              "gap": "0.201",
-              "interval": "0.050",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28161,6 +28161,8 @@
               "laps": 11,
               "time": "1:36.190",
               "bestLap": "1:36.190",
+              "gap": "0.372",
+              "interval": "0.171",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/noeleo01/2026camposracingnoeleo01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/2026camposracinglogowhite.webp",
@@ -28169,8 +28171,6 @@
               "nationality": "Mexico",
               "countryCode": "mx",
               "bestLapNumber": 11,
-              "gap": "0.372",
-              "interval": "0.171",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28185,6 +28185,8 @@
               "laps": 12,
               "time": "1:36.278",
               "bestLap": "1:36.278",
+              "gap": "0.460",
+              "interval": "0.088",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/johben01/2026tridentjohben01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
@@ -28193,8 +28195,6 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 12,
-              "gap": "0.460",
-              "interval": "0.088",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28209,6 +28209,8 @@
               "laps": 11,
               "time": "1:36.330",
               "bestLap": "1:36.330",
+              "gap": "0.512",
+              "interval": "0.052",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/niktso01/2026camposracingniktso01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/camposracing/2026camposracinglogowhite.webp",
@@ -28217,8 +28219,6 @@
               "nationality": "Bulgaria",
               "countryCode": "bg",
               "bestLapNumber": 11,
-              "gap": "0.512",
-              "interval": "0.052",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28233,6 +28233,8 @@
               "laps": 12,
               "time": "1:36.429",
               "bestLap": "1:36.429",
+              "gap": "0.611",
+              "interval": "0.099",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/josdur01/2026invictaracingjosdur01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/2026invictaracinglogowhite.webp",
@@ -28241,8 +28243,6 @@
               "nationality": "Paraguay",
               "countryCode": "py",
               "bestLapNumber": 12,
-              "gap": "0.611",
-              "interval": "0.099",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28257,6 +28257,8 @@
               "laps": 11,
               "time": "1:36.446",
               "bestLap": "1:36.446",
+              "gap": "0.628",
+              "interval": "0.017",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/fresla01/2026invictaracingfresla01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/2026invictaracinglogowhite.webp",
@@ -28265,8 +28267,6 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 5,
-              "gap": "0.628",
-              "interval": "0.017",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28281,6 +28281,8 @@
               "laps": 11,
               "time": "1:36.467",
               "bestLap": "1:36.467",
+              "gap": "0.649",
+              "interval": "0.021",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/marste01/2026rodinmotorsportmarste01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
@@ -28289,8 +28291,6 @@
               "nationality": "Norway",
               "countryCode": "no",
               "bestLapNumber": 11,
-              "gap": "0.649",
-              "interval": "0.021",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28305,6 +28305,8 @@
               "laps": 11,
               "time": "1:36.584",
               "bestLap": "1:36.584",
+              "gap": "0.766",
+              "interval": "0.117",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/ritmiy01/2026hitechritmiy01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/2026hitechlogowhite.webp",
@@ -28313,8 +28315,6 @@
               "nationality": "Japan",
               "countryCode": "jp",
               "bestLapNumber": 11,
-              "gap": "0.766",
-              "interval": "0.117",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28329,6 +28329,8 @@
               "laps": 10,
               "time": "1:36.758",
               "bestLap": "1:36.758",
+              "gap": "0.940",
+              "interval": "0.174",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/rafvil01/2026vanamersfoortracingrafvil01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.webp",
@@ -28337,8 +28339,6 @@
               "nationality": "Mexico",
               "countryCode": "mx",
               "bestLapNumber": 5,
-              "gap": "0.940",
-              "interval": "0.174",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28353,6 +28353,8 @@
               "laps": 11,
               "time": "1:36.833",
               "bestLap": "1:36.833",
+              "gap": "1.015",
+              "interval": "0.075",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/rombil01/2026hitechrombil01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/hitech/2026hitechlogowhite.webp",
@@ -28361,8 +28363,6 @@
               "nationality": "Poland",
               "countryCode": "pl",
               "bestLapNumber": 11,
-              "gap": "1.015",
-              "interval": "0.075",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28377,6 +28377,8 @@
               "laps": 9,
               "time": "1:36.891",
               "bestLap": "1:36.891",
+              "gap": "1.073",
+              "interval": "0.058",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/marboy01/2026premaracingmarboy01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
@@ -28385,8 +28387,6 @@
               "nationality": "Spain",
               "countryCode": "es",
               "bestLapNumber": 9,
-              "gap": "1.073",
-              "interval": "0.058",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28401,6 +28401,8 @@
               "laps": 12,
               "time": "1:36.953",
               "bestLap": "1:36.953",
+              "gap": "1.135",
+              "interval": "0.062",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/lauvan01/2026tridentlauvan01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
@@ -28409,8 +28411,6 @@
               "nationality": "Netherlands",
               "countryCode": "nl",
               "bestLapNumber": 12,
-              "gap": "1.135",
-              "interval": "0.062",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28425,6 +28425,8 @@
               "laps": 12,
               "time": "1:37.073",
               "bestLap": "1:37.073",
+              "gap": "1.255",
+              "interval": "0.120",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/dinbeg01/2026damslucasoildinbeg01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/2026damslucasoillogowhite.webp",
@@ -28433,8 +28435,6 @@
               "nationality": "Sweden",
               "countryCode": "se",
               "bestLapNumber": 12,
-              "gap": "1.255",
-              "interval": "0.120",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28449,6 +28449,8 @@
               "laps": 11,
               "time": "1:37.190",
               "bestLap": "1:37.190",
+              "gap": "1.372",
+              "interval": "0.117",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/emefit02/2026aixracingemefit02right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/2026aixracinglogowhite.webp",
@@ -28457,8 +28459,6 @@
               "nationality": "Brazil",
               "countryCode": "br",
               "bestLapNumber": 11,
-              "gap": "1.372",
-              "interval": "0.117",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28473,6 +28473,8 @@
               "laps": 10,
               "time": "1:37.425",
               "bestLap": "1:37.425",
+              "gap": "1.607",
+              "interval": "0.235",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/kusmai01/2026artgrandprixkusmai01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.webp",
@@ -28481,8 +28483,6 @@
               "nationality": "India",
               "countryCode": "in",
               "bestLapNumber": 5,
-              "gap": "1.607",
-              "interval": "0.235",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28497,6 +28497,8 @@
               "laps": 12,
               "time": "1:37.464",
               "bestLap": "1:37.464",
+              "gap": "1.646",
+              "interval": "0.039",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/tasint01/2026artgrandprixtasint01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.webp",
@@ -28505,8 +28507,6 @@
               "nationality": "Thailand",
               "countryCode": "th",
               "bestLapNumber": 12,
-              "gap": "1.646",
-              "interval": "0.039",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28521,6 +28521,8 @@
               "laps": 8,
               "time": "1:37.607",
               "bestLap": "1:37.607",
+              "gap": "1.789",
+              "interval": "0.143",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/sebmon01/2026damslucasoilsebmon01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/damslucasoil/2026damslucasoillogowhite.webp",
@@ -28529,8 +28531,6 @@
               "nationality": "Colombia",
               "countryCode": "co",
               "bestLapNumber": 5,
-              "gap": "1.789",
-              "interval": "0.143",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28545,6 +28545,8 @@
               "laps": 10,
               "time": "1:37.805",
               "bestLap": "1:37.805",
+              "gap": "1.987",
+              "interval": "0.198",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/niclar02/2026premaracingniclar02right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
@@ -28553,8 +28555,6 @@
               "nationality": "Italy",
               "countryCode": "it",
               "bestLapNumber": 5,
-              "gap": "1.987",
-              "interval": "0.198",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             },
             {
@@ -28569,6 +28569,8 @@
               "laps": 10,
               "time": "1:39.406",
               "bestLap": "1:39.406",
+              "gap": "3.588",
+              "interval": "1.601",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/nicpin01/2026aixracingnicpin01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/aixracing/2026aixracinglogowhite.webp",
@@ -28577,12 +28579,10 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 5,
-              "gap": "3.588",
-              "interval": "1.601",
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z",
+          "updatedAt": "2026-12-15T05:18:08.166Z",
           "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/qualifying-classification",
           "timingCoverage": {
             "matched": 22,
@@ -30629,7 +30629,7 @@
               "countryCode": "gb"
             }
           ],
-          "updatedAt": "2026-12-07T10:33:51.539Z"
+          "updatedAt": "2026-12-15T05:18:08.166Z"
         },
         {
           "id": "f2/race?meeting=1302&session=1",
@@ -32130,7 +32130,7 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 2,
+    "requestedSessions": 4,
     "unavailable": [
       "R14",
       "R10 Practice",
