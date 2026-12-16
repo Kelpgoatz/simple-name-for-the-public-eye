@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-16T01:21:51.810Z",
+  "updatedAt": "2026-12-16T12:54:51.986Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -31615,7 +31615,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-09T07:13:09.458Z"
+          "updatedAt": "2026-12-16T12:54:51.986Z"
         }
       ],
       "circuit": "Yas Marina Circuit",
@@ -32128,7 +32128,7 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 3,
+    "requestedSessions": 2,
     "unavailable": [
       "R14",
       "R10 Practice",
