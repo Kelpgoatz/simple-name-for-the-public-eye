@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-15T05:18:08.166Z",
+  "updatedAt": "2026-12-16T01:21:51.810Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -28614,7 +28614,7 @@
               "time": "41:48.605",
               "bestLap": "1:38.650",
               "gap": "0",
-              "interval": null,
+              "interval": "",
               "status": "OK",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/marste01/2026rodinmotorsportmarste01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.webp",
@@ -28623,7 +28623,7 @@
               "nationality": "Norway",
               "countryCode": "no",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "2",
@@ -28647,7 +28647,7 @@
               "nationality": "Paraguay",
               "countryCode": "py",
               "bestLapNumber": 19,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "3",
@@ -28671,7 +28671,7 @@
               "nationality": "Mexico",
               "countryCode": "mx",
               "bestLapNumber": 22,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "4",
@@ -28695,7 +28695,7 @@
               "nationality": "Bulgaria",
               "countryCode": "bg",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "5",
@@ -28719,7 +28719,7 @@
               "nationality": "Ireland",
               "countryCode": "ie",
               "bestLapNumber": 23,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "6",
@@ -28743,7 +28743,7 @@
               "nationality": "Germany",
               "countryCode": "de",
               "bestLapNumber": 19,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "7",
@@ -28767,7 +28767,7 @@
               "nationality": "Italy",
               "countryCode": "it",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "8",
@@ -28791,7 +28791,7 @@
               "nationality": "Mexico",
               "countryCode": "mx",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "9",
@@ -28815,7 +28815,7 @@
               "nationality": "Poland",
               "countryCode": "pl",
               "bestLapNumber": 19,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "10",
@@ -28839,7 +28839,7 @@
               "nationality": "Sweden",
               "countryCode": "se",
               "bestLapNumber": 17,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "11",
@@ -28863,7 +28863,7 @@
               "nationality": "India",
               "countryCode": "in",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "12",
@@ -28887,7 +28887,7 @@
               "nationality": "Thailand",
               "countryCode": "th",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "13",
@@ -28911,7 +28911,7 @@
               "nationality": "Japan",
               "countryCode": "jp",
               "bestLapNumber": 23,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "14",
@@ -28935,7 +28935,7 @@
               "nationality": "Colombia",
               "countryCode": "co",
               "bestLapNumber": 23,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "15",
@@ -28959,7 +28959,7 @@
               "nationality": "Brazil",
               "countryCode": "br",
               "bestLapNumber": 22,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "16",
@@ -28983,7 +28983,7 @@
               "nationality": "Italy",
               "countryCode": "it",
               "bestLapNumber": 23,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "17",
@@ -29007,7 +29007,7 @@
               "nationality": "United States of America",
               "countryCode": "us",
               "bestLapNumber": 23,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "18",
@@ -29031,7 +29031,7 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 21,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "NC",
@@ -29046,7 +29046,7 @@
               "time": "DNF",
               "bestLap": "1:41.465",
               "gap": "0",
-              "interval": null,
+              "interval": "",
               "status": "DNF",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/lauvan01/2026tridentlauvan01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
@@ -29055,7 +29055,7 @@
               "nationality": "Netherlands",
               "countryCode": "nl",
               "bestLapNumber": 5,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "NC",
@@ -29070,7 +29070,7 @@
               "time": "DNF",
               "bestLap": "1:40.284",
               "gap": "0",
-              "interval": null,
+              "interval": "",
               "status": "DNF",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/fresla01/2026invictaracingfresla01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/invictaracing/2026invictaracinglogowhite.webp",
@@ -29079,7 +29079,7 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 5,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "NC",
@@ -29094,7 +29094,7 @@
               "time": "DNF",
               "bestLap": "1:41.223",
               "gap": "0",
-              "interval": null,
+              "interval": "",
               "status": "DNF",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/johben01/2026tridentjohben01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/trident/2026tridentlogowhite.webp",
@@ -29103,7 +29103,7 @@
               "nationality": "Great Britain",
               "countryCode": "gb",
               "bestLapNumber": 5,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             },
             {
               "position": "NC",
@@ -29118,7 +29118,7 @@
               "time": "DNF",
               "bestLap": "1:41.325",
               "gap": "0",
-              "interval": null,
+              "interval": "",
               "status": "DNF",
               "driverImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/marboy01/2026premaracingmarboy01right.webp",
               "teamImage": "https://res.cloudinary.com/prod-f2f3/c_fit,w_240,h_240/q_auto/common/f2/2026/premaracing/2026premaracinglogowhite.webp",
@@ -29127,21 +29127,19 @@
               "nationality": "Spain",
               "countryCode": "es",
               "bestLapNumber": 5,
-              "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf"
+              "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             }
           ],
-          "updatedAt": "2026-12-08T22:27:10.751Z",
-          "timingRetained": 22,
-          "timingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf",
-          "pdfTimingSource": "https://www.fia.com/sites/default/files/2026_22_qat_f2_r1_timing_sprintraceprovisionalclassification_v01.pdf",
+          "updatedAt": "2026-12-16T01:21:51.810Z",
+          "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification",
+          "timingCoverage": {
+            "matched": 22,
+            "total": 22
+          },
           "fastestLap": {
             "driverId": "UGOUGO01",
             "time": "1:37.967",
             "lap": 23
-          },
-          "timingCoverage": {
-            "matched": 22,
-            "total": 22
           }
         },
         {
@@ -31123,7 +31121,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-08T10:59:55.060Z"
+          "updatedAt": "2026-12-16T01:21:51.810Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -32130,7 +32128,7 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 4,
+    "requestedSessions": 3,
     "unavailable": [
       "R14",
       "R10 Practice",
