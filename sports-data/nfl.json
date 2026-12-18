@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-17T22:33:29.986Z",
-  "fixturesUpdatedAt": "2026-12-17T22:33:29.986Z",
-  "standingsUpdatedAt": "2026-12-17T22:33:29.986Z",
+  "updatedAt": "2026-12-18T01:42:31.985Z",
+  "fixturesUpdatedAt": "2026-12-18T01:42:31.985Z",
+  "standingsUpdatedAt": "2026-12-18T01:42:31.985Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6365,8 +6365,8 @@
         {
           "id": "401873124",
           "startTime": "2026-12-18T01:15:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "5:09 - 1st",
           "venue": "SoFi Stadium",
           "home": {
             "id": "24",
@@ -6382,8 +6382,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
             "color": "#aa0000"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 7,
+          "awayScore": 7,
           "winner": null
         },
         {
