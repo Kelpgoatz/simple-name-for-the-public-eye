@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-18T01:42:31.985Z",
-  "fixturesUpdatedAt": "2026-12-18T01:42:31.985Z",
-  "standingsUpdatedAt": "2026-12-18T01:42:31.985Z",
+  "updatedAt": "2026-12-18T07:18:16.380Z",
+  "fixturesUpdatedAt": "2026-12-18T07:18:16.380Z",
+  "standingsUpdatedAt": "2026-12-18T07:18:16.380Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6365,8 +6365,8 @@
         {
           "id": "401873124",
           "startTime": "2026-12-18T01:15:00.000Z",
-          "status": "live",
-          "statusDetail": "5:09 - 1st",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "SoFi Stadium",
           "home": {
             "id": "24",
@@ -6382,9 +6382,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
             "color": "#aa0000"
           },
-          "homeScore": 7,
-          "awayScore": 7,
-          "winner": null
+          "homeScore": 21,
+          "awayScore": 31,
+          "winner": "away"
         },
         {
           "id": "401873125",
@@ -8543,26 +8543,6 @@
         {
           "rank": 14,
           "team": {
-            "id": "24",
-            "name": "Los Angeles Chargers",
-            "abbreviation": "LAC",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-            "color": "#0080c6"
-          },
-          "wins": 2,
-          "losses": 11,
-          "draws": 0,
-          "played": 13,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.15384616,
-          "gamesBehind": 9,
-          "for": 231,
-          "against": 339
-        },
-        {
-          "rank": 15,
-          "team": {
             "id": "10",
             "name": "Tennessee Titans",
             "abbreviation": "TEN",
@@ -8579,6 +8559,26 @@
           "gamesBehind": 9,
           "for": 268,
           "against": 378
+        },
+        {
+          "rank": 15,
+          "team": {
+            "id": "24",
+            "name": "Los Angeles Chargers",
+            "abbreviation": "LAC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+            "color": "#0080c6"
+          },
+          "wins": 2,
+          "losses": 12,
+          "draws": 0,
+          "played": 14,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.14285715,
+          "gamesBehind": 9.5,
+          "for": 252,
+          "against": 370
         },
         {
           "rank": 16,
@@ -8615,16 +8615,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
             "color": "#aa0000"
           },
-          "wins": 12,
+          "wins": 13,
           "losses": 1,
           "draws": 0,
-          "played": 13,
+          "played": 14,
           "points": null,
           "percentage": null,
-          "winPct": 0.9230769,
+          "winPct": 0.9285714,
           "gamesBehind": 0,
-          "for": 396,
-          "against": 258
+          "for": 427,
+          "against": 279
         },
         {
           "rank": 2,
@@ -8642,7 +8642,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.84615386,
-          "gamesBehind": 1,
+          "gamesBehind": 1.5,
           "for": 357,
           "against": 264
         },
@@ -8662,7 +8662,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5769231,
-          "gamesBehind": 4.5,
+          "gamesBehind": 5,
           "for": 293,
           "against": 315
         },
@@ -8682,7 +8682,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.53846157,
-          "gamesBehind": 5,
+          "gamesBehind": 5.5,
           "for": 361,
           "against": 354
         },
@@ -8702,7 +8702,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.7692308,
-          "gamesBehind": 2,
+          "gamesBehind": 2.5,
           "for": 374,
           "against": 295
         },
@@ -8722,7 +8722,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.7692308,
-          "gamesBehind": 2,
+          "gamesBehind": 2.5,
           "for": 254,
           "against": 201
         },
@@ -8742,7 +8742,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.61538464,
-          "gamesBehind": 4,
+          "gamesBehind": 4.5,
           "for": 314,
           "against": 215
         },
@@ -8762,7 +8762,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.53846157,
-          "gamesBehind": 5,
+          "gamesBehind": 5.5,
           "for": 296,
           "against": 244
         },
@@ -8782,7 +8782,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.53846157,
-          "gamesBehind": 5,
+          "gamesBehind": 5.5,
           "for": 309,
           "against": 307
         },
@@ -8802,7 +8802,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5,
-          "gamesBehind": 5.5,
+          "gamesBehind": 6,
           "for": 287,
           "against": 306
         },
@@ -8822,7 +8822,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.3846154,
-          "gamesBehind": 7,
+          "gamesBehind": 7.5,
           "for": 296,
           "against": 291
         },
@@ -8842,7 +8842,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.3846154,
-          "gamesBehind": 7,
+          "gamesBehind": 7.5,
           "for": 385,
           "against": 387
         },
@@ -8862,7 +8862,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.30769232,
-          "gamesBehind": 8,
+          "gamesBehind": 8.5,
           "for": 247,
           "against": 388
         },
@@ -8882,7 +8882,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.30769232,
-          "gamesBehind": 8,
+          "gamesBehind": 8.5,
           "for": 244,
           "against": 341
         },
@@ -8902,7 +8902,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.23076923,
-          "gamesBehind": 9,
+          "gamesBehind": 9.5,
           "for": 240,
           "against": 333
         },
@@ -8922,7 +8922,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.23076923,
-          "gamesBehind": 9,
+          "gamesBehind": 9.5,
           "for": 279,
           "against": 361
         }
