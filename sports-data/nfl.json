@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-19T20:28:49.359Z",
-  "fixturesUpdatedAt": "2026-12-19T20:28:49.359Z",
-  "standingsUpdatedAt": "2026-12-19T20:28:49.359Z",
+  "updatedAt": "2026-12-19T23:24:09.868Z",
+  "fixturesUpdatedAt": "2026-12-19T23:24:09.868Z",
+  "standingsUpdatedAt": "2026-12-19T23:24:09.868Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6389,8 +6389,8 @@
         {
           "id": "401873125",
           "startTime": "2026-12-19T22:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "Halftime",
           "venue": "Lincoln Financial Field",
           "home": {
             "id": "21",
@@ -6406,8 +6406,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
             "color": "#002a5c"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 10,
+          "awayScore": 6,
           "winner": null
         },
         {
