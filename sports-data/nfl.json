@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-20T14:40:10.388Z",
-  "fixturesUpdatedAt": "2026-12-20T14:40:10.388Z",
-  "standingsUpdatedAt": "2026-12-20T14:40:10.388Z",
+  "updatedAt": "2026-12-20T18:54:23.140Z",
+  "fixturesUpdatedAt": "2026-12-20T18:54:23.140Z",
+  "standingsUpdatedAt": "2026-12-20T18:54:23.140Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6437,8 +6437,8 @@
         {
           "id": "401873133",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "9:24 - 2nd",
           "venue": "Lambeau Field",
           "home": {
             "id": "9",
@@ -6454,15 +6454,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
             "color": "#008e97"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 7,
+          "awayScore": 7,
           "winner": null
         },
         {
           "id": "401873131",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "14:46 - 2nd",
           "venue": "Nissan Stadium",
           "home": {
             "id": "10",
@@ -6478,15 +6478,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
             "color": "#003b75"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 14,
+          "awayScore": 0,
           "winner": null
         },
         {
           "id": "401873130",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "8:43 - 2nd",
           "venue": "MetLife Stadium",
           "home": {
             "id": "19",
@@ -6502,15 +6502,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
             "color": "#472a08"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 0,
+          "awayScore": 3,
           "winner": null
         },
         {
           "id": "401873128",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "12:37 - 2nd",
           "venue": "Acrisure Stadium",
           "home": {
             "id": "23",
@@ -6526,15 +6526,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
             "color": "#29126f"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 0,
+          "awayScore": 0,
           "winner": null
         },
         {
           "id": "401873134",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "10:12 - 2nd",
           "venue": "Raymond James Stadium",
           "home": {
             "id": "27",
@@ -6550,15 +6550,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
             "color": "#d3bc8d"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 7,
+          "awayScore": 3,
           "winner": null
         },
         {
           "id": "401873127",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "5:15 - 2nd",
           "venue": "Northwest Stadium",
           "home": {
             "id": "28",
@@ -6574,15 +6574,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
             "color": "#a71930"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 7,
+          "awayScore": 0,
           "winner": null
         },
         {
           "id": "401873129",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "12:07 - 2nd",
           "venue": "Bank of America Stadium",
           "home": {
             "id": "29",
@@ -6598,15 +6598,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
             "color": "#fb4f14"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 17,
+          "awayScore": 7,
           "winner": null
         },
         {
           "id": "401873132",
           "startTime": "2026-12-20T18:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "12:49 - 2nd",
           "venue": "Reliant Stadium",
           "home": {
             "id": "34",
@@ -6622,8 +6622,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
             "color": "#007487"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 0,
+          "awayScore": 3,
           "winner": null
         },
         {
