@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-19T23:24:09.868Z",
-  "fixturesUpdatedAt": "2026-12-19T23:24:09.868Z",
-  "standingsUpdatedAt": "2026-12-19T23:24:09.868Z",
+  "updatedAt": "2026-12-20T02:16:35.267Z",
+  "fixturesUpdatedAt": "2026-12-20T02:16:35.267Z",
+  "standingsUpdatedAt": "2026-12-20T02:16:35.267Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6389,8 +6389,8 @@
         {
           "id": "401873125",
           "startTime": "2026-12-19T22:00:00.000Z",
-          "status": "live",
-          "statusDetail": "Halftime",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Lincoln Financial Field",
           "home": {
             "id": "21",
@@ -6406,15 +6406,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
             "color": "#002a5c"
           },
-          "homeScore": 10,
-          "awayScore": 6,
-          "winner": null
+          "homeScore": 17,
+          "awayScore": 25,
+          "winner": "away"
         },
         {
           "id": "401873126",
           "startTime": "2026-12-20T01:20:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "10:43 - 2nd",
           "venue": "Highmark Stadium",
           "home": {
             "id": "2",
@@ -6430,8 +6430,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
             "color": "#0b1c3a"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 9,
+          "awayScore": 14,
           "winner": null
         },
         {
@@ -8735,16 +8735,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
             "color": "#002a5c"
           },
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "draws": 0,
-          "played": 13,
+          "played": 14,
           "points": null,
           "percentage": null,
-          "winPct": 0.61538464,
-          "gamesBehind": 4.5,
-          "for": 314,
-          "against": 215
+          "winPct": 0.64285713,
+          "gamesBehind": 4,
+          "for": 339,
+          "against": 232
         },
         {
           "rank": 8,
@@ -8876,15 +8876,15 @@
             "color": "#06424d"
           },
           "wins": 4,
-          "losses": 9,
+          "losses": 10,
           "draws": 0,
-          "played": 13,
+          "played": 14,
           "points": null,
           "percentage": null,
-          "winPct": 0.30769232,
-          "gamesBehind": 8.5,
-          "for": 244,
-          "against": 341
+          "winPct": 0.2857143,
+          "gamesBehind": 9,
+          "for": 261,
+          "against": 366
         },
         {
           "rank": 15,
