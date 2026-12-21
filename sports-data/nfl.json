@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-20T22:15:04.723Z",
-  "fixturesUpdatedAt": "2026-12-20T22:15:04.723Z",
-  "standingsUpdatedAt": "2026-12-20T22:15:04.723Z",
+  "updatedAt": "2026-12-21T01:19:52.242Z",
+  "fixturesUpdatedAt": "2026-12-21T01:19:52.242Z",
+  "standingsUpdatedAt": "2026-12-21T01:19:52.242Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6629,8 +6629,8 @@
         {
           "id": "401873135",
           "startTime": "2026-12-20T21:05:00.000Z",
-          "status": "live",
-          "statusDetail": "3:08 - 2nd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "State Farm Stadium",
           "home": {
             "id": "22",
@@ -6646,15 +6646,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
             "color": "#115740"
           },
-          "homeScore": 0,
-          "awayScore": 17,
-          "winner": null
+          "homeScore": 14,
+          "awayScore": 35,
+          "winner": "away"
         },
         {
           "id": "401873137",
           "startTime": "2026-12-20T21:25:00.000Z",
-          "status": "live",
-          "statusDetail": "10:12 - 2nd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Allegiant Stadium",
           "home": {
             "id": "13",
@@ -6670,15 +6670,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
             "color": "#0a2343"
           },
-          "homeScore": 10,
-          "awayScore": 10,
-          "winner": null
+          "homeScore": 30,
+          "awayScore": 31,
+          "winner": "away"
         },
         {
           "id": "401873136",
           "startTime": "2026-12-20T21:25:00.000Z",
-          "status": "live",
-          "statusDetail": "7:15 - 2nd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "SoFi Stadium",
           "home": {
             "id": "14",
@@ -6694,9 +6694,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
             "color": "#002a5c"
           },
-          "homeScore": 0,
-          "awayScore": 6,
-          "winner": null
+          "homeScore": 30,
+          "awayScore": 23,
+          "winner": "home"
         },
         {
           "id": "401873138",
@@ -8309,16 +8309,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
             "color": "#0a2343"
           },
-          "wins": 10,
+          "wins": 11,
           "losses": 3,
           "draws": 0,
-          "played": 13,
+          "played": 14,
           "points": null,
           "percentage": null,
-          "winPct": 0.7692308,
-          "gamesBehind": 1.5,
-          "for": 306,
-          "against": 269
+          "winPct": 0.78571427,
+          "gamesBehind": 1,
+          "for": 337,
+          "against": 299
         },
         {
           "rank": 3,
@@ -8443,26 +8443,6 @@
         {
           "rank": 9,
           "team": {
-            "id": "13",
-            "name": "Las Vegas Raiders",
-            "abbreviation": "LV",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-            "color": "#000000"
-          },
-          "wins": 5,
-          "losses": 8,
-          "draws": 0,
-          "played": 13,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.3846154,
-          "gamesBehind": 6.5,
-          "for": 309,
-          "against": 381
-        },
-        {
-          "rank": 10,
-          "team": {
             "id": "34",
             "name": "Houston Texans",
             "abbreviation": "HOU",
@@ -8481,7 +8461,47 @@
           "against": 296
         },
         {
+          "rank": 10,
+          "team": {
+            "id": "13",
+            "name": "Las Vegas Raiders",
+            "abbreviation": "LV",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+            "color": "#000000"
+          },
+          "wins": 5,
+          "losses": 9,
+          "draws": 0,
+          "played": 14,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.35714287,
+          "gamesBehind": 7,
+          "for": 339,
+          "against": 412
+        },
+        {
           "rank": 11,
+          "team": {
+            "id": "20",
+            "name": "New York Jets",
+            "abbreviation": "NYJ",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+            "color": "#115740"
+          },
+          "wins": 5,
+          "losses": 9,
+          "draws": 0,
+          "played": 14,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.35714287,
+          "gamesBehind": 7,
+          "for": 301,
+          "against": 328
+        },
+        {
+          "rank": 12,
           "team": {
             "id": "33",
             "name": "Baltimore Ravens",
@@ -8499,26 +8519,6 @@
           "gamesBehind": 7.5,
           "for": 310,
           "against": 366
-        },
-        {
-          "rank": 12,
-          "team": {
-            "id": "20",
-            "name": "New York Jets",
-            "abbreviation": "NYJ",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-            "color": "#115740"
-          },
-          "wins": 4,
-          "losses": 9,
-          "draws": 0,
-          "played": 13,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.30769232,
-          "gamesBehind": 7.5,
-          "for": 266,
-          "against": 314
         },
         {
           "rank": 13,
@@ -8749,6 +8749,26 @@
         {
           "rank": 8,
           "team": {
+            "id": "14",
+            "name": "Los Angeles Rams",
+            "abbreviation": "LAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+            "color": "#003594"
+          },
+          "wins": 8,
+          "losses": 6,
+          "draws": 0,
+          "played": 14,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5714286,
+          "gamesBehind": 5,
+          "for": 326,
+          "against": 267
+        },
+        {
+          "rank": 9,
+          "team": {
             "id": "9",
             "name": "Green Bay Packers",
             "abbreviation": "GB",
@@ -8765,26 +8785,6 @@
           "gamesBehind": 5,
           "for": 337,
           "against": 314
-        },
-        {
-          "rank": 9,
-          "team": {
-            "id": "14",
-            "name": "Los Angeles Rams",
-            "abbreviation": "LAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-            "color": "#003594"
-          },
-          "wins": 7,
-          "losses": 6,
-          "draws": 0,
-          "played": 13,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.53846157,
-          "gamesBehind": 5.5,
-          "for": 296,
-          "against": 244
         },
         {
           "rank": 10,
@@ -8809,26 +8809,6 @@
         {
           "rank": 11,
           "team": {
-            "id": "6",
-            "name": "Dallas Cowboys",
-            "abbreviation": "DAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-            "color": "#002a5c"
-          },
-          "wins": 5,
-          "losses": 8,
-          "draws": 0,
-          "played": 13,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.3846154,
-          "gamesBehind": 7.5,
-          "for": 385,
-          "against": 387
-        },
-        {
-          "rank": 12,
-          "team": {
             "id": "27",
             "name": "Tampa Bay Buccaneers",
             "abbreviation": "TB",
@@ -8847,27 +8827,27 @@
           "against": 323
         },
         {
-          "rank": 13,
+          "rank": 12,
           "team": {
-            "id": "22",
-            "name": "Arizona Cardinals",
-            "abbreviation": "ARI",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-            "color": "#a40227"
+            "id": "6",
+            "name": "Dallas Cowboys",
+            "abbreviation": "DAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+            "color": "#002a5c"
           },
-          "wins": 4,
+          "wins": 5,
           "losses": 9,
           "draws": 0,
-          "played": 13,
+          "played": 14,
           "points": null,
           "percentage": null,
-          "winPct": 0.30769232,
-          "gamesBehind": 8.5,
-          "for": 247,
-          "against": 388
+          "winPct": 0.35714287,
+          "gamesBehind": 8,
+          "for": 408,
+          "against": 417
         },
         {
-          "rank": 14,
+          "rank": 13,
           "team": {
             "id": "1",
             "name": "Atlanta Falcons",
@@ -8885,6 +8865,26 @@
           "gamesBehind": 9,
           "for": 262,
           "against": 354
+        },
+        {
+          "rank": 14,
+          "team": {
+            "id": "22",
+            "name": "Arizona Cardinals",
+            "abbreviation": "ARI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+            "color": "#a40227"
+          },
+          "wins": 4,
+          "losses": 10,
+          "draws": 0,
+          "played": 14,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.2857143,
+          "gamesBehind": 9,
+          "for": 261,
+          "against": 423
         },
         {
           "rank": 15,
