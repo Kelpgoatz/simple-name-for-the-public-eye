@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-22T04:21:26.135Z",
-  "fixturesUpdatedAt": "2026-12-22T04:21:26.135Z",
-  "standingsUpdatedAt": "2026-12-22T04:21:26.135Z",
+  "updatedAt": "2026-12-22T11:50:36.618Z",
+  "fixturesUpdatedAt": "2026-12-22T11:50:36.618Z",
+  "standingsUpdatedAt": "2026-12-22T11:50:36.618Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -12600,8 +12600,8 @@
         {
           "id": "401910167",
           "startTime": "2026-12-22T03:00:00.000Z",
-          "status": "live",
-          "statusDetail": "Halftime",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "crypto.com Arena",
           "home": {
             "id": "13",
@@ -12617,15 +12617,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
             "color": "#0c2340"
           },
-          "homeScore": 55,
-          "awayScore": 55,
-          "winner": null
+          "homeScore": 109,
+          "awayScore": 108,
+          "winner": "home"
         },
         {
           "id": "401910168",
           "startTime": "2026-12-22T03:30:00.000Z",
-          "status": "live",
-          "statusDetail": "5:51 - 2nd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Intuit Dome",
           "home": {
             "id": "12",
@@ -12641,9 +12641,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
             "color": "#0e2240"
           },
-          "homeScore": 32,
-          "awayScore": 47,
-          "winner": null
+          "homeScore": 88,
+          "awayScore": 126,
+          "winner": "away"
         }
       ]
     },
@@ -32661,26 +32661,6 @@
         {
           "rank": 10,
           "team": {
-            "id": "11",
-            "name": "Indiana Pacers",
-            "abbreviation": "IND",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-            "color": "#0c2340"
-          },
-          "wins": 12,
-          "losses": 16,
-          "draws": 0,
-          "played": 28,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.42857143,
-          "gamesBehind": 8.5,
-          "for": 3194,
-          "against": 3190
-        },
-        {
-          "rank": 11,
-          "team": {
             "id": "4",
             "name": "Chicago Bulls",
             "abbreviation": "CHI",
@@ -32697,6 +32677,26 @@
           "gamesBehind": 9,
           "for": 3333,
           "against": 3456
+        },
+        {
+          "rank": 11,
+          "team": {
+            "id": "11",
+            "name": "Indiana Pacers",
+            "abbreviation": "IND",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+            "color": "#0c2340"
+          },
+          "wins": 12,
+          "losses": 17,
+          "draws": 0,
+          "played": 29,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.41379312,
+          "gamesBehind": 9,
+          "for": 3302,
+          "against": 3299
         },
         {
           "rank": 12,
@@ -32813,16 +32813,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
             "color": "#552583"
           },
-          "wins": 22,
+          "wins": 23,
           "losses": 6,
           "draws": 0,
-          "played": 28,
+          "played": 29,
           "points": null,
           "percentage": null,
-          "winPct": 0.78571427,
-          "gamesBehind": 1.5,
-          "for": 3295,
-          "against": 3132
+          "winPct": 0.79310346,
+          "gamesBehind": 1,
+          "for": 3404,
+          "against": 3240
         },
         {
           "rank": 3,
@@ -32933,16 +32933,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
             "color": "#0e2240"
           },
-          "wins": 14,
+          "wins": 15,
           "losses": 12,
           "draws": 0,
-          "played": 26,
+          "played": 27,
           "points": null,
           "percentage": null,
-          "winPct": 0.53846157,
-          "gamesBehind": 8.5,
-          "for": 2993,
-          "against": 3018
+          "winPct": 0.5555556,
+          "gamesBehind": 8,
+          "for": 3119,
+          "against": 3106
         },
         {
           "rank": 9,
@@ -33054,15 +33054,15 @@
             "color": "#12173f"
           },
           "wins": 5,
-          "losses": 22,
+          "losses": 23,
           "draws": 0,
-          "played": 27,
+          "played": 28,
           "points": null,
           "percentage": null,
-          "winPct": 0.18518518,
-          "gamesBehind": 18,
-          "for": 2940,
-          "against": 3124
+          "winPct": 0.17857143,
+          "gamesBehind": 18.5,
+          "for": 3028,
+          "against": 3250
         },
         {
           "rank": 15,
