@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-22T23:21:04.897Z",
-  "fixturesUpdatedAt": "2026-12-22T23:21:04.897Z",
-  "standingsUpdatedAt": "2026-12-22T23:21:04.897Z",
+  "updatedAt": "2026-12-23T03:25:30.613Z",
+  "fixturesUpdatedAt": "2026-12-23T03:25:30.613Z",
+  "standingsUpdatedAt": "2026-12-23T03:25:30.613Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -12655,8 +12655,8 @@
         {
           "id": "401910169",
           "startTime": "2026-12-23T00:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Capital One Arena",
           "home": {
             "id": "27",
@@ -12672,15 +12672,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
             "color": "#d91244"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 109,
+          "awayScore": 102,
+          "winner": "home"
         },
         {
           "id": "401910170",
           "startTime": "2026-12-23T01:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "3:57 - 4th",
           "venue": "Paycom Center",
           "home": {
             "id": "25",
@@ -12696,8 +12696,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
             "color": "#1d428a"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 112,
+          "awayScore": 122,
           "winner": null
         },
         {
@@ -32648,15 +32648,15 @@
             "color": "#d91244"
           },
           "wins": 12,
-          "losses": 16,
+          "losses": 17,
           "draws": 0,
-          "played": 28,
+          "played": 29,
           "points": null,
           "percentage": null,
-          "winPct": 0.42857143,
-          "gamesBehind": 8.5,
-          "for": 3133,
-          "against": 3122
+          "winPct": 0.41379312,
+          "gamesBehind": 9,
+          "for": 3235,
+          "against": 3231
         },
         {
           "rank": 10,
@@ -32721,6 +32721,26 @@
         {
           "rank": 13,
           "team": {
+            "id": "27",
+            "name": "Washington Wizards",
+            "abbreviation": "WSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+            "color": "#e31837"
+          },
+          "wins": 11,
+          "losses": 19,
+          "draws": 0,
+          "played": 30,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.36666667,
+          "gamesBehind": 10.5,
+          "for": 3264,
+          "against": 3442
+        },
+        {
+          "rank": 14,
+          "team": {
             "id": "30",
             "name": "Charlotte Hornets",
             "abbreviation": "CHA",
@@ -32737,26 +32757,6 @@
           "gamesBehind": 10.5,
           "for": 2910,
           "against": 3037
-        },
-        {
-          "rank": 14,
-          "team": {
-            "id": "27",
-            "name": "Washington Wizards",
-            "abbreviation": "WSH",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-            "color": "#e31837"
-          },
-          "wins": 10,
-          "losses": 19,
-          "draws": 0,
-          "played": 29,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.3448276,
-          "gamesBehind": 11,
-          "for": 3155,
-          "against": 3340
         },
         {
           "rank": 15,
