@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-22T23:14:59.657Z",
+  "updatedAt": "2026-12-23T03:22:51.586Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -29130,7 +29130,7 @@
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification"
             }
           ],
-          "updatedAt": "2026-12-16T01:21:51.810Z",
+          "updatedAt": "2026-12-23T03:22:51.586Z",
           "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/sprint-race-classification",
           "timingCoverage": {
             "matched": 22,
@@ -31119,7 +31119,7 @@
               "countryCode": "us"
             }
           ],
-          "updatedAt": "2026-12-16T01:21:51.810Z"
+          "updatedAt": "2026-12-23T03:22:51.586Z"
         },
         {
           "id": "f2/race?meeting=1302&session=2",
@@ -32126,7 +32126,7 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 2,
+    "requestedSessions": 3,
     "unavailable": [
       "R14",
       "R10 Practice",
