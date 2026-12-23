@@ -2305,7 +2305,7 @@
         },
         {
           "position": "11",
-          "grid": "16",
+          "grid": "23",
           "driverId": "bortoleto",
           "driver": {
             "name": "Gabriel",
@@ -3678,7 +3678,7 @@
         },
         {
           "position": "18",
-          "grid": "21",
+          "grid": "23",
           "driverId": "alonso",
           "driver": {
             "name": "Fernando",
@@ -8626,7 +8626,7 @@
         },
         {
           "position": "14",
-          "grid": "7",
+          "grid": "23",
           "driverId": "lawson",
           "driver": {
             "name": "Liam",
@@ -9617,5 +9617,5 @@
       "resultsSource": "https://api.jolpi.ca/ergast/f1/2026/23/results/?limit=100"
     }
   ],
-  "updatedAt": "2026-12-07T01:17:12.237Z"
+  "updatedAt": "2026-12-23T01:28:46.399Z"
 }
