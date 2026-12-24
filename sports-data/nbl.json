@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-24T09:29:08.028Z",
-  "fixturesUpdatedAt": "2026-12-24T09:29:08.028Z",
-  "standingsUpdatedAt": "2026-12-24T09:29:08.028Z",
+  "updatedAt": "2026-12-24T16:47:28.449Z",
+  "fixturesUpdatedAt": "2026-12-24T16:47:28.449Z",
+  "standingsUpdatedAt": "2026-12-24T16:47:28.449Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3457,8 +3457,8 @@
         {
           "id": "401875347",
           "startTime": "2026-12-24T08:00:00.000Z",
-          "status": "live",
-          "statusDetail": "8:46 - 4th",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "1",
@@ -3474,9 +3474,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "homeScore": 76,
-          "awayScore": 67,
-          "winner": null
+          "homeScore": 103,
+          "awayScore": 96,
+          "winner": "home"
         }
       ]
     },
@@ -5385,31 +5385,31 @@
         {
           "rank": 5,
           "team": {
-            "id": "7",
-            "name": "Perth Wildcats",
-            "abbreviation": "PER",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
-            "color": "#ec1c23"
-          },
-          "wins": 10,
-          "losses": 9,
-          "draws": 0,
-          "played": 19,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.5263158,
-          "gamesBehind": 2.5,
-          "for": 1843,
-          "against": 1867
-        },
-        {
-          "rank": 6,
-          "team": {
             "id": "1",
             "name": "Adelaide 36ers",
             "abbreviation": "ADL",
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
             "color": "#ed302e"
+          },
+          "wins": 11,
+          "losses": 10,
+          "draws": 0,
+          "played": 21,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.52380955,
+          "gamesBehind": 2.5,
+          "for": 1935,
+          "against": 1940
+        },
+        {
+          "rank": 6,
+          "team": {
+            "id": "7",
+            "name": "Perth Wildcats",
+            "abbreviation": "PER",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
+            "color": "#ec1c23"
           },
           "wins": 10,
           "losses": 10,
@@ -5419,8 +5419,8 @@
           "percentage": null,
           "winPct": 0.5,
           "gamesBehind": 3,
-          "for": 1832,
-          "against": 1844
+          "for": 1939,
+          "against": 1970
         },
         {
           "rank": 7,
