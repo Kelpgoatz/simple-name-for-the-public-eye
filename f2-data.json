@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-24T03:25:24.279Z",
+  "updatedAt": "2026-12-24T10:57:58.065Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -32126,7 +32126,7 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 3,
+    "requestedSessions": 2,
     "unavailable": [
       "R14",
       "R10 Practice",
