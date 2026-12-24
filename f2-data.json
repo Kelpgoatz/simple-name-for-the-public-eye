@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-23T23:10:38.638Z",
+  "updatedAt": "2026-12-24T03:25:24.279Z",
   "source": {
     "name": "FIA Formula 2",
     "url": "https://www.fiaformula2.com/en/racing/2026",
@@ -29678,7 +29678,7 @@
               "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/feature-race-classification"
             }
           ],
-          "updatedAt": "2026-12-17T01:56:34.541Z",
+          "updatedAt": "2026-12-24T03:25:24.279Z",
           "timingSource": "https://www.fia.com/events/formula-2-championship/season-2026/lusail/feature-race-classification",
           "timingCoverage": {
             "matched": 22,
@@ -32126,7 +32126,7 @@
     "source": "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2",
     "availableSessions": 53,
     "totalSessions": 59,
-    "requestedSessions": 2,
+    "requestedSessions": 3,
     "unavailable": [
       "R14",
       "R10 Practice",
