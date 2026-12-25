@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-25T16:27:13.425Z",
-  "fixturesUpdatedAt": "2026-12-25T16:27:13.425Z",
-  "standingsUpdatedAt": "2026-12-25T16:27:13.425Z",
+  "updatedAt": "2026-12-25T21:30:21.039Z",
+  "fixturesUpdatedAt": "2026-12-25T21:30:21.039Z",
+  "standingsUpdatedAt": "2026-12-25T21:30:21.039Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -13101,8 +13101,8 @@
         {
           "id": "401909097",
           "startTime": "2026-12-25T17:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Madison Square Garden",
           "home": {
             "id": "18",
@@ -13118,15 +13118,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
             "color": "#000000"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 91,
+          "awayScore": 93,
+          "winner": "away"
         },
         {
           "id": "401909098",
           "startTime": "2026-12-25T19:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "2:02 - 3rd",
           "venue": "TD Garden",
           "home": {
             "id": "2",
@@ -13142,8 +13142,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
             "color": "#98002e"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 91,
+          "awayScore": 53,
           "winner": null
         },
         {
@@ -32608,15 +32608,15 @@
             "color": "#1d428a"
           },
           "wins": 15,
-          "losses": 15,
+          "losses": 16,
           "draws": 0,
-          "played": 30,
+          "played": 31,
           "points": null,
           "percentage": null,
-          "winPct": 0.5,
-          "gamesBehind": 7,
-          "for": 3276,
-          "against": 3218
+          "winPct": 0.48387095,
+          "gamesBehind": 7.5,
+          "for": 3367,
+          "against": 3311
         },
         {
           "rank": 8,
@@ -32793,16 +32793,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
             "color": "#000000"
           },
-          "wins": 26,
+          "wins": 27,
           "losses": 6,
           "draws": 0,
-          "played": 32,
+          "played": 33,
           "points": null,
           "percentage": null,
-          "winPct": 0.8125,
+          "winPct": 0.8181818,
           "gamesBehind": 0,
-          "for": 3698,
-          "against": 3381
+          "for": 3791,
+          "against": 3472
         },
         {
           "rank": 2,
@@ -32820,7 +32820,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.76666665,
-          "gamesBehind": 2,
+          "gamesBehind": 2.5,
           "for": 3514,
           "against": 3372
         },
@@ -32840,7 +32840,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.73333335,
-          "gamesBehind": 3,
+          "gamesBehind": 3.5,
           "for": 3547,
           "against": 3271
         },
@@ -32860,7 +32860,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.67741936,
-          "gamesBehind": 4.5,
+          "gamesBehind": 5,
           "for": 3582,
           "against": 3362
         },
@@ -32880,7 +32880,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.65625,
-          "gamesBehind": 5,
+          "gamesBehind": 5.5,
           "for": 3696,
           "against": 3480
         },
@@ -32900,7 +32900,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.62068963,
-          "gamesBehind": 6.5,
+          "gamesBehind": 7,
           "for": 3316,
           "against": 3244
         },
@@ -32920,7 +32920,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5714286,
-          "gamesBehind": 8,
+          "gamesBehind": 8.5,
           "for": 3251,
           "against": 3216
         },
@@ -32940,7 +32940,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.56666666,
-          "gamesBehind": 8,
+          "gamesBehind": 8.5,
           "for": 3386,
           "against": 3311
         },
@@ -32960,7 +32960,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.53333336,
-          "gamesBehind": 9,
+          "gamesBehind": 9.5,
           "for": 3397,
           "against": 3325
         },
@@ -32980,7 +32980,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5,
-          "gamesBehind": 10,
+          "gamesBehind": 10.5,
           "for": 3397,
           "against": 3412
         },
@@ -33000,7 +33000,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5,
-          "gamesBehind": 10,
+          "gamesBehind": 10.5,
           "for": 3361,
           "against": 3408
         },
@@ -33020,7 +33020,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.2580645,
-          "gamesBehind": 17.5,
+          "gamesBehind": 18,
           "for": 3452,
           "against": 3637
         },
@@ -33040,7 +33040,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.25,
-          "gamesBehind": 18,
+          "gamesBehind": 18.5,
           "for": 3595,
           "against": 3796
         },
@@ -33060,7 +33060,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.20689656,
-          "gamesBehind": 18.5,
+          "gamesBehind": 19,
           "for": 3142,
           "against": 3359
         },
@@ -33080,7 +33080,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.13793103,
-          "gamesBehind": 20.5,
+          "gamesBehind": 21,
           "for": 3097,
           "against": 3443
         }
