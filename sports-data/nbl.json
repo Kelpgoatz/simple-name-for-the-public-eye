@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-25T08:52:48.697Z",
-  "fixturesUpdatedAt": "2026-12-25T08:52:48.697Z",
-  "standingsUpdatedAt": "2026-12-25T08:52:48.697Z",
+  "updatedAt": "2026-12-25T16:27:13.425Z",
+  "fixturesUpdatedAt": "2026-12-25T16:27:13.425Z",
+  "standingsUpdatedAt": "2026-12-25T16:27:13.425Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3488,8 +3488,8 @@
         {
           "id": "401875333",
           "startTime": "2026-12-25T08:30:00.000Z",
-          "status": "live",
-          "statusDetail": "1:46 - 1st",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "9",
@@ -3505,9 +3505,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "homeScore": 19,
-          "awayScore": 24,
-          "winner": null
+          "homeScore": 97,
+          "awayScore": 98,
+          "winner": "away"
         }
       ]
     },
@@ -5312,15 +5312,15 @@
             "color": "#552583"
           },
           "wins": 13,
-          "losses": 7,
+          "losses": 8,
           "draws": 0,
-          "played": 20,
+          "played": 21,
           "points": null,
           "percentage": null,
-          "winPct": 0.65,
+          "winPct": 0.61904764,
           "gamesBehind": 0,
-          "for": 1915,
-          "against": 1756
+          "for": 2012,
+          "against": 1854
         },
         {
           "rank": 2,
@@ -5338,7 +5338,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.61904764,
-          "gamesBehind": 0.5,
+          "gamesBehind": 0,
           "for": 2098,
           "against": 1968
         },
@@ -5358,7 +5358,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.6111111,
-          "gamesBehind": 1,
+          "gamesBehind": 0.5,
           "for": 1681,
           "against": 1642
         },
@@ -5378,7 +5378,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.59090906,
-          "gamesBehind": 1,
+          "gamesBehind": 0.5,
           "for": 2080,
           "against": 2134
         },
@@ -5398,7 +5398,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.52380955,
-          "gamesBehind": 2.5,
+          "gamesBehind": 2,
           "for": 1935,
           "against": 1940
         },
@@ -5418,7 +5418,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5,
-          "gamesBehind": 3,
+          "gamesBehind": 2.5,
           "for": 1939,
           "against": 1970
         },
@@ -5431,16 +5431,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "wins": 9,
+          "wins": 10,
           "losses": 11,
           "draws": 0,
-          "played": 20,
+          "played": 21,
           "points": null,
           "percentage": null,
-          "winPct": 0.45,
-          "gamesBehind": 4,
-          "for": 1951,
-          "against": 2034
+          "winPct": 0.47619048,
+          "gamesBehind": 3,
+          "for": 2049,
+          "against": 2131
         },
         {
           "rank": 8,
@@ -5458,7 +5458,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.4,
-          "gamesBehind": 5,
+          "gamesBehind": 4.5,
           "for": 1889,
           "against": 1998
         },
@@ -5478,7 +5478,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.31578946,
-          "gamesBehind": 6.5,
+          "gamesBehind": 6,
           "for": 1734,
           "against": 1755
         },
@@ -5498,7 +5498,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.31578946,
-          "gamesBehind": 6.5,
+          "gamesBehind": 6,
           "for": 1813,
           "against": 1838
         }
