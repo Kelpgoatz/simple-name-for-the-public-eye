@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-26T01:36:41.417Z",
-  "fixturesUpdatedAt": "2026-12-26T01:36:41.417Z",
-  "standingsUpdatedAt": "2026-12-26T01:36:41.417Z",
+  "updatedAt": "2026-12-26T07:47:32.906Z",
+  "fixturesUpdatedAt": "2026-12-26T07:47:32.906Z",
+  "standingsUpdatedAt": "2026-12-26T07:47:32.906Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6828,8 +6828,8 @@
         {
           "id": "401873143",
           "startTime": "2026-12-26T01:15:00.000Z",
-          "status": "live",
-          "statusDetail": "6:37 - 1st",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Lumen Field",
           "home": {
             "id": "26",
@@ -6845,9 +6845,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
             "color": "#003594"
           },
-          "homeScore": 0,
-          "awayScore": 7,
-          "winner": null
+          "homeScore": 20,
+          "awayScore": 13,
+          "winner": "home"
         },
         {
           "id": "401873145",
@@ -8735,16 +8735,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
             "color": "#002a5c"
           },
-          "wins": 9,
+          "wins": 10,
           "losses": 5,
           "draws": 0,
-          "played": 14,
+          "played": 15,
           "points": null,
           "percentage": null,
-          "winPct": 0.64285713,
-          "gamesBehind": 4,
-          "for": 339,
-          "against": 232
+          "winPct": 0.6666667,
+          "gamesBehind": 3.5,
+          "for": 359,
+          "against": 245
         },
         {
           "rank": 8,
@@ -8756,15 +8756,15 @@
             "color": "#003594"
           },
           "wins": 8,
-          "losses": 6,
+          "losses": 7,
           "draws": 0,
-          "played": 14,
+          "played": 15,
           "points": null,
           "percentage": null,
-          "winPct": 0.5714286,
-          "gamesBehind": 5,
-          "for": 326,
-          "against": 267
+          "winPct": 0.53333336,
+          "gamesBehind": 5.5,
+          "for": 339,
+          "against": 287
         },
         {
           "rank": 9,

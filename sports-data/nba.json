@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-26T01:36:41.417Z",
-  "fixturesUpdatedAt": "2026-12-26T01:36:41.417Z",
-  "standingsUpdatedAt": "2026-12-26T01:36:41.417Z",
+  "updatedAt": "2026-12-26T07:47:32.906Z",
+  "fixturesUpdatedAt": "2026-12-26T07:47:32.906Z",
+  "standingsUpdatedAt": "2026-12-26T07:47:32.906Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -13173,8 +13173,8 @@
         {
           "id": "401909100",
           "startTime": "2026-12-26T01:00:00.000Z",
-          "status": "live",
-          "statusDetail": "1:11 - 1st",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Target Center",
           "home": {
             "id": "16",
@@ -13190,15 +13190,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
             "color": "#007ac1"
           },
-          "homeScore": 31,
-          "awayScore": 26,
-          "winner": null
+          "homeScore": 107,
+          "awayScore": 114,
+          "winner": "away"
         },
         {
           "id": "401909101",
           "startTime": "2026-12-26T03:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Chase Center",
           "home": {
             "id": "9",
@@ -13214,9 +13214,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
             "color": "#0e2240"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 108,
+          "awayScore": 116,
+          "winner": "away"
         }
       ]
     },
@@ -32854,15 +32854,15 @@
             "color": "#266092"
           },
           "wins": 21,
-          "losses": 10,
+          "losses": 11,
           "draws": 0,
-          "played": 31,
+          "played": 32,
           "points": null,
           "percentage": null,
-          "winPct": 0.67741936,
-          "gamesBehind": 5,
-          "for": 3582,
-          "against": 3362
+          "winPct": 0.65625,
+          "gamesBehind": 5.5,
+          "for": 3689,
+          "against": 3476
         },
         {
           "rank": 5,
@@ -32913,16 +32913,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
             "color": "#0e2240"
           },
-          "wins": 16,
+          "wins": 17,
           "losses": 12,
           "draws": 0,
-          "played": 28,
+          "played": 29,
           "points": null,
           "percentage": null,
-          "winPct": 0.5714286,
-          "gamesBehind": 8.5,
-          "for": 3251,
-          "against": 3216
+          "winPct": 0.5862069,
+          "gamesBehind": 8,
+          "for": 3367,
+          "against": 3324
         },
         {
           "rank": 8,
@@ -32953,39 +32953,19 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
             "color": "#007ac1"
           },
-          "wins": 16,
+          "wins": 17,
           "losses": 14,
           "draws": 0,
-          "played": 30,
+          "played": 31,
           "points": null,
           "percentage": null,
-          "winPct": 0.53333336,
-          "gamesBehind": 9.5,
-          "for": 3397,
-          "against": 3325
+          "winPct": 0.5483871,
+          "gamesBehind": 9,
+          "for": 3511,
+          "against": 3432
         },
         {
           "rank": 10,
-          "team": {
-            "id": "9",
-            "name": "Golden State Warriors",
-            "abbreviation": "GS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-            "color": "#fdb927"
-          },
-          "wins": 15,
-          "losses": 15,
-          "draws": 0,
-          "played": 30,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.5,
-          "gamesBehind": 10.5,
-          "for": 3397,
-          "against": 3412
-        },
-        {
-          "rank": 11,
           "team": {
             "id": "21",
             "name": "Phoenix Suns",
@@ -33003,6 +32983,26 @@
           "gamesBehind": 10.5,
           "for": 3361,
           "against": 3408
+        },
+        {
+          "rank": 11,
+          "team": {
+            "id": "9",
+            "name": "Golden State Warriors",
+            "abbreviation": "GS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+            "color": "#fdb927"
+          },
+          "wins": 15,
+          "losses": 16,
+          "draws": 0,
+          "played": 31,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.48387095,
+          "gamesBehind": 11,
+          "for": 3505,
+          "against": 3528
         },
         {
           "rank": 12,
