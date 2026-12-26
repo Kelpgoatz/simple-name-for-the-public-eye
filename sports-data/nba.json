@@ -2,9 +2,9 @@
   "sport": "nba",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-26T19:02:56.604Z",
-  "fixturesUpdatedAt": "2026-12-26T19:02:56.604Z",
-  "standingsUpdatedAt": "2026-12-26T19:02:56.604Z",
+  "updatedAt": "2026-12-26T22:42:52.602Z",
+  "fixturesUpdatedAt": "2026-12-26T22:42:52.602Z",
+  "standingsUpdatedAt": "2026-12-26T22:42:52.602Z",
   "seasonStart": "2026-09-30T07:00Z",
   "seasonEnd": "2027-06-26T06:59Z",
   "source": {
@@ -13228,8 +13228,8 @@
         {
           "id": "401910187",
           "startTime": "2026-12-26T18:00:00.000Z",
-          "status": "live",
-          "statusDetail": "5:09 - 2nd",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Capital One Arena",
           "home": {
             "id": "27",
@@ -13245,15 +13245,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
             "color": "#e03a3e"
           },
-          "homeScore": 49,
-          "awayScore": 43,
-          "winner": null
+          "homeScore": 123,
+          "awayScore": 113,
+          "winner": "home"
         },
         {
           "id": "401910188",
           "startTime": "2026-12-26T20:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "2:05 - 4th",
           "venue": "State Farm Arena",
           "home": {
             "id": "1",
@@ -13269,15 +13269,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
             "color": "#008ca8"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 105,
+          "awayScore": 106,
           "winner": null
         },
         {
           "id": "401910189",
           "startTime": "2026-12-26T22:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "11:07 - 2nd",
           "venue": "Delta Center",
           "home": {
             "id": "26",
@@ -13293,8 +13293,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
             "color": "#0c2340"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 21,
+          "awayScore": 27,
           "winner": null
         },
         {
@@ -32721,6 +32721,26 @@
         {
           "rank": 13,
           "team": {
+            "id": "27",
+            "name": "Washington Wizards",
+            "abbreviation": "WSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+            "color": "#e31837"
+          },
+          "wins": 12,
+          "losses": 20,
+          "draws": 0,
+          "played": 32,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.375,
+          "gamesBehind": 11.5,
+          "for": 3499,
+          "against": 3680
+        },
+        {
+          "rank": 14,
+          "team": {
             "id": "17",
             "name": "Brooklyn Nets",
             "abbreviation": "BKN",
@@ -32737,26 +32757,6 @@
           "gamesBehind": 11.5,
           "for": 3295,
           "against": 3425
-        },
-        {
-          "rank": 14,
-          "team": {
-            "id": "27",
-            "name": "Washington Wizards",
-            "abbreviation": "WSH",
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-            "color": "#e31837"
-          },
-          "wins": 11,
-          "losses": 20,
-          "draws": 0,
-          "played": 31,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.3548387,
-          "gamesBehind": 12,
-          "for": 3376,
-          "against": 3567
         },
         {
           "rank": 15,
@@ -32934,15 +32934,15 @@
             "color": "#e03a3e"
           },
           "wins": 17,
-          "losses": 13,
+          "losses": 14,
           "draws": 0,
-          "played": 30,
+          "played": 31,
           "points": null,
           "percentage": null,
-          "winPct": 0.56666666,
-          "gamesBehind": 8.5,
-          "for": 3386,
-          "against": 3311
+          "winPct": 0.5483871,
+          "gamesBehind": 9,
+          "for": 3499,
+          "against": 3434
         },
         {
           "rank": 9,
