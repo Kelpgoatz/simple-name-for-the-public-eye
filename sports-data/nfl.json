@@ -2,9 +2,9 @@
   "sport": "nfl",
   "season": 2026,
   "seasonLabel": "2026",
-  "updatedAt": "2026-12-25T21:30:21.039Z",
-  "fixturesUpdatedAt": "2026-12-25T21:30:21.039Z",
-  "standingsUpdatedAt": "2026-12-25T21:30:21.039Z",
+  "updatedAt": "2026-12-26T01:36:41.417Z",
+  "fixturesUpdatedAt": "2026-12-26T01:36:41.417Z",
+  "standingsUpdatedAt": "2026-12-26T01:36:41.417Z",
   "seasonStart": "2026-08-06T07:00Z",
   "seasonEnd": "2027-02-16T07:59Z",
   "source": {
@@ -6804,8 +6804,8 @@
         {
           "id": "401873142",
           "startTime": "2026-12-25T21:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "Empower Field at Mile High",
           "home": {
             "id": "7",
@@ -6821,15 +6821,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
             "color": "#00338d"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 20,
+          "awayScore": 24,
+          "winner": "away"
         },
         {
           "id": "401873143",
           "startTime": "2026-12-26T01:15:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "6:37 - 1st",
           "venue": "Lumen Field",
           "home": {
             "id": "26",
@@ -6845,8 +6845,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
             "color": "#003594"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 0,
+          "awayScore": 7,
           "winner": null
         },
         {
@@ -8289,16 +8289,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
             "color": "#00338d"
           },
-          "wins": 12,
+          "wins": 13,
           "losses": 2,
           "draws": 0,
-          "played": 14,
+          "played": 15,
           "points": null,
           "percentage": null,
-          "winPct": 0.85714287,
+          "winPct": 0.8666667,
           "gamesBehind": 0,
-          "for": 424,
-          "against": 309
+          "for": 448,
+          "against": 329
         },
         {
           "rank": 2,
@@ -8310,15 +8310,15 @@
             "color": "#0a2343"
           },
           "wins": 11,
-          "losses": 3,
+          "losses": 4,
           "draws": 0,
-          "played": 14,
+          "played": 15,
           "points": null,
           "percentage": null,
-          "winPct": 0.78571427,
-          "gamesBehind": 1,
-          "for": 337,
-          "against": 299
+          "winPct": 0.73333335,
+          "gamesBehind": 2,
+          "for": 357,
+          "against": 323
         },
         {
           "rank": 3,
@@ -8336,7 +8336,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.71428573,
-          "gamesBehind": 2,
+          "gamesBehind": 2.5,
           "for": 376,
           "against": 233
         },
@@ -8356,7 +8356,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.64285713,
-          "gamesBehind": 3,
+          "gamesBehind": 3.5,
           "for": 377,
           "against": 316
         },
@@ -8376,7 +8376,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.64285713,
-          "gamesBehind": 3,
+          "gamesBehind": 3.5,
           "for": 338,
           "against": 239
         },
@@ -8396,7 +8396,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.60714287,
-          "gamesBehind": 3.5,
+          "gamesBehind": 4,
           "for": 276,
           "against": 256
         },
@@ -8416,7 +8416,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5714286,
-          "gamesBehind": 4,
+          "gamesBehind": 4.5,
           "for": 314,
           "against": 306
         },
@@ -8436,7 +8436,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.5714286,
-          "gamesBehind": 4,
+          "gamesBehind": 4.5,
           "for": 268,
           "against": 280
         },
@@ -8456,7 +8456,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.4,
-          "gamesBehind": 6.5,
+          "gamesBehind": 7,
           "for": 341,
           "against": 309
         },
@@ -8476,7 +8476,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.35714287,
-          "gamesBehind": 7,
+          "gamesBehind": 7.5,
           "for": 339,
           "against": 412
         },
@@ -8496,7 +8496,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.35714287,
-          "gamesBehind": 7,
+          "gamesBehind": 7.5,
           "for": 301,
           "against": 328
         },
@@ -8516,7 +8516,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.32142857,
-          "gamesBehind": 7.5,
+          "gamesBehind": 8,
           "for": 310,
           "against": 366
         },
@@ -8536,7 +8536,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.2857143,
-          "gamesBehind": 8,
+          "gamesBehind": 8.5,
           "for": 282,
           "against": 351
         },
@@ -8556,7 +8556,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.21428572,
-          "gamesBehind": 9,
+          "gamesBehind": 9.5,
           "for": 288,
           "against": 392
         },
@@ -8576,7 +8576,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.14285715,
-          "gamesBehind": 10,
+          "gamesBehind": 10.5,
           "for": 252,
           "against": 370
         },
@@ -8596,7 +8596,7 @@
           "points": null,
           "percentage": null,
           "winPct": 0.071428575,
-          "gamesBehind": 11,
+          "gamesBehind": 11.5,
           "for": 209,
           "against": 371
         }
