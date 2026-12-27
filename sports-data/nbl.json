@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-27T08:38:26.349Z",
-  "fixturesUpdatedAt": "2026-12-27T08:38:26.349Z",
-  "standingsUpdatedAt": "2026-12-27T08:38:26.349Z",
+  "updatedAt": "2026-12-27T15:43:01.862Z",
+  "fixturesUpdatedAt": "2026-12-27T15:43:01.862Z",
+  "standingsUpdatedAt": "2026-12-27T15:43:01.862Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -5345,26 +5345,6 @@
         {
           "rank": 3,
           "team": {
-            "id": "3",
-            "name": "Cairns Taipans",
-            "abbreviation": "CNS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-            "color": "#f69138"
-          },
-          "wins": 13,
-          "losses": 9,
-          "draws": 0,
-          "played": 22,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.59090906,
-          "gamesBehind": 0.5,
-          "for": 2080,
-          "against": 2134
-        },
-        {
-          "rank": 4,
-          "team": {
             "id": "10",
             "name": "Tasmania JackJumpers",
             "abbreviation": "TAS",
@@ -5381,6 +5361,26 @@
           "gamesBehind": 1,
           "for": 1773,
           "against": 1740
+        },
+        {
+          "rank": 4,
+          "team": {
+            "id": "3",
+            "name": "Cairns Taipans",
+            "abbreviation": "CNS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
+            "color": "#f69138"
+          },
+          "wins": 13,
+          "losses": 10,
+          "draws": 0,
+          "played": 23,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5652174,
+          "gamesBehind": 1,
+          "for": 2168,
+          "against": 2238
         },
         {
           "rank": 5,
@@ -5451,16 +5451,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/bri.png",
             "color": "#1f4fa2"
           },
-          "wins": 8,
+          "wins": 9,
           "losses": 12,
           "draws": 0,
-          "played": 20,
+          "played": 21,
           "points": null,
           "percentage": null,
-          "winPct": 0.4,
-          "gamesBehind": 4.5,
-          "for": 1889,
-          "against": 1998
+          "winPct": 0.42857143,
+          "gamesBehind": 4,
+          "for": 1993,
+          "against": 2086
         },
         {
           "rank": 9,
