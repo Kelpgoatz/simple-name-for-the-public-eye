@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-27T01:57:59.850Z",
-  "fixturesUpdatedAt": "2026-12-27T01:57:59.850Z",
-  "standingsUpdatedAt": "2026-12-27T01:57:59.850Z",
+  "updatedAt": "2026-12-27T08:38:26.349Z",
+  "fixturesUpdatedAt": "2026-12-27T08:38:26.349Z",
+  "standingsUpdatedAt": "2026-12-27T08:38:26.349Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3550,8 +3550,8 @@
         {
           "id": "401875337",
           "startTime": "2026-12-27T04:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "4",
@@ -3567,15 +3567,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/nzl.png",
             "color": "#e33c95"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 105,
+          "awayScore": 94,
+          "winner": "home"
         },
         {
           "id": "401875383",
           "startTime": "2026-12-27T06:00:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "2",
@@ -3591,9 +3591,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
             "color": "#f69138"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 104,
+          "awayScore": 88,
+          "winner": "home"
         }
       ]
     },
@@ -5405,6 +5405,26 @@
         {
           "rank": 6,
           "team": {
+            "id": "4",
+            "name": "Illawarra Hawks",
+            "abbreviation": "HWK",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
+            "color": "#ce202f"
+          },
+          "wins": 11,
+          "losses": 11,
+          "draws": 0,
+          "played": 22,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5,
+          "gamesBehind": 2.5,
+          "for": 2154,
+          "against": 2225
+        },
+        {
+          "rank": 7,
+          "team": {
             "id": "7",
             "name": "Perth Wildcats",
             "abbreviation": "PER",
@@ -5421,26 +5441,6 @@
           "gamesBehind": 2.5,
           "for": 1939,
           "against": 1970
-        },
-        {
-          "rank": 7,
-          "team": {
-            "id": "4",
-            "name": "Illawarra Hawks",
-            "abbreviation": "HWK",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
-            "color": "#ce202f"
-          },
-          "wins": 10,
-          "losses": 11,
-          "draws": 0,
-          "played": 21,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.47619048,
-          "gamesBehind": 3,
-          "for": 2049,
-          "against": 2131
         },
         {
           "rank": 8,
@@ -5492,15 +5492,15 @@
             "color": "#e33c95"
           },
           "wins": 6,
-          "losses": 13,
+          "losses": 14,
           "draws": 0,
-          "played": 19,
+          "played": 20,
           "points": null,
           "percentage": null,
-          "winPct": 0.31578946,
-          "gamesBehind": 6,
-          "for": 1734,
-          "against": 1755
+          "winPct": 0.3,
+          "gamesBehind": 6.5,
+          "for": 1828,
+          "against": 1860
         }
       ]
     }
