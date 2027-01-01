@@ -2,9 +2,9 @@
   "sport": "nrlw",
   "season": 2027,
   "seasonLabel": "2027",
-  "updatedAt": "2027-01-01T00:15:31.678Z",
-  "fixturesUpdatedAt": "2027-01-01T00:15:31.678Z",
-  "standingsUpdatedAt": null,
+  "updatedAt": "2027-01-01T07:10:33.936Z",
+  "fixturesUpdatedAt": "2027-01-01T07:10:33.936Z",
+  "standingsUpdatedAt": "2027-01-01T00:15:31.678Z",
   "source": {
     "name": "NRL.com",
     "url": "https://www.nrl.com/draw/?competition=161&season=2027"
