@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2027-01-01T07:10:33.936Z",
-  "fixturesUpdatedAt": "2027-01-01T07:10:33.936Z",
-  "standingsUpdatedAt": "2027-01-01T07:10:33.936Z",
+  "updatedAt": "2027-01-01T15:53:14.845Z",
+  "fixturesUpdatedAt": "2027-01-01T15:53:14.845Z",
+  "standingsUpdatedAt": "2027-01-01T15:53:14.845Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3722,8 +3722,8 @@
         {
           "id": "401875371",
           "startTime": "2027-01-01T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "10",
@@ -3739,9 +3739,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 69,
+          "awayScore": 96,
+          "winner": "away"
         }
       ]
     },
@@ -5352,15 +5352,15 @@
             "color": "#008b45"
           },
           "wins": 11,
-          "losses": 8,
+          "losses": 9,
           "draws": 0,
-          "played": 19,
+          "played": 20,
           "points": null,
           "percentage": null,
-          "winPct": 0.57894737,
-          "gamesBehind": 1.5,
-          "for": 1773,
-          "against": 1740
+          "winPct": 0.55,
+          "gamesBehind": 2,
+          "for": 1842,
+          "against": 1836
         },
         {
           "rank": 4,
@@ -5411,16 +5411,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/per.png",
             "color": "#ec1c23"
           },
-          "wins": 10,
+          "wins": 11,
           "losses": 10,
           "draws": 0,
-          "played": 20,
+          "played": 21,
           "points": null,
           "percentage": null,
-          "winPct": 0.5,
-          "gamesBehind": 3,
-          "for": 1939,
-          "against": 1970
+          "winPct": 0.52380955,
+          "gamesBehind": 2.5,
+          "for": 2035,
+          "against": 2039
         },
         {
           "rank": 7,
