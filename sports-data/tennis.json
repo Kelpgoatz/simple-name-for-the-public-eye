@@ -2,7 +2,7 @@
   "sport": "tennis",
   "season": 2027,
   "seasonLabel": "Australian Open 2027",
-  "updatedAt": "2026-12-31T18:57:54.782Z",
+  "updatedAt": "2027-01-01T00:15:31.678Z",
   "source": {
     "name": "ESPN tennis scoreboard",
     "url": "https://www.espn.com/tennis/scoreboard/tournament/_/eventId/154-2027/competitionType/1"
@@ -6639,5 +6639,5 @@
     }
   ],
   "standings": [],
-  "notice": "Australian Open 2027 is the nearest Grand Slam with dates currently available from ESPN; no Grand Slam is currently in progress."
+  "notice": "Australian Open 2027 is the nearest Grand Slam with dates currently available from ESPN; no Grand Slam is currently in progress. 2028 Grand Slam dates have not yet been published by the source."
 }
