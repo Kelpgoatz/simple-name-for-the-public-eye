@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2027-01-02T02:39:01.026Z",
-  "fixturesUpdatedAt": "2027-01-02T02:39:01.026Z",
-  "standingsUpdatedAt": "2027-01-02T02:39:01.026Z",
+  "updatedAt": "2027-01-02T09:38:25.470Z",
+  "fixturesUpdatedAt": "2027-01-02T09:38:25.470Z",
+  "standingsUpdatedAt": "2027-01-02T09:38:25.470Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3753,8 +3753,8 @@
         {
           "id": "401875382",
           "startTime": "2027-01-02T06:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "final",
+          "statusDetail": "Final",
           "venue": "",
           "home": {
             "id": "4",
@@ -3770,15 +3770,15 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
             "color": "#f69138"
           },
-          "homeScore": null,
-          "awayScore": null,
-          "winner": null
+          "homeScore": 107,
+          "awayScore": 89,
+          "winner": "home"
         },
         {
           "id": "401875345",
           "startTime": "2027-01-02T08:30:00.000Z",
-          "status": "scheduled",
-          "statusDetail": "Scheduled",
+          "status": "live",
+          "statusDetail": "5:21 - 3rd",
           "venue": "",
           "home": {
             "id": "1",
@@ -3794,8 +3794,8 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 46,
+          "awayScore": 53,
           "winner": null
         }
       ]
@@ -5385,26 +5385,6 @@
         {
           "rank": 5,
           "team": {
-            "id": "3",
-            "name": "Cairns Taipans",
-            "abbreviation": "CNS",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
-            "color": "#f69138"
-          },
-          "wins": 13,
-          "losses": 11,
-          "draws": 0,
-          "played": 24,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.5416667,
-          "gamesBehind": 2,
-          "for": 2251,
-          "against": 2342
-        },
-        {
-          "rank": 6,
-          "team": {
             "id": "7",
             "name": "Perth Wildcats",
             "abbreviation": "PER",
@@ -5423,6 +5403,26 @@
           "against": 2039
         },
         {
+          "rank": 6,
+          "team": {
+            "id": "3",
+            "name": "Cairns Taipans",
+            "abbreviation": "CNS",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/cns.png",
+            "color": "#f69138"
+          },
+          "wins": 13,
+          "losses": 12,
+          "draws": 0,
+          "played": 25,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.52,
+          "gamesBehind": 2.5,
+          "for": 2340,
+          "against": 2449
+        },
+        {
           "rank": 7,
           "team": {
             "id": "4",
@@ -5431,16 +5431,16 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/hwk.png",
             "color": "#ce202f"
           },
-          "wins": 11,
+          "wins": 12,
           "losses": 12,
           "draws": 0,
-          "played": 23,
+          "played": 24,
           "points": null,
           "percentage": null,
-          "winPct": 0.47826087,
-          "gamesBehind": 3.5,
-          "for": 2247,
-          "against": 2325
+          "winPct": 0.5,
+          "gamesBehind": 3,
+          "for": 2354,
+          "against": 2414
         },
         {
           "rank": 8,
