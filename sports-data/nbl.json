@@ -2,9 +2,9 @@
   "sport": "nbl",
   "season": 2027,
   "seasonLabel": "2026-27",
-  "updatedAt": "2027-01-02T09:38:25.470Z",
-  "fixturesUpdatedAt": "2027-01-02T09:38:25.470Z",
-  "standingsUpdatedAt": "2027-01-02T09:38:25.470Z",
+  "updatedAt": "2027-01-02T16:38:50.043Z",
+  "fixturesUpdatedAt": "2027-01-02T16:38:50.043Z",
+  "standingsUpdatedAt": "2027-01-02T16:38:50.043Z",
   "seasonStart": "2026-07-25T07:00Z",
   "seasonEnd": "2027-06-01T06:59Z",
   "source": {
@@ -3777,8 +3777,8 @@
         {
           "id": "401875345",
           "startTime": "2027-01-02T08:30:00.000Z",
-          "status": "live",
-          "statusDetail": "5:21 - 3rd",
+          "status": "final",
+          "statusDetail": "Final/OT",
           "venue": "",
           "home": {
             "id": "1",
@@ -3794,9 +3794,9 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
             "color": "#69bf29"
           },
-          "homeScore": 46,
-          "awayScore": 53,
-          "winner": null
+          "homeScore": 65,
+          "awayScore": 87,
+          "winner": "away"
         }
       ]
     },
@@ -5365,26 +5365,6 @@
         {
           "rank": 4,
           "team": {
-            "id": "1",
-            "name": "Adelaide 36ers",
-            "abbreviation": "ADL",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
-            "color": "#ed302e"
-          },
-          "wins": 12,
-          "losses": 10,
-          "draws": 0,
-          "played": 22,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.54545456,
-          "gamesBehind": 2,
-          "for": 2028,
-          "against": 2023
-        },
-        {
-          "rank": 5,
-          "team": {
             "id": "7",
             "name": "Perth Wildcats",
             "abbreviation": "PER",
@@ -5401,6 +5381,26 @@
           "gamesBehind": 2.5,
           "for": 2035,
           "against": 2039
+        },
+        {
+          "rank": 5,
+          "team": {
+            "id": "1",
+            "name": "Adelaide 36ers",
+            "abbreviation": "ADL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/adl.png",
+            "color": "#ed302e"
+          },
+          "wins": 12,
+          "losses": 11,
+          "draws": 0,
+          "played": 23,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.5217391,
+          "gamesBehind": 2.5,
+          "for": 2093,
+          "against": 2110
         },
         {
           "rank": 6,
@@ -5445,6 +5445,26 @@
         {
           "rank": 8,
           "team": {
+            "id": "8",
+            "name": "South East Melbourne Phoenix",
+            "abbreviation": "PNX",
+            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
+            "color": "#69bf29"
+          },
+          "wins": 9,
+          "losses": 13,
+          "draws": 0,
+          "played": 22,
+          "points": null,
+          "percentage": null,
+          "winPct": 0.4090909,
+          "gamesBehind": 5,
+          "for": 2098,
+          "against": 2088
+        },
+        {
+          "rank": 9,
+          "team": {
             "id": "2",
             "name": "Brisbane Bullets",
             "abbreviation": "BRI",
@@ -5461,26 +5481,6 @@
           "gamesBehind": 5,
           "for": 2076,
           "against": 2179
-        },
-        {
-          "rank": 9,
-          "team": {
-            "id": "8",
-            "name": "South East Melbourne Phoenix",
-            "abbreviation": "PNX",
-            "logo": "https://a.espncdn.com/i/teamlogos/nbl/500/pnx.png",
-            "color": "#69bf29"
-          },
-          "wins": 8,
-          "losses": 13,
-          "draws": 0,
-          "played": 21,
-          "points": null,
-          "percentage": null,
-          "winPct": 0.3809524,
-          "gamesBehind": 5.5,
-          "for": 2011,
-          "against": 2023
         },
         {
           "rank": 10,
